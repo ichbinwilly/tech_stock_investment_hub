@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP20261119 | 不甩輝達挑戰 SpaceX 紀錄，Anthropic IPO 誰是最大贏家？與 Palo Alto 財報大捷</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 報告終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #374151; padding-top: 10px;">
+                    <a href="../index.html" style="color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                        <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item active" onclick="showToast('EP20261119')">
+                    <div class="episode-meta">
+                        <span>EP20261119</span>
+                        <span>2026-11-19</span>
+                    </div>
+                    <div class="episode-title-text">不甩輝達挑戰 SpaceX 紀錄，Anthropic IPO 誰是最大贏家？與 Palo Alto 財報大捷</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260611.html'">
+                    <div class="episode-meta">
+                        <span>EP20260611</span>
+                        <span>2026-06-11</span>
+                    </div>
+                    <div class="episode-title-text">通膨沒事黃金暴跌空頭來了？甲骨文盤後暴跌10%的真相</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260610.html'">
+                    <div class="episode-meta">
+                        <span>EP20260610</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">美股還沒跌完嗎？光通訊與美超微暴跌原因，Anthropic推出新模型Fable 5的啟示</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260609.html'">
+                    <div class="episode-meta">
+                        <span>EP20260609</span>
+                        <span>2026-06-09</span>
+                    </div>
+                    <div class="episode-title-text">反彈了該跑嗎？WWDC2026蘋果AI Siri Agent大革新</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260608.html'">
+                    <div class="episode-meta">
+                        <span>EP20260608</span>
+                        <span>2026-06-08</span>
+                    </div>
+                    <div class="episode-title-text">費半崩跌10%與台指夜盤大跌3千點，AI泡沫又要破了嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260604.html'">
+                    <div class="episode-meta">
+                        <span>EP20260604</span>
+                        <span>2026-06-04</span>
+                    </div>
+                    <div class="episode-title-text">SpaceX正式遞表，輝達、博通又要跌了？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260603.html'">
+                    <div class="episode-meta">
+                        <span>EP20260603</span>
+                        <span>2026-06-03</span>
+                    </div>
+                    <div class="episode-title-text">輝達欽點Marvell暴漲，帶飛光通股</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260602.html'">
+                    <div class="episode-meta">
+                        <span>EP20260602</span>
+                        <span>2026-06-02</span>
+                    </div>
+                    <div class="episode-title-text">一天漲6％，輝達還能繼續漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260601.html'">
+                    <div class="episode-meta">
+                        <span>EP20260601</span>
+                        <span>2026-06-01</span>
+                    </div>
+                    <div class="episode-title-text">COMPUTEX出狠招，輝達還能漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260528.html'">
+                    <div class="episode-meta">
+                        <span>EP20260528</span>
+                        <span>2026-05-28</span>
+                    </div>
+                    <div class="episode-title-text">台積電再創高，費半為何跌？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260527.html'">
+                    <div class="episode-meta">
+                        <span>EP20260527</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">美光暴漲20%，市值還能再翻倍？</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+        <!-- Header Section -->
+        <header class="report-header">
+            <div class="header-meta">
+                <span class="podcast-tag">🎙️ JENNY Podcast</span>
+                <span class="dot-divider">·</span>
+                <span class="date-tag">2026-11-19</span>
+            </div>
+            <h1 class="episode-title">EP20261119 | 不甩輝達挑戰 SpaceX 紀錄，Anthropic IPO 誰是最大贏家？與 Palo Alto 財報大捷</h1>
+            <div class="header-bar"></div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+        <!-- Interactive Toolbar -->
+        <div class="toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="搜尋關鍵字...">
+            </div>
+            <button class="print-btn" onclick="window.print()">
+                <span class="print-icon">🖨️</span> 匯出 PDF 報告
+            </button>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="report-content">
+            
+            <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+            <section id="tab-intro" class="tab-content active">
+                <!-- Sponsor Card -->
+                <div class="card intro-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎁</span>
+                        <h2>Seeking Alpha — 黑五年度最優惠折扣與 7 天免費試用</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>本集節目推薦美股研究平台 Seeking Alpha。透過 Seeking Alpha 可即時追蹤美股分析師對 NVIDIA、Palo Alto Networks 等個股的深度估值模型（Forward P/E、EV/Sales、EV/EBITDA）、歷季財報 Beat/Miss 紀錄、未來 3–5 年 EPS 與營收年增率預估，以及即時產業快訊（如美光預期 2027–2028 年記憶體供給比 2026 年更吃緊）。此外還能使用「Alpha Picks」量化選股功能發掘科技股以外的優質標的。目前正值黑色星期五（Black Friday）年度最低價優惠期間，點擊資訊欄專屬連結即可享最優惠訂閱價格與 7 天免費試用。</p>
+                    </div>
+                </div>
+
+                <!-- Reflections Card -->
+                <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                    <div class="card-header">
+                        <span class="card-icon">📝</span>
+                        <h2>AI 資本支出週期切換：從硬體軍備競賽轉向「平台化軟體股」的分散配置</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>珍妮回顧近期在與師傅平台的直播中，從估值與競爭優勢多面向剖析 NVIDIA，幫助投資人客觀理性面對市場震盪。她提醒投資人：AI 基礎建設的資本支出具有 3–5 年或 5–7 年的週期性，當硬體資本支出高峰過後或進入震盪期，過往美股最具韌性的主流終將回歸「軟體與平台公司」。因此早在一兩個月前，她便建議投資人不要將資金 100% 單押在 AI 硬體股，而應適度分散至具備真實營收動能、成長率逐季墊高的平台型軟體與資安龍頭；同時面對高利率環境，也應檢視手中持股對景氣與利率的敏感度，保持彈性配置。</p>
+                    </div>
+                </div>
+
+                <!-- Market Card -->
+                <div class="card market-card">
+                    <div class="card-header">
+                        <span class="card-icon">📈</span>
+                        <h2>聯準會會議紀要強化 12 月升息預期，科技巨頭撐盤、輝達受接班不確定性拖累</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>美股前一日呈現指數分歧：道瓊下跌 1.1%、S&P 500 微跌 0.2%（連跌五日），但那斯達克、羅素 2000 小型股與費城半導體指數（+0.1%）均逆勢收紅，Amazon（+3.8%）、Broadcom、Apple、Microsoft 等大型科技股表現穩健，唯獨 NVIDIA 開高走低收跌約 3%。總經面上，最新 FOMC 會議紀要顯示官員一致認為未來幾個月仍須升息以壓制通膨至 2% 目標，甚至有兩位官員指出若通膨居高不下，12 月升息幅度可能超過一碼（達兩碼）。高利率已將美國二手成屋銷售打壓至 16 年新低（亦印證 Home Depot 保守財測），而短期 AI 基建對電力、設備與工程的龐大需求也在推升通膨（目前生產力提升速度尚未超過通膨傳導速度）。針對市場擔憂 NVIDIA 表外租賃與融資擔保風險，珍妮分析：除非整體 AI 產業需求全面崩潰，否則以輝達單季數百億美元的正向自由現金流與雄厚財力，擔保金額占比完全可控；輝達當前真正的利空並非需求反轉，而是董事會對新任 CEO 接班與長期產品 Roadmap 懸而未決。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: 今日新聞整理 -->
+            <section id="tab-news" class="tab-content">
+                <div class="news-list">
+                    
+                    <!-- News 1 -->
+                    <div class="news-card" data-search="FOMC 聯準會 升息 通膨 房市 Home Depot AI 基建">
+                        <div class="news-header">
+                            <h3>FOMC 會議紀要釋出鷹派緊縮訊號：AI 基建短期推升通膨、房市降至 16 年低點</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 總體經濟 / 聯準會</span>
+                                <span class="source-time">來源 : 02-07 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>聯準會最新會議紀要定調「暫停後仍保留緊縮升息方向」，官員普遍支持未來幾個月繼續提高利率以達成 2% 通膨目標，甚至有兩名官員不排除 12 月升息超過一碼。受高利率影響，美國二手房屋銷售跌至 16 年來最低水準。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>AI 基礎建設短期內對電力、硬體設備與工程的搶購正推升成本並傳導至物價，在 AI 生產力效益尚未顯著抵消通膨前，聯準會不敢輕易轉鴿。投資人需留意高負債比與對利率高度敏感的房市、消費類股壓力。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 2 -->
+                    <div class="news-card" data-search="Anthropic IPO SpaceX Amazon AWS Google Alphabet TPU Salesforce 台積電">
+                        <div class="news-header">
+                            <h3>Anthropic IPO 募資 81.3 億美元超越 SpaceX 紀錄，Amazon 與 Google 成最大贏家</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ AI 獨角獸 / IPO</span>
+                                <span class="source-time">來源 : 09-14 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>AI 實驗室巨頭 Anthropic 擴大 IPO 發行規模至約 9.8 億股，定價每股 83 美元（高於原招股區間 70–78 美元），總募資額達 81.3 億美元超越 SpaceX 紀錄，估值衝上 1.5 兆美元。各大科技巨頭亦按 IPO 價格認購新股以鞏固 AI 閉環（NVIDIA 與 Google 各認購 100 億美元，AMD、Broadcom、Micron、Microsoft 及台積電認購約 5 億美元）。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>珍妮提醒一般投資人勿盲目追高 IPO 新股（常在蜜月期後因解鎖與熱度冷卻而回跌打底），反而應關注背後兩大實質受惠股東：① Amazon（最大贏家）——上市後持股約 14.7%，若加計可轉換票據全數轉換將達 23.8%；總投入僅 180 億美元，按 83 美元計算持股市值高達 2,890 億美元（翻漲約 16 倍，占 Amazon 市值約 9%），且 Anthropic 承諾未來將在 AWS 消費逾 1,000 億美元；② Alphabet（Google）——持股約 13.7%（投入 333 億美元，市值約 1,480 億美元），同時綁定 Google Cloud 與 TPU 晶片訂單。此外早期投資人 Salesforce 於 2023 年初投入的 5,000 萬美元亦增值至約 78 億美元。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 3 -->
+                    <div class="news-card" data-search="NVIDIA 黃仁勳 接班人 Rene Haas Arm Matt Murphy Marvell Lumentum Ian Buck CUDA">
+                        <div class="news-header">
+                            <h3>NVIDIA 代理 CEO 提前加薪配股安撫軍心，下任執行長內外部人選全面盤點</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 半導體 / 企業治理</span>
+                                <span class="source-time">來源 : 15-22 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>黃仁勳辭職後輝達內部軍心浮動，代理 CEO Chris（財務長背景）緊急召開員工大會，宣布將原定 3 月的年度考核提前至 12 月以發放加薪與配股，並承諾擴大股票回購（Buyback）。儘管黃仁勳表態若董事會邀請願意回任，但新任董事長 Harvey Jones 與董事會內部意見分歧，仍傾向尋找替代人選。此外，輝達財報顯示受記憶體與儲存漲價影響毛利率下滑，但預期 Q4 將是毛利率谷底。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>提前發錢與庫藏股只能緩解表面焦慮，無法消除市場對「無頭馬車」與 2028 年後產品迭代能否維持 70–80% 高成長的疑慮。珍妮盤點潛在接班人選：①外部呼聲最高的 Arm 執行長 Rene Haas（曾任職輝達，華爾街日報與金融時報傳獵頭已接觸，但恐顧忌得罪老黃派系）；② Marvell 執行長 Matt Murphy（正主導預計 2028 上半年完成的 Lumentum 收購案並承諾續任合併後 CEO，難以抽身；若真跳槽導致併購破局，Lumentum 反而可能重獲自主權大漲）；③內部技術大將 Ian Buck（CUDA 之父，分析師最看好的工程人選，但缺乏老黃全方位外交與商業統御力）。結論仍是「黃仁勳直接回鍋」才是能讓超跌的輝達重拾信心的唯一最強催化劑。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 4 -->
+                    <div class="news-card" data-search="Palo Alto Networks PANW 資安 財報 ARR 平台化 軟體股">
+                        <div class="news-header">
+                            <h3>Palo Alto Networks (PANW) 財報與財測雙雙驚艷，平台化策略帶動盤後大漲</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 資安 / 軟體股</span>
+                                <span class="source-time">來源 : 22-28 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>資安龍頭 Palo Alto Networks 收盤先漲約 10%，盤後公布最新財報再飆約 7%：單季營收達 34.4 億美元（年增 39%），調整後 EPS 1.05 美元（年增 13%）雙雙優於預期；次世代資安（NGS）ARR 達 97.3 億美元（年增 66%）。公司將全年營收指引由 141–142 億美元大幅上調至 145–145.7 億美元，今年以來股價累計漲幅約 85–86%。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>AI 讓駭客攻擊速度倍增、企業每日面臨修不完的漏洞，迫使企業放棄零散工具、轉向採用 Palo Alto 的整合式資安平台（Platformization）。不同於許多科技股成長率逐季放緩，PANW 營收年增率從過往的 12–14% 一路加速至 30% 以上；雖然目前 P/S Ratio 約 20 倍高於過去五年平均的 13 倍，但考量未來 3–5 年營收與 EPS 維持約 20% 以上的高複合增長，估值仍屬合理區間，且技術面跌破前低後迅速跳空站回支撐，展現軟體股在硬體震盪期的防禦與轉強優勢。</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 3: 主題/標的觀點表 -->
+            <section id="tab-sectors" class="tab-content">
+                <div class="sector-container">
+                    
+                    <!-- Sector 1 -->
+                    <div class="sector-card" data-search="Anthropic IPO 核心受惠雲端巨頭">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>Anthropic IPO 核心受惠雲端巨頭</h3>
+                                <span class="sector-subtag">持股暴增 16 倍 ＋ 千億美元雲端與自研晶片綁定</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 09-14 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>Anthropic 以 1.5 兆美元估值風光 IPO，最大股東 Amazon 與 Alphabet 不僅帳面投資獲利豐厚，更透過 AWS 與 Google Cloud / TPU 長約鎖定龐大算力支出，在輝達震盪期間具備極強的基本面支撐。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Amazon (AMZN)</td>
+                                    <td>$254.12</td>
+                                    <td class="text-red">47</td>
+                                    <td class="text-red font-medium">+4.2%</td>
+                                    <td>20.54</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Alphabet (GOOGL)</td>
+                                    <td>$274.96</td>
+                                    <td class="text-red">44</td>
+                                    <td class="text-gray font-medium">-3.1%</td>
+                                    <td>14.35</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Salesforce (CRM)</td>
+                                    <td>$198.21</td>
+                                    <td class="text-red">36</td>
+                                    <td class="text-gray font-medium">-14.2%</td>
+                                    <td>18.06</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Broadcom (AVGO)</td>
+                                    <td>$312.34</td>
+                                    <td class="text-red">55</td>
+                                    <td class="text-gray font-medium">-9.5%</td>
+                                    <td>39.87</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 2 -->
+                    <div class="sector-card" data-search="AI 晶片與記憶體供應鏈">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>AI 晶片與記憶體供應鏈</h3>
+                                <span class="sector-subtag">輝達接班懸而未決 vs. 記憶體議價權強勢</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag neutral">● 中立</span>
+                                <span class="risk-tag risk-high">風險：高</span>
+                                <span class="source-tag">來源 : 05-22 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>NVIDIA 現金流與基本面無虞且估值極低，但受制於董事會接班人難產而開高走低；反觀上游記憶體大廠受惠 2027–2028 供給吃緊與漲價效應，議價能力提升。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">NVIDIA (NVDA)</td>
+                                    <td>$150.49</td>
+                                    <td class="text-red">36</td>
+                                    <td class="text-gray font-medium">-29.5%</td>
+                                    <td>16.17</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Micron (MU)</td>
+                                    <td>$646.95</td>
+                                    <td class="text-red">46</td>
+                                    <td class="text-gray font-medium">-30.9%</td>
+                                    <td>8.70</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Arm (ARM)</td>
+                                    <td>$171.57</td>
+                                    <td class="text-red">49</td>
+                                    <td class="text-gray font-medium">-25.0%</td>
+                                    <td>196.61</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Marvell (MRVL)</td>
+                                    <td>$140.54</td>
+                                    <td class="text-red">50</td>
+                                    <td class="text-gray font-medium">-35.6%</td>
+                                    <td>46.38</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Lumentum (LITE)</td>
+                                    <td>$514.63</td>
+                                    <td class="text-red">48</td>
+                                    <td class="text-gray font-medium">-44.0%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 3 -->
+                    <div class="sector-card" data-search="平台化資安與企業軟體股">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>平台化資安與企業軟體股</h3>
+                                <span class="sector-subtag">AI 資安需求爆發、營收成長率逐季加速</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 22-28 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>在硬體股受人事與資本支出雜音干擾時，具備平台化護城河的資安龍頭憑藉強勁 ARR 成長與上調財測成為資金避風港，技術面破底翻轉強。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Palo Alto Networks (PANW)</td>
+                                    <td>$366.76</td>
+                                    <td class="text-red">68</td>
+                                    <td class="text-gray font-medium">-3.6%</td>
+                                    <td>598.09</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Microsoft (MSFT)</td>
+                                    <td>$492.85</td>
+                                    <td class="text-red">32</td>
+                                    <td class="text-gray font-medium">-7.0%</td>
+                                    <td>25.74</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 4: Q&A 投資心法詳解 -->
+            <section id="tab-qa" class="tab-content">
+                <div class="qa-list">
+                    
+                    <!-- QA 1 -->
+                    <div class="qa-card" data-search="NVIDIA 表外融資與算力擔保金額不斷增加，會引發信貸危機拖垮輝達嗎？">
+                        <div class="qa-header-row">
+                            <h3>NVIDIA 表外融資與算力擔保金額不斷增加，會引發信貸危機拖垮輝達嗎？</h3>
+                            <span class="qa-num">01</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：聯準會官員近期討論金融穩定時提及表外租賃與融資風險，輝達財報中的客戶擔保金額也持續增加，市場擔憂輝達是否會因此被拖累？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>珍妮將此問題拆解為兩層面：首先，若擔保違約要演變成崩盤式的信貸危機，前提必定是「整個 AI 產業需求全面反轉」，絕不會只是一家公司的問題；且輝達是針對最具前景的核心客戶分散擔保，而非單押一家。</li>
+                                <li>其次，對比其他科技巨頭因大舉資本支出導致自由現金流下滑甚至轉負，NVIDIA 目前單季自由現金流仍高達數百億美元、帳上現金極為充沛，擔保金額占其獲利與現金流比重遠低於市場恐慌想像。</li>
+                                <li>前一日 AMD、Broadcom、Amazon 均上漲，證明並非 AI 需求反轉，市場對輝達擔保問題屬於過度反應。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">評估企業擔保風險需對照其自由現金流規模；輝達的短線壓抑來自公司治理與接班不確定性，而非財務流動性危機。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 2 -->
+                    <div class="qa-card" data-search="現在 NVIDIA 遠期本益比看似超級便宜，為什麼股價還是開高走低收長黑？">
+                        <div class="qa-header-row">
+                            <h3>現在 NVIDIA 遠期本益比看似超級便宜，為什麼股價還是開高走低收長黑？</h3>
+                            <span class="qa-num">02</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：輝達財報優於預期且估值已經非常便宜，為何盤後一度漲 4%，開盤後卻一路下殺收跌 3%？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>「低估值」是否成立，取決於未來（如 2028 財年）能否維持市場預期的 70%–80% 高速獲利成長。</li>
+                                <li>目前黃仁勳過往規劃的產品藍圖雖仍在軌道上，但董事會遲遲未定案新任 CEO，甚至排斥讓老黃回任，導致投資人無法確認下一代產品路線圖與供應鏈協調能否維持一年一迭代的絕對領先。</li>
+                                <li>若因管理層真空導致未來營收與獲利增速放緩，現在看似便宜的 Forward P/E 就會失去參考意義，因此在接班人塵埃落定前仍需保持耐心。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">成長股的便宜本益比建立在「高成長率不變」的假設上；當核心靈魂人物缺席動搖遠期成長信心時，股價便難以立刻反映低估值。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 3 -->
+                    <div class="qa-card" data-search="如何評估像 Palo Alto Networks (PANW) 這類高本益比軟體股的估值是否太貴？">
+                        <div class="qa-header-row">
+                            <h3>如何評估像 Palo Alto Networks (PANW) 這類高本益比軟體股的估值是否太貴？</h3>
+                            <span class="qa-num">03</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：Palo Alto 今年已大漲 85%，股價營收比（P/S）約 20 倍高於五年平均的 13 倍，現在進場會不會買貴了？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>處於擴張與平台轉型期的軟體股，不適合單看傳統 P/E，而應透過 EV/Sales、EV/EBITDA 或 P/S Ratio 並搭配「營收與 EPS 年增率趨勢」綜合評估。</li>
+                                <li>多數高成長公司是成長率逐年遞減，但 PANW 透過平台化整合，營收年增率反而從 12%–14% 一路加速至 39%，NGS ARR 年增更高達 66%，成長斜率不斷墊高。</li>
+                                <li>對照未來 3–5 年約 20% 以上的複合增長預期，目前 20 倍 P/S 雖略高於歷史均值但絕非泡沫高估，搭配技術面破底翻跳空站回支撐，屬於合理的強勢股配置標的。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">軟體股估值必須看「成長率是在加速還是減速」；營收增速持續墊高的龍頭理應享有較高的估值溢價。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="report-footer">
+            <p>投資組合終端 · 僅供參考不構成投資建議</p>
+        </footer>
+    </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="../app.js"></script>
+</body>
+</html>
