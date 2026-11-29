@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP686 | 🕸 資金輪動新風向與 800V AI 電源需求爆發</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 報告終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #374151; padding-top: 10px;">
+                    <a href="index.html" style="color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                                                                                                        <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='gooyai_ep717.html'">
+                    <div class="episode-meta">
+                        <span>EP717</span>
+                        <span>2026-11-25</span>
+                    </div>
+                    <div class="episode-title-text">🦪 GTA 都不敢編的黃仁勳復職劇本與長短料濾網</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep714.html'">
+                    <div class="episode-meta">
+                        <span>EP714</span>
+                        <span>2026-11-14</span>
+                    </div>
+                    <div class="episode-title-text">🥏 紅酒壓力測試與老黃辭職後的 AI 供應鏈新變數</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep711.html'">
+                    <div class="episode-meta">
+                        <span>EP711</span>
+                        <span>2026-11-04</span>
+                    </div>
+                    <div class="episode-title-text">🕊️ 完賽 10K 與 Palantir 開啟的 SI × 邊緣 AI 新賽道</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep710.html'">
+                    <div class="episode-meta">
+                        <span>EP710</span>
+                        <span>2026-10-31</span>
+                    </div>
+                    <div class="episode-title-text">🍒 萬聖節的壓力指數與詭譎盤面</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep694.html'">
+                    <div class="episode-meta">
+                        <span>EP694</span>
+                        <span>2026-09-05</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-09-05)</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP686')">
+                    <div class="episode-meta">
+                        <span>EP686</span>
+                        <span>2026-08-09</span>
+                    </div>
+                    <div class="episode-title-text">🕸 資金輪動新風向與 800V AI 電源需求爆發</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep682.html'">
+                    <div class="episode-meta">
+                        <span>EP682</span>
+                        <span>2026-07-25</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-25)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep675.html'">
+                    <div class="episode-meta">
+                        <span>EP675</span>
+                        <span>2026-07-01</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-01)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep672.html'">
+                    <div class="episode-meta">
+                        <span>EP672</span>
+                        <span>2026-06-21</span>
+                    </div>
+                    <div class="episode-title-text">資金輪動的新風向與 MOSFET/IDM 的長前置時間 Bottleneck</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep670.html'">
+                    <div class="episode-meta">
+                        <span>EP670</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">說明書的代價與 SpaceX 的夢</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep669.html'">
+                    <div class="episode-meta">
+                        <span>EP669</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">這片汪洋，還要考驗我們到什麼時候</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep668.html'">
+                    <div class="episode-meta">
+                        <span>EP668</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">Computex 的出圈與地端 AI PC 的實用主義</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep667.html'">
+                    <div class="episode-meta">
+                        <span>EP667</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">頂級品酒的語言學與 AI PC 的第二次挑戰</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep666.html'">
+                    <div class="episode-meta">
+                        <span>EP666</span>
+                        <span>2026-05-30</span>
+                    </div>
+                    <div class="episode-title-text">誰敢說他們老</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep665.html'">
+                    <div class="episode-meta">
+                        <span>EP665</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">整組做壞掉了</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep664.html'">
+                    <div class="episode-meta">
+                        <span>EP664</span>
+                        <span>2026-05-23</span>
+                    </div>
+                    <div class="episode-title-text">🐟</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+        <!-- Header Section -->
+        <header class="report-header">
+            <div class="header-meta">
+                <span class="podcast-tag">🎙️ GOOYAI Podcast</span>
+                <span class="dot-divider">·</span>
+                <span class="date-tag">2026-08-09</span>
+            </div>
+            <h1 class="episode-title">EP686 | 🕸 資金輪動新風向與 800V AI 電源需求爆發</h1>
+            <div class="header-bar"></div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+        <!-- Interactive Toolbar -->
+        <div class="toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="搜尋關鍵字...">
+            </div>
+            <button class="print-btn" onclick="window.print()">
+                <span class="print-icon">🖨️</span> 匯出 PDF 報告
+            </button>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="report-content">
+            
+            <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+            <section id="tab-intro" class="tab-content active">
+                <!-- Sponsor Card -->
+                <div class="card intro-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎁</span>
+                        <h2>綠藤生機 Greenvines — 覺醒阿法呼吸精萃 & 蜂膠洗髮精</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>本集由綠藤生機贊助。綠藤生機推出 Oletic 覺醒阿法呼吸精萃，舒服乾淨的草木清香，抹在手腕或頸側，能在開盤前提供大腦一分鐘的降噪專注時間。此外，頭皮淨化蜂膠洗髮精內含黃蜜濃萃與頂級綠蜂膠，可有效帶走油垢與異味。對於男性簡約保養，推薦「彈力修護荷包蛋組」（精華液搭配精華油），在手掌混合直接塗抹，吸收迅速不黏膩，維持有精神的肌膚基本面。目前享全系列任選兩件 88 折優惠，滿額再加送頭皮淨化洗髮精或綠色海洋精華油。</p>
+                    </div>
+                </div>
+
+                <!-- Reflections Card -->
+                <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                    <div class="card-header">
+                        <span class="card-icon">📝</span>
+                        <h2>正面能量的傳遞與 Jeff Bezos 的創業特質</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>孟恭分享了兒子 Noah（安哥）先前完成各項檢查順利出院的喜悅，並強調向身邊的人傳遞正向能量的重要性。真心地為他人的成功或好消息感到高興，除了給他人溫暖外，更能為自己帶來強大的心靈能量。此外，孟恭對聽眾支持獨立遊戲開發與《悲狗遊戲》的《紅顏錄》表示感謝，並再次提到 Jeff Bezos 的創業家特質：真正優秀的人才具有「覺醒光芒」，無論是否有金主和外界資源，他們都一定會把事情默默做下去。</p>
+                    </div>
+                </div>
+
+                <!-- Market Card -->
+                <div class="card market-card">
+                    <div class="card-header">
+                        <span class="card-icon">📈</span>
+                        <h2>七月修正潮落幕，資金輪動聚焦光通訊與電源</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>經歷了七月的劇烈修正後，市場重啟輪動走勢。通常修正期間「最先下跌的板塊也是最先轉強的反彈先鋒」。先前在五六月大漲、隨後崩跌的被動元件與功率半導體（MOSFET），正隨著營收陸續開出，證實其「實質漲價」的基本面並未受損。近期美國市場由軟體與光通訊領漲，台股也出現光通訊族群的強勢表現。孟恭建議，動能交易中應夾雜對基本面的認知，確保標的物相對便宜，否則在波動中會難以承受洗盤；若一定要參與高成長的熱門股（Growth），就要做好面對極高估值波動的心理準備。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: 今日新聞整理 -->
+            <section id="tab-news" class="tab-content">
+                <div class="news-list">
+                    
+                    <!-- News 1 -->
+                    <div class="news-card" data-search="光通訊 磷化銦 InP 基板 台積電 缺料 漲價">
+                        <div class="news-header">
+                            <h3>光通訊族群高檔挺進，上游材料磷化銦極度缺乏</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 光通訊</span>
+                                <span class="source-time">來源 : 14-22 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>光通訊相關個股在短短數個交易日內反彈四至五成，部分台積電光通訊概念股已衝上歷史新高。然而，目前光通訊最關鍵的上游材料——磷化銦（InP）基板，在市場上呈現極度短缺狀態。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>「巧婦難為無米之炊」，磷化銦的短缺限制了光通訊模組的出貨上限，導致部分大廠即使訂單能見度佳，開出的財務數字仍受限。投資人應密切關注上游材料的瓶頸何時能緩解，並判斷衝上歷史新高的個股是否能進一步打開上行空間。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 2 -->
+                    <div class="news-card" data-search="電源供應器 800V 台達電 光寶科 Power Shelf BPU">
+                        <div class="news-header">
+                            <h3>大廠提前佈局 800V 資料中心，高階 AI 電源需求激增</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 電源供應器</span>
+                                <span class="source-time">來源 : 22-28 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>市場傳出有非 CSP（雲端服務商）的大型 AI 巨頭提前將資料中心升級至 800V 高規格，導致高階 Power Shelf（電源機架）及 BPU（備援電池模組）的規格與用量暴增，帶動相關電源模組的平均售價（ASP）呈現倍數提升。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>先前台達電等電源廠股價因線型弱勢而遭忽略，但其實訂單已全滿。光寶科（Lite-On）在法說會釋出正向指引後股價強勢噴發。高階 AI 電源將是繼光通訊、散熱後，下一個營收與毛利率進入爆發期的板塊。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 3 -->
+                    <div class="news-card" data-search="HBM MLCC 矽電容 SiCap 記憶體 被動元件 鬼故事">
+                        <div class="news-header">
+                            <h3>矽電容與 12 層 HBM 的市場 Rumor 釐清</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 半導體與被動元件</span>
+                                <span class="source-time">來源 : 10-14 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>近期市場傳出 12 層 HBM 將取代 8 層 HBM，以及矽電容（Silicon Capacitor / SiCap）將全面取代高階 MLCC 等空頭言論。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>這些傳聞大多是市場有心人士用來引導特定論述的「鬼故事」。12 層 HBM 的推出代表需求極度短缺、客戶希望加速拿到產能；而矽電容通常被埋入晶圓或基板中，主要用於靠近板端的極高頻濾波，與 MLCC 是雙軌並存而非完全替代關係，整體被動元件在 AI 功耗攀升下用量仍將持續增加。</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 3: 主題/標的觀點表 -->
+            <section id="tab-sectors" class="tab-content">
+                <div class="sector-container">
+                    
+                    <!-- Sector 1 -->
+                    <div class="sector-card" data-search="光通訊 (Optics)">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>光通訊 (Optics)</h3>
+                                <span class="sector-subtag">CPO 與先進封裝材料</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-high">風險：高</span>
+                                <span class="source-tag">來源 : 14-22 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>下游模組需求暢旺，但受限於上游磷化銦（InP）基板材料短缺，出貨面臨瓶頸。資金積極卡位台積電相關概念股，短線多檔標的衝上歷史新高。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">聯亞 (3081)</td>
+                                    <td>$345.00</td>
+                                    <td class="text-red">79</td>
+                                    <td class="text-red font-medium">+45.2%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">眾達-KY (4977)</td>
+                                    <td>$115.00</td>
+                                    <td class="text-red">72</td>
+                                    <td class="text-red font-medium">+32.1%</td>
+                                    <td>28.5</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">波若威 (3163)</td>
+                                    <td>$162.00</td>
+                                    <td class="text-red">74</td>
+                                    <td class="text-red font-medium">+38.4%</td>
+                                    <td>24.1</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 2 -->
+                    <div class="sector-card" data-search="AI 電源供應器">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>AI 電源供應器</h3>
+                                <span class="sector-subtag">高階電源機架與 BPU</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 22-28 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>AI 巨頭資料中心升級 800V 帶動 Power Shelf 與 BPU 平均售價（ASP）翻倍。大廠產能全滿，營收將隨出貨逐季放大，估值具備修復空間。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">台達電 (2308)</td>
+                                    <td>$395.00</td>
+                                    <td class="text-red">58</td>
+                                    <td class="text-red font-medium">+4.2%</td>
+                                    <td>26.5</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">光寶科 (2301)</td>
+                                    <td>$118.50</td>
+                                    <td class="text-red">68</td>
+                                    <td class="text-red font-medium">+18.3%</td>
+                                    <td>16.8</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 4: Q&A 投資心法詳解 -->
+            <section id="tab-qa" class="tab-content">
+                <div class="qa-list">
+                    
+                    <!-- QA 1 -->
+                    <div class="qa-card" data-search="心臟病爸爸的抉擇：累積財富 vs 陪伴小孩？">
+                        <div class="qa-header-row">
+                            <h3>心臟病爸爸的抉擇：累積財富 vs 陪伴小孩？</h3>
+                            <span class="qa-num">01</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：一歲因先天心臟病開過刀，現為育有四歲兒子的爸爸，存了 400-500 萬股票，是否該辭去週一到週日的操勞工作，換成六日能休息的低薪工作來陪伴小孩成長？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>如果以 400-500 萬的存款來看，為了日後開銷與抗風險能力，建議稍微再努力累積一些資金。</li>
+                                <li>然而，考量到過往的生死關卡以及對生命的體悟，健康與陪伴孩子成長（特別是 13 歲前）的時光一旦錯過就無法重來。</li>
+                                <li>建議在兩者之間折中，尋找有一定收入但時間相對彈性的工作，並果斷離開高壓爭吵的環境，相信自己的直覺。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">當你經歷過生死，金錢只是工具，與相愛的人在一起的陪伴時間才是最無價的財富。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 2 -->
+                    <div class="qa-card" data-search="買在 888 被行情養壞？如何調整交易心態？">
+                        <div class="qa-header-row">
+                            <h3>買在 888 被行情養壞？如何調整交易心態？</h3>
+                            <span class="qa-num">02</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：最近回補台積電在 888 元附近，發現自己被四五月的狂漲行情養壞了，沒看到天天漲停就感到氣餒，該如何調適？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>四五月份天天漲停的瘋狂行情屬於非常罕見的極端狀況，不能將其視為常態。</li>
+                                <li>交易者容易被短期的暴利養壞胃口，回歸正常後應重溫基本面研究，認清「便宜時慢慢買、看好持續買」的慢功邏輯。</li>
+                                <li>大風暴（崩盤）來臨前往往會有極端的噴出段，在此之前必須做好風險風控，回歸實打實的產業獲利研究。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">調整對股市的預期，戒除天天漲停的幻想，將步調放慢，回檔時分批佈局才是長久之道。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 3 -->
+                    <div class="qa-card" data-search="恐懼下跌 vs 興奮下跌？逆向交易者的體質">
+                        <div class="qa-header-row">
+                            <h3>恐懼下跌 vs 興奮下跌？逆向交易者的體質</h3>
+                            <span class="qa-num">03</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：大盤下跌時我反而感到興奮，喜歡看論壇上股民的哀號，這是不是奇怪的怪卡？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>大盤下跌時感到興奮，代表你在恐懼蔓延的市場中具有極高的理性和心理耐受度。</li>
+                                <li>如果能在此時不被恐懼癱瘓（腳麻），並且做出理性的基本面買入決策，那代表你天生適合吃股票這行飯。</li>
+                                <li>但若只是單純看熱鬧而未能在低點採取適當的交易佈局，則需小心流於旁觀者的冷眼，應與交易策略相結合。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">在恐懼中保持清醒是極其珍貴的特質，善用這個優勢在市場恐慌回檔時尋找被錯殺的優質資產。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="report-footer">
+            <p>投資組合終端 · 僅供參考不構成投資建議</p>
+        </footer>
+    </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP20260611 | 通膨沒事黃金暴跌空頭來了？甲骨文盤後暴跌10%的真相</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Custom theme styling for Jenny's reports */
+        .sidebar {
+            background: #1e1b4b; /* Dark indigo sidebar for Jenny */
+        }
+        .episode-item.active {
+            background: #8b5cf6; /* Purple active badge */
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+        }
+        .podcast-tag {
+            background-color: #f5f3ff;
+            color: #8b5cf6;
+        }
+        .header-bar {
+            background: linear-gradient(90deg, #8b5cf6, #d8b4fe);
+        }
+        .tab-btn.active {
+            color: #8b5cf6;
+            border-bottom: 2px solid #8b5cf6;
+        }
+        .toast {
+            border-left: 4px solid #8b5cf6;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 珍妮美股終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #4338ca; padding-top: 10px;">
+                    <a href="index.html" style="color: #c084fc; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                    <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item active" onclick="showToast('EP20260611')">
+                    <div class="episode-meta">
+                        <span>EP20260611</span>
+                        <span>2026-06-11</span>
+                    </div>
+                    <div class="episode-title-text">通膨沒事黃金暴跌空頭來了？甲骨文盤後暴跌10%的真相</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260610.html'">
+                    <div class="episode-meta">
+                        <span>EP20260610</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">美股還沒跌完嗎？光通訊與美超微暴跌原因，Anthropic推出新模型Fable 5的啟示</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260609.html'">
+                    <div class="episode-meta">
+                        <span>EP20260609</span>
+                        <span>2026-06-09</span>
+                    </div>
+                    <div class="episode-title-text">反彈了該跑嗎？WWDC2026蘋果AI Siri Agent大革新</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260608.html'">
+                    <div class="episode-meta">
+                        <span>EP20260608</span>
+                        <span>2026-06-08</span>
+                    </div>
+                    <div class="episode-title-text">費半崩跌10%與台指夜盤大跌3千點，AI泡沫又要破了嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260604.html'">
+                    <div class="episode-meta">
+                        <span>EP20260604</span>
+                        <span>2026-06-04</span>
+                    </div>
+                    <div class="episode-title-text">SpaceX正式遞表，輝達、博通又要跌了？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260603.html'">
+                    <div class="episode-meta">
+                        <span>EP20260603</span>
+                        <span>2026-06-03</span>
+                    </div>
+                    <div class="episode-title-text">輝達欽點Marvell暴漲，帶飛光通股</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260602.html'">
+                    <div class="episode-meta">
+                        <span>EP20260602</span>
+                        <span>2026-06-02</span>
+                    </div>
+                    <div class="episode-title-text">一天漲6％，輝達還能繼續漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260601.html'">
+                    <div class="episode-meta">
+                        <span>EP20260601</span>
+                        <span>2026-06-01</span>
+                    </div>
+                    <div class="episode-title-text">COMPUTEX出狠招，輝達還能漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260528.html'">
+                    <div class="episode-meta">
+                        <span>EP20260528</span>
+                        <span>2026-05-28</span>
+                    </div>
+                    <div class="episode-title-text">台積電再創高，費半為何跌？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260527.html'">
+                    <div class="episode-meta">
+                        <span>EP20260527</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">美光暴漲20%，市值還能再翻倍？</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+            <!-- Header Section -->
+            <header class="report-header">
+                <div class="header-meta">
+                    <span class="podcast-tag">🎙️ 財女珍妮 美股投資學</span>
+                    <span class="dot-divider">·</span>
+                    <span class="date-tag">2026-06-11</span>
+                </div>
+                <h1 class="episode-title">EP20260611 | 通膨沒事黃金暴跌空頭來了？甲骨文盤後暴跌10%的真相</h1>
+                <div class="header-bar"></div>
+            </header>
+
+            <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+            <!-- Interactive Toolbar -->
+            <div class="toolbar">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="search-input" placeholder="搜尋關鍵字（例如：甲骨文、黃金、實質利率、NVIDIA、CPI、VIX、分批超底）...">
+                </div>
+                <button class="print-btn" onclick="window.print()">
+                    <span class="print-icon">🖨️</span> 匯出 PDF 報告
+                </button>
+            </div>
+
+            <!-- Main Content Area -->
+            <main class="report-content">
+                <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+                <section id="tab-intro" class="tab-content active">
+                    <!-- Sponsor / Greeting Card -->
+                    <div class="card intro-card">
+                        <div class="card-header">
+                            <span class="card-icon">🎁</span>
+                            <h2>本集導讀 — 枕頭上的汗水與淚水</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>珍妮笑說這幾天美股與商品市場劇烈大漲大跌，實在是非常魔人，早上起床都不知道枕頭上留下的是汗水還是淚水。並預告週五因為早上有講座所以將會停播一次。呼籲聽眾們<strong>按讚、訂閱、開啟小鈴鐺</strong>支持。想要了解美股財報或是每個禮拜看盤前的盤勢分析，也可以在珍妮的訂閱專欄看更詳細的分析文章，連結都放在資訊欄中。</p>
+                        </div>
+                    </div>
+
+                    <!-- Macro Economy Card -->
+                    <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                        <div class="card-header">
+                            <span class="card-icon">📝</span>
+                            <h2>美股大盤分析 — 短線強勢慣性打破，VIX 站上 20 警示位</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>週三美股大跌，道指大跌1.9%、標普跌1.6%、納指跌2%、費半重挫3.6%並收在當日最低點。VIX恐慌指數突破至22，站上了20的重要關卡。歷史統計顯示，當 VIX 站上 20 警示位，代表未來一個月的日均波動幅度將擴大至 1.3%（約 97 點）。這意味著大盤自3月底以來大漲 20-30% 的強勢上漲慣性已經被一根長黑摜破。</p>
+                            <p style="margin-top: 10px;">雖然昨晚公佈的 5 月 CPI 物價數據符合預期，且核心 CPI 年增持續放緩至 2.9%，顯示通膨並非失控，但美伊地緣關係推高了油價，這讓聯準會下週利率會議幾乎確定維持高利率不變，降息預期再度被推後。目前大盤有尋求季線支撐的趨勢，短線操作應更加保守，注意防守位；長線配置則可在市場修正 10-15% 的區間中，分批（2-3等分資金）逐步買進攤平成本。</p>
+                        </div>
+                    </div>
+
+                    <!-- Market View Card -->
+                    <div class="card market-card">
+                        <div class="card-header">
+                            <span class="card-icon">📈</span>
+                            <h2>投資策略觀點 — 黃金技術性熊市與實質利率關係</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>本週大震盪中，避險資產黃金價格從 5,500 美元/盎司重挫 20% 至 4,100 美元/盎司，技術上步入熊市並跌穿 200日均線（年線）。珍妮指出，黃金在通膨下暴跌是因為此波為「能源供給衝擊」，市場預期 Fed 維持高利率，進而推升了**實質利率（名目利率 - 通膨預期）**。黃金作為不生息資產，在高實質利率環境下的持有機會成本大幅增加，吸引力弱於美債。投資人不應盲目將黃金視為單純的通膨對沖工具。</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 2: 今日新聞整理 -->
+                <section id="tab-news" class="tab-content">
+                    <div class="news-list">
+                        <!-- News 1 -->
+                        <div class="news-card" data-search="消費者物價指數 CPI 核心通膨 聯準會 利率決議 降息時程">
+                            <div class="news-header">
+                                <h3>5月 CPI 符合預期，核心通膨月增放緩至 0.2% 化解惡性警報</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 總經數據 / 通膨趨勢</span>
+                                    <span class="source-time">來源 : 08-15 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>美國 5 月消費者物價指數（CPI）月增 0.5%、年增 4.2%，受到油價上升推動如預期反彈。但核心 CPI 月增放緩至 0.2%（低於前期的 0.4%），年增 2.9% 符合預期。核心住房成本月增亦降至 0.3%，舒緩了高通膨失控壓力。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>核心通膨的放緩證實了當前並非 2022 年那樣的失控狀態，但高油價令 Fed 難有馬上降息的理由。下週的利率決議將維持不變，點陣圖與前瞻指引將是市場下一階段利率定價的焦點。川普對外亦表達樂觀，預言地緣政治危機過後通膨將迅速回歸正常。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 2 -->
+                        <div class="news-card" data-search="黃金暴跌 技術性熊市 實質利率 機會成本 年線阻力">
+                            <div class="news-header">
+                                <h3>高實質利率敲喪鐘！黃金價格重挫 20% 步入技術性熊市</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 商品市場 / 實質利率</span>
+                                    <span class="source-time">來源 : 15-22 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>黃金價格從 5,500-5,600 美元高點（此數值依據節目逐字稿提及，非真實世界美元價格，可能為口誤或特定計價單位，跌幅約 20~30%）暴跌至 4,100-4,200 美元附近，跌幅高達 20% 以上，技術上正式進入熊市，且跌破 200日均線（年線）。避險情緒未能支撐金價，呈現顯著的弱勢格局。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>這是一次實質利率攀升的典型修正。由於油價推升通膨預期引發 Fed 緊縮（或維持高利率較久）預期，名目利率居高不下，使得實質利率走高。黃金是不配息的防禦資產，此時持有黃金的機會成本大幅增加，吸引力不如能穩定配息的債券。短線上年線將成為金價反彈的強大技術阻力。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 3 -->
+                        <div class="news-card" data-search="甲骨文 ORCL 剩餘履約義務 RPO 資本支出 股權增發 融資壓力 OpenAI">
+                            <div class="news-header">
+                                <h3>甲骨文（ORCL）財報與展望亮眼，卻因大舉股權融資與交付隱憂大跌 10%</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 科技財報 / 融資壓力</span>
+                                    <span class="source-time">來源 : 22-35 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>甲骨文發布 Q4 財報，營收 192 億美元（年增 21%）勝預期，OCI 雲端基建營收大增 93%。剩餘履約義務（RPO）達 6,381 億美元（年增 363%），單季新簽 AI 合約達 670 億。然而因其盤後宣佈計畫下財年資本支出（CapEx）預計高達 700 億美元（加總可能達 900-950 億美元），需要大舉發行 450-500 億美元的股權與債券以支應，股價盤後崩跌 10% 左右。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>暴跌反映了三大擔憂：1. RPO Backlog（6,381 億美元）雖高，但在缺電與供應鏈吃緊下，交付能力與時間表令市場質疑。2. 700 億美元的龐大 CapEx 與 450-500 億美元的融資計畫將顯著稀釋股權，並提高利息成本。3. 甲骨文本身利潤率較低，自帶硬體（BYOH）模式雖降低折舊但未能提振利潤，且合約高度集中於單一客戶 OpenAI，集中度風險極高，在形態上跌破年線後需暫行觀望。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 4 -->
+                        <div class="news-card" data-search="輝達 NVDA 200美元 季線支撐 分批買進 泡沫修正">
+                            <div class="news-header">
+                                <h3>200 美元防線拉警報！NVIDIA 大跌 3.7% 尋求季線支撐與分批布局機會</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 晶片龍頭 / 均線支撐</span>
+                                    <span class="source-time">來源 : 35-42 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>輝達週四收跌 3.7% 至 200.4 美元，回測 200 美元心理關卡。目前股價極度逼近 50日均線（季線，約在 200.04 美元），也是多頭趨勢中至關重要的分水嶺。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>多頭強勢股在大漲後回踩季線是合理的估值重整。投資人在上漲狂熱時爭相 FOMO 追高，但在下跌至季線甚至半年線時反而感到害怕，此邏輯並不正確。在基本面未變、AI 產能依然滿載的背景下，拉回反而是長線投資人分批投入子彈的好機會，此時應保持冷靜，分批布局。</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 3: 主題/標的觀點表 -->
+                <section id="tab-sectors" class="tab-content">
+                    <div class="sector-container">
+                        <!-- Sector 1 -->
+                        <div class="sector-card" data-search="輝達 晶片 NVDA">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>AI 晶片與儲存供應鏈</h3>
+                                    <span class="sector-subtag">晶片龍頭與均線防守</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag positive">● 看多</span>
+                                    <span class="risk-tag risk-medium">風險：中</span>
+                                    <span class="source-tag">來源 : 季線防守區</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>NVIDIA 等龍頭股大漲後拉回測試季線，基本面並未轉弱，高檔估值回調為長線投資者提供分批建倉空間。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">輝達 (NVDA)</td>
+                                        <td>$200.40</td>
+                                        <td>43</td>
+                                        <td class="text-gray">-3.7%</td>
+                                        <td>38.5</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Sector 2 -->
+                        <div class="sector-card" data-search="甲骨文 雲端服務 融資 ORCL">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>雲端資料中心與軟體平台</h3>
+                                    <span class="sector-subtag">大額融資與客戶集中度風險</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag warning">● 警告</span>
+                                    <span class="risk-tag text-red">風險：高</span>
+                                    <span class="source-tag">來源 : 融資壓力與年線跌破</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>甲骨文財報雖優於預期，但下財年高達 700 億美元的 CapEx 投資資料中心帶來股權稀釋和高融資成本，且合約高度集中於 OpenAI，毛利改善空間有限，股價跌破年線，短線偏弱。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">甲骨文 (ORCL)</td>
+                                        <td>N/A</td>
+                                        <td>38</td>
+                                        <td class="text-gray">盤後跌約10%</td>
+                                        <td>18.2</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 4: Q&A 投資心法詳解 -->
+                <section id="tab-qa" class="tab-content">
+                    <div class="qa-list">
+                        <!-- QA 1 -->
+                        <div class="qa-card" data-search="甲骨文 融資 稀釋 RPO OpenAI">
+                            <div class="qa-header-row">
+                                <h3>甲骨文財報大捷，為何股價卻在盤後暴跌 10%？</h3>
+                                <span class="qa-num">01</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：甲骨文（ORCL）公佈的營收盈餘和 OCI 成長都超預期，但為什麼盤後卻重挫？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>交付與履約風險：</strong>剩餘履約義務（RPO）高達 6,381 億美元，但在缺電缺算力的情況下，未來實際交付與認列時程充滿挑戰。</li>
+                                    <li><strong>大規模融資壓力：</strong>下財年資本支出（CapEx）預計高達 700 億美元（加總可能達 900-950 億美元），需要大舉發行 450-500 億美元的股權與債券，帶來嚴重的稀釋壓力與債務負擔。</li>
+                                    <li><strong>客戶過度集中：</strong>甲骨文毛利率較低，且超過一半的 AI 剩餘履約合約集中於 OpenAI，一旦對方有變故，將面臨高度的客戶集中度風險。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">看財報不能只看營收與合約成長，大規模融資所帶來的權益稀釋與債務利息，有時會抵銷新合約的喜悅。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QA 2 -->
+                        <div class="qa-card" data-search="黃金 避險 實質利率 機會成本">
+                            <div class="qa-header-row">
+                                <h3>地緣與通膨升溫，為何避險資產黃金卻暴跌 20%？</h3>
+                                <span class="qa-num">02</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：地緣政治風險與通膨仍高，黃金不是最好的避險資產嗎，為什麼會跌入技術性熊市？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>實質利率攀升：</strong>此次通膨是地緣引起的能源供給衝擊，這逼迫聯準會必須維持高利率。名目利率居高不下推升了實質利率（名目利率 - 通膨預期）。</li>
+                                    <li><strong>持有機會成本上升：</strong>黃金是不配息的防禦資產，在高實質利率下，其持有機會成本大幅上升，資金更偏好買入生息的美債。</li>
+                                    <li><strong>政策環境不同：</strong>2020年大漲是因為全球無限 QE 帶來的法幣不信任，而今是聯準會努力收縮流動性，黃金的避險與對沖功能因而失效。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">黃金真正的對手是實質利率，而非通膨本身。當利率維持高企時，黃金的吸引力將持續弱於計息的美債。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Footer -->
+            <footer class="report-footer">
+                <p>投資組合終端 · 僅供參考不構成投資建議</p>
+            </footer>
+        </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP672 | 資金輪動的新風向與 MOSFET/IDM 的長前置時間 Bottleneck</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 報告終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #374151; padding-top: 10px;">
+                    <a href="index.html" style="color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                                                                                                                                                        <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='gooyai_ep717.html'">
+                    <div class="episode-meta">
+                        <span>EP717</span>
+                        <span>2026-11-25</span>
+                    </div>
+                    <div class="episode-title-text">🦪 GTA 都不敢編的黃仁勳復職劇本與長短料濾網</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep714.html'">
+                    <div class="episode-meta">
+                        <span>EP714</span>
+                        <span>2026-11-14</span>
+                    </div>
+                    <div class="episode-title-text">🥏 紅酒壓力測試與老黃辭職後的 AI 供應鏈新變數</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep711.html'">
+                    <div class="episode-meta">
+                        <span>EP711</span>
+                        <span>2026-11-04</span>
+                    </div>
+                    <div class="episode-title-text">🕊️ 完賽 10K 與 Palantir 開啟的 SI × 邊緣 AI 新賽道</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep710.html'">
+                    <div class="episode-meta">
+                        <span>EP710</span>
+                        <span>2026-10-31</span>
+                    </div>
+                    <div class="episode-title-text">🍒 萬聖節的壓力指數與詭譎盤面</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep694.html'">
+                    <div class="episode-meta">
+                        <span>EP694</span>
+                        <span>2026-09-05</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-09-05)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep686.html'">
+                    <div class="episode-meta">
+                        <span>EP686</span>
+                        <span>2026-08-09</span>
+                    </div>
+                    <div class="episode-title-text">🕸 資金輪動新風向與 800V AI 電源需求爆發</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep682.html'">
+                    <div class="episode-meta">
+                        <span>EP682</span>
+                        <span>2026-07-25</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-25)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep675.html'">
+                    <div class="episode-meta">
+                        <span>EP675</span>
+                        <span>2026-07-01</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-01)</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP672')">
+                    <div class="episode-meta">
+                        <span>EP672</span>
+                        <span>2026-06-21</span>
+                    </div>
+                    <div class="episode-title-text">資金輪動的新風向與 MOSFET/IDM 的長前置時間 Bottleneck</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep670.html'">
+                    <div class="episode-meta">
+                        <span>EP670</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">說明書的代價與 SpaceX 的夢</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep669.html'">
+                    <div class="episode-meta">
+                        <span>EP669</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">這片汪洋，還要考驗我們到什麼時候</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep668.html'">
+                    <div class="episode-meta">
+                        <span>EP668</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">Computex 的出圈與地端 AI PC 的實用主義</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep667.html'">
+                    <div class="episode-meta">
+                        <span>EP667</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">頂級品酒的語言學與 AI PC 的第二次挑戰</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep666.html'">
+                    <div class="episode-meta">
+                        <span>EP666</span>
+                        <span>2026-05-30</span>
+                    </div>
+                    <div class="episode-title-text">誰敢說他們老</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep665.html'">
+                    <div class="episode-meta">
+                        <span>EP665</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">整組做壞掉了</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep664.html'">
+                    <div class="episode-meta">
+                        <span>EP664</span>
+                        <span>2026-05-23</span>
+                    </div>
+                    <div class="episode-title-text">🐟</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+        <!-- Header Section -->
+        <header class="report-header">
+            <div class="header-meta">
+                <span class="podcast-tag">🎙️ GOOYAI Podcast</span>
+                <span class="dot-divider">·</span>
+                <span class="date-tag">2026-06-21</span>
+            </div>
+            <h1 class="episode-title">EP672 | 資金輪動的新風向與 MOSFET/IDM 的長前置時間 Bottleneck</h1>
+            <div class="header-bar"></div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+        <!-- Interactive Toolbar -->
+        <div class="toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="搜尋關鍵字...">
+            </div>
+            <button class="print-btn" onclick="window.print()">
+                <span class="print-icon">🖨️</span> 匯出 PDF 報告
+            </button>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="report-content">
+            
+            <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+            <section id="tab-intro" class="tab-content active">
+                <!-- Sponsor Card -->
+                <div class="card intro-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎁</span>
+                        <h2>本集贊助 — NordVPN 限時專屬優惠</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>本集節目由網路安全與跨境首選 <strong>NordVPN</strong> 贊助。6 月暑假旅遊旺記已經展開，不論是規劃行程還是出門在外，NordVPN 都是你不可或缺的好夥伴：<br>• <strong>旅遊省錢比價</strong>：切換不同地區或國家 IP 查詢機票與住宿，常能發現令人驚喜的隱藏優惠價格。<br>• <strong>公共 Wi-Fi 安全保障</strong>：在機場、咖啡廳或旅宿使用公共網路時，一鍵啟動 VPN 加密連線，保障付款資訊與個人帳號不被竊取。<br>• <strong>手遊與串流跨區</strong>：出國時可以一鍵切換回台灣 IP 觀看常用的串流影音，或跨區暢玩熱門遊戲並領取期間限定好禮。<br>🎁 <strong>聽眾專屬優惠</strong>：點擊節目資訊欄專屬連結 <a href="https://NordVPN.com/GGOAY1" target="_blank">NordVPN.com/GGOAY1</a> 或在結帳時輸入優惠代碼 <strong>GGOAY1</strong>，立即享有期間限定兩年方案加送四個月，並享有 30 天退款保證，零風險安心體驗！</p>
+                    </div>
+                </div>
+
+                <!-- Reflections Card -->
+                <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                    <div class="card-header">
+                        <span class="card-icon">📝</span>
+                        <h2>本集導讀 — 林口在地投資、陽台的幸運訪客與青春期叛逆期的父母心法</h2>
+                    </div>
+                    <div class="card-body">
+                        <p><strong>1. 林口小生意投資與「母雞帶小機」模式</strong><br>延續林口在地發展與創業話題，孟恭分享了他對在地小生意的投資標準。他傾向選擇「自己投身進去過、有決心」的團隊或人，而不是整天跟他不熟卻拼命套近乎的人。他正規劃在林口開一家自有的餐廳，因爲主廚實力非常強，打算採用「母雞帶小機」的模式去輔導、整合其他在地店家。他也分享了自己的投資態度：對多年前投資的某家喜劇俱樂部，他主動跟對方說分紅全部發給員工當獎金就好，若哪天能上市很好，但即便一輩子不上市，能參與有趣的生意並跟著好團隊一起成長，就已經非常榮幸且高興。<br><br><strong>2. 暑期防曬防蟲與20樓陽台的蟬鳴</strong><br>近期高溫炎熱，孟恭提醒大家出門一定要注意防曬與防中暑，他自己為了避開酷暑，甚至只在下午 4 點半後才與教練打網球。此外，他分享了一件趣事：最近家裡 20 多樓的陽台上突然飛來一隻超大且叫聲宏亮的蟬。他原本想將牠移走，但上網查詢發現「蟬進家門是吉兆」，便決定留住牠，讓這份正向的幸運能量與聽眾分享。<br><br><strong>3. 青春期叛逆期的觀察與平衡</strong><br>面對身邊親友孩子（13、14 歲）正值青春叛逆期所引發的家庭衝突，孟恭建議父母要保持耐心。他認為青春叛逆期就像是孩子「突然中邪」或「短暫著魔」的階段，最重要的是在衝突中，父母不要說出會留下永久性傷痕的話語。因為這個階段終究會過去，之後孩子仍會回歸家庭，避免在過程中留下無法彌補的言語裂痕是為人父母的重要功課。</p>
+                    </div>
+                </div>
+
+                <!-- Market Card -->
+                <div class="card market-card">
+                    <div class="card-header">
+                        <span class="card-icon">📈</span>
+                        <h2>大盤觀點 — 加權指數再創新高，多頭格局依舊穩健</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>隨著台股指數再次創下歷史新高，證實了孟恭前幾期大盤修正已結束的判斷是正確的。有些人覺得多頭結束，往往是因為自己手上的持股轉弱、被套牢或做空，而讓局部的虧損偏見影響了對整體市場大盤的判斷。然而「創高就是事實」，加權平均的指數表現依然反映了強勁的資金與市場格局。投資人不應被短期、局部的逆風蒙蔽，而應隨時關注市場的新故事、新題材，並靈活調整資產配置。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: 今日新聞整理 -->
+            <section id="tab-news" class="tab-content">
+                <div class="news-list">
+                    
+                    <!-- News 1 -->
+                    <div class="news-card" data-search="功率半導體 MOSFET IDM 轉單 聯電 世界先進 Blackwell">
+                        <div class="news-header">
+                            <h3>全球 IDM 大廠前置時間嚴重拉長，台灣 MOSFET 業者迎轉單潮</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 功率半導體</span>
+                                <span class="source-time">來源 : 10-22 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>由於 AI 伺服器（特別是 NVIDIA Blackwell / Rubin 平台）對於高壓與大電流功率元件的需求呈爆發式成長，英飛凌 (Infineon)、意法半導體 (STMicro)、安森美 (ON Semi) 以及羅姆 (Rohm) 等全球 IDM 巨頭的高階產品出現嚴重缺貨。部分料號的前置時間 (Lead time) 甚至被拉長至一年以上，甚至在系統上直接顯示「99+ 週」的極端數字。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>主晶片即便備妥，若缺乏這些功率元件，伺服器依然無法順利出貨。在嚴重的供需缺口下，全球系統廠與 ODM 開始緊急將目光轉向台灣的次級功率半導體 (MOSFET) 設計與製造商，進行緊急認證與拉貨。這波外溢效應將促使 UMC (聯電)、Vanguard (世界先進) 等 6 吋與 8 吋代工廠的產能利用率快速回升，也為台廠 MOSFET 設計業者帶來顯著的轉單商機。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 2 -->
+                    <div class="news-card" data-search="被動元件 鉭電容 鋁電容 MLCC 國巨 華新科">
+                        <div class="news-header">
+                            <h3>被動元件拍子效應顯現：電容缺口最大，二三線廠商雞犬升天</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 被動元件</span>
+                                <span class="source-time">來源 : 22-30 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>在被動元件領域，當前市場公認最缺的依然是鉭質電容、鋁質電容以及高壓高容值 MLCC。然而，市場上很多消費級的常用 MLCC 或電阻產能其實並未真正告急。但由於市場資金輪動的「拍子效應 (Tide effect)」，二、三線的消費級被動元件廠商即便本質上沒有那麼缺貨，其股價漲幅與毛利率表現反而跑贏了最缺高階特規品的龍頭大廠。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>這就像是過去 HBM (高頻寬記憶體) 最缺時，市場資金卻跑去爆炒 DDR4/DDR5 或記憶體模組廠一樣。在特定波段內，這些二、三線或消費級廠商的 EPS 與股價表現往往會因為基期低和拍子效應而出現極為兇猛的噴發。因此，我們在評估產業時不能抱持「自己最聰明，買非主流就是笨蛋」的傲慢態度，而是要尊重市場資金的選擇，保持警惕並順應趨勢。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 3 -->
+                    <div class="news-card" data-search="產業趨勢 車用電子 消費性電子 限制器 通貨膨脹 AI牛市">
+                        <div class="news-header">
+                            <h3>車用與消費性疲弱反成「限制器」，有助於 AI 牛市走得更長遠</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 產業趨勢</span>
+                                <span class="source-time">來源 : 30-38 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>目前汽車晶片與一般消費性電子產品的需求依然低迷。如果當前車用、消費性電子與 AI 三個引擎同時爆發，勢必會引發全球嚴重的通貨膨脹，進而迫使各國央行大幅升息，最終提早終結本輪多頭。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>消費性與車用的低迷，在此刻反而扮演了市場的「限制器 (Restrictor)」（類似台積電的先進封裝產能限制）。這種健康的缺陷防止了經濟過熱與資金過度暴衝，反而能讓 AI 主導的這波牛市多頭行情走得更健康、更長遠。等到後續消費性或車用板塊也迎來復甦時，將會開啟新一輪更豐富的市場想像空間。</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 3: 主題/標的觀點表 -->
+            <section id="tab-sectors" class="tab-content">
+                <div class="sector-container">
+                    
+                    <!-- Sector 1 -->
+                    <div class="sector-card" data-search="功率半導體">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>功率半導體</h3>
+                                <span class="sector-subtag">MOSFET / IDM</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 10-22 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>AI 伺服器高規需求爆發，歐美 IDM 龍頭前置時間大拉長 (99+ 週)，系統廠為避免缺料危機，將部分訂單外溢並加速認證台灣 MOSFET 及相關代工廠。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">杰力 (5299)</td>
+                                    <td>$142.50</td>
+                                    <td class="text-red">68</td>
+                                    <td class="text-red font-medium">+12.4%</td>
+                                    <td>16.5</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">大中 (6435)</td>
+                                    <td>$135.00</td>
+                                    <td class="text-red">70</td>
+                                    <td class="text-red font-medium">+15.8%</td>
+                                    <td>17.2</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">富鼎 (8261)</td>
+                                    <td>$105.50</td>
+                                    <td class="text-red">65</td>
+                                    <td class="text-red font-medium">+9.5%</td>
+                                    <td>19.1</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">世界先進 (5347)</td>
+                                    <td>$124.00</td>
+                                    <td class="text-red">74</td>
+                                    <td class="text-red font-medium">+22.1%</td>
+                                    <td>24.5</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 2 -->
+                    <div class="sector-card" data-search="被動元件">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>被動元件</h3>
+                                <span class="sector-subtag">電容 / 電阻</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-high">風險：高</span>
+                                <span class="source-tag">來源 : 22-30 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>鉭質與鋁質電容最為短缺。在資金「拍子效應」帶動下，二三線消費級 MLCC 及電阻廠商的股價表現同樣強勁，投資需注意資金輪動節奏。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">國巨 (2327)</td>
+                                    <td>$752.00</td>
+                                    <td class="text-red">73</td>
+                                    <td class="text-red font-medium">+17.8%</td>
+                                    <td>18.9</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">華新科 (2492)</td>
+                                    <td>$128.50</td>
+                                    <td class="text-red">78</td>
+                                    <td class="text-red font-medium">+30.2%</td>
+                                    <td>20.1</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">立隆電 (2472)</td>
+                                    <td>$88.20</td>
+                                    <td class="text-red">71</td>
+                                    <td class="text-red font-medium">+14.5%</td>
+                                    <td>14.8</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 4: Q&A 投資心法詳解 -->
+            <section id="tab-qa" class="tab-content">
+                <div class="qa-list">
+                    
+                    <!-- QA 1 -->
+                    <div class="qa-card" data-search="PS5 升級選購指南">
+                        <div class="qa-header-row">
+                            <h3>PS5 升級選購指南</h3>
+                            <span class="qa-num">01</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：近期釋出 GTA6 預購消息，想買 PS5，應該直接買 PS5 Pro 還是買一般的實體光碟版主機？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>如果預算許可，推薦直接升級直上 PS5 Pro 以獲得最佳的畫質與效能體驗。</li>
+                                <li>在版本選擇上，個人更推薦數位版 (Digital Edition)，可以直接透過擴充 SSD 硬碟下載數位遊戲。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">數位版遊戲不僅方便切換，且能省去實體遊戲光碟盒佔用的大量居家實體收納空間，更符合現代極簡的使用習慣。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 2 -->
+                    <div class="qa-card" data-search="機器人與自動化概念股布局時機">
+                        <div class="qa-header-row">
+                            <h3>機器人與自動化概念股布局時機</h3>
+                            <span class="qa-num">02</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：近期工具機與機器人概念股佔比有所提升，應該在此時追高，還是等財報開出來後再布局？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>機器人目前仍處於「半夢半醒」的萌芽炒作階段，二線概念股主要是跟隨題材亂飛。</li>
+                                <li>近期供應鏈（如 IPC 工業電腦、零件廠）調查顯示，機器人相關營收佔比僅在個位數左右。</li>
+                                <li>對於穩健的投資者，建議等半年到一年，營收與獲利實質顯現後再行大舉布局。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">好題材在實質獲利開出時依然會有極大的主升段空間，不需急著在題材早期無基期支撐時就重倉參與。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 3 -->
+                    <div class="qa-card" data-search="肥宅快樂水的正統之爭">
+                        <div class="qa-header-row">
+                            <h3>肥宅快樂水的正統之爭</h3>
+                            <span class="qa-num">03</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：孟恭平時除了紅酒，最喜歡什麼飲料？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>比起紅酒、清酒，個人平時長期最愛的其實是「肥宅快樂水」可樂。</li>
+                                <li>而在原味可樂與無糖可樂之間，個人更偏愛 Coke Zero (零卡可樂) 的口感。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">雖然許多人堅持可樂必須喝原汁原味才對味，但無糖可樂更適合需要健康控制且想同時享受碳酸快樂的現代人。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="report-footer">
+            <p>投資組合終端 · 僅供參考不構成投資建議</p>
+        </footer>
+    </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

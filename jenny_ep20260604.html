@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP20260604 | SpaceX正式遞表，輝達、博通又要跌了？</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Custom theme styling for Jenny's reports */
+        .sidebar {
+            background: #1e1b4b; /* Dark indigo sidebar for Jenny */
+        }
+        .episode-item.active {
+            background: #8b5cf6; /* Purple active badge */
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+        }
+        .podcast-tag {
+            background-color: #f5f3ff;
+            color: #8b5cf6;
+        }
+        .header-bar {
+            background: linear-gradient(90deg, #8b5cf6, #d8b4fe);
+        }
+        .tab-btn.active {
+            color: #8b5cf6;
+            border-bottom: 2px solid #8b5cf6;
+        }
+        .toast {
+            border-left: 4px solid #8b5cf6;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 珍妮美股終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #4338ca; padding-top: 10px;">
+                    <a href="index.html" style="color: #c084fc; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                    <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='jenny_ep20260611.html'">
+                    <div class="episode-meta">
+                        <span>EP20260611</span>
+                        <span>2026-06-11</span>
+                    </div>
+                    <div class="episode-title-text">通膨沒事黃金暴跌空頭來了？甲骨文盤後暴跌10%的真相</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260610.html'">
+                    <div class="episode-meta">
+                        <span>EP20260610</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">美股還沒跌完嗎？光通訊與美超微暴跌原因，Anthropic推出新模型Fable 5的啟示</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260609.html'">
+                    <div class="episode-meta">
+                        <span>EP20260609</span>
+                        <span>2026-06-09</span>
+                    </div>
+                    <div class="episode-title-text">反彈了該跑嗎？WWDC2026蘋果AI Siri Agent大革新</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260608.html'">
+                    <div class="episode-meta">
+                        <span>EP20260608</span>
+                        <span>2026-06-08</span>
+                    </div>
+                    <div class="episode-title-text">費半崩跌10%與台指夜盤大跌3千點，AI泡沫又要破了嗎？</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP20260604')">
+                    <div class="episode-meta">
+                        <span>EP20260604</span>
+                        <span>2026-06-04</span>
+                    </div>
+                    <div class="episode-title-text">SpaceX正式遞表，輝達、博通又要跌了？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260603.html'">
+                    <div class="episode-meta">
+                        <span>EP20260603</span>
+                        <span>2026-06-03</span>
+                    </div>
+                    <div class="episode-title-text">輝達欽點Marvell暴漲，帶飛光通股</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260602.html'">
+                    <div class="episode-meta">
+                        <span>EP20260602</span>
+                        <span>2026-06-02</span>
+                    </div>
+                    <div class="episode-title-text">一天漲6％，輝達還能繼續漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260601.html'">
+                    <div class="episode-meta">
+                        <span>EP20260601</span>
+                        <span>2026-06-01</span>
+                    </div>
+                    <div class="episode-title-text">COMPUTEX出狠招，輝達還能漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260528.html'">
+                    <div class="episode-meta">
+                        <span>EP20260528</span>
+                        <span>2026-05-28</span>
+                    </div>
+                    <div class="episode-title-text">台積電再創高，費半為何跌？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260527.html'">
+                    <div class="episode-meta">
+                        <span>EP20260527</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">美光暴漲20%，市值還能再翻倍？</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+            <!-- Header Section -->
+            <header class="report-header">
+                <div class="header-meta">
+                    <span class="podcast-tag">🎙️ 財女珍妮 美股投資學</span>
+                    <span class="dot-divider">·</span>
+                    <span class="date-tag">2026-06-04</span>
+                </div>
+                <h1 class="episode-title">EP20260604 | SpaceX正式遞表，輝達、博通又要跌了？</h1>
+                <div class="header-bar"></div>
+            </header>
+
+            <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+            <!-- Interactive Toolbar -->
+            <div class="toolbar">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="search-input" placeholder="搜尋關鍵字（例如：SpaceX、特斯拉、MPS、電源、Anthropic）...">
+                </div>
+                <button class="print-btn" onclick="window.print()">
+                    <span class="print-icon">🖨️</span> 匯出 PDF 報告
+                </button>
+            </div>
+
+            <!-- Main Content Area -->
+            <main class="report-content">
+                <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+                <section id="tab-intro" class="tab-content active">
+                    <!-- Sponsor / Greeting Card -->
+                    <div class="card intro-card">
+                        <div class="card-header">
+                            <span class="card-icon">🎁</span>
+                            <h2>本集導讀 — 臨時緊急事項與縮短播出</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>珍妮透露今天臨時有非常緊急且重要的事情需要處理，因此本集直播時間會縮短至 15 到 20 分鐘提早結束，剩餘的美股財報深度解析將在明天的節目中做詳細補遺。她再次呼籲聽眾們<strong>按讚、訂閱、開啟小鈴鐺</strong>來給予支持，也是給創作者在忙碌中前進的最大實質動力。</p>
+                        </div>
+                    </div>
+
+                    <!-- Macro Economy Card -->
+                    <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                        <div class="card-header">
+                            <span class="card-icon">📝</span>
+                            <h2>美股大盤分析 — 大型科技股拉回與聯準會升息恐慌</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>週三美股三大指數拉回，道瓊指數下跌 1.2%，S&P 500 指數下跌 0.7%，納斯達克 100 指數下跌 0.3%，但費城半導體指數逆勢上漲 1.4%，羅素 2000 指數大跌 1.3%。輝達、微軟、亞馬遜等權值巨頭均下跌 2.5% 至 3%，成為拖累大盤的主要原因。資金短期流向醫療保健、必需消費等防禦型板塊（如 WMT、COST、LLY 反彈）。</p>
+                            <p style="margin-top: 10px;">地緣政治方面，美伊談判因以色列持續打擊黎巴嫩等協議破裂而受阻，伊朗媒體指出其境內武器級濃縮鈾不得移除，令原油價格回彈至 $97.5/桶。此外，達拉斯聯儲總裁 Logan 發表鷹派言論，警告若通膨數據持續高於目標，聯準會不排除再次考慮「升息」的選項。這令美債殖利率反彈，給高估值成長股帶來回檔壓力。</p>
+                        </div>
+                    </div>
+
+                    <!-- Market View Card -->
+                    <div class="card market-card">
+                        <div class="card-header">
+                            <span class="card-icon">📈</span>
+                            <h2>投資策略觀點 — SpaceX 抽血效應與 AI 估值短期修正</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>市場上因 SpaceX 史詩級 IPO 遞表，引發了資金板塊的短暫恐慌。有空方觀點質疑這將對整體 AI 硬體板塊產生資金「抽血效應」，並懷疑未來 OpenAI、Anthropic IPO 時估值可能受挫，進而導致科技巨頭的 AI CapEx 縮水並打擊輝達需求。珍妮認為這屬於市場在高檔獲利了結時的「過度解釋」，AI 的護城河和基建剛需並未發生實質改變。</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 2: 今日新聞整理 -->
+                <section id="tab-news" class="tab-content">
+                    <div class="news-list">
+                        <!-- News 1 -->
+                        <div class="news-card" data-search="SpaceX 歷史最大 IPO 募資 750億 特斯拉 太空概念股 SPCX TSLA RKLB ASTS">
+                            <div class="news-header">
+                                <h3>人類歷史最大 IPO 來襲！SpaceX 遞表募集 750 億美元，特斯拉與太空股波動加劇</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 太空科技 / IPO 遞表</span>
+                                    <span class="source-time">來源 : 08-12 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>SpaceX 正式向 SEC 遞交 IPO 申請書，計畫出售 5.56 億股，每股定價 135 美元不設區間（不二價），合計募集 750 億美元。這將打破沙烏地阿美 294 億美元的紀錄，成為史上最大 IPO，上市後市值約達 1.8 兆美元。計畫於 6/11-6/12 掛牌（代號：SPCX）。受此影響，Rocket Lab (RKLB) 大跌 7%，AST SpaceMobile (ASTS) 下跌 9%。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>SpaceX 上市市值達 1.8 兆美元，將比特斯拉（TSLA）還大。這引發了資金排擠效應：第一，投資人擔心馬斯克精力被分流；第二，SpaceX 的「太空 AI 數據中心與 Starlink 星鏈印鈔機」的夢想比汽車大，資金有從特斯拉向 SpaceX 移動的可能。太空股近期因「利多出盡」與內部人減持（如 RKLB 高管出售價值 240 萬美元持股）出現劇烈獲利了結，買在預期、賣在實現的市場鐵律再度得到驗證。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 2 -->
+                        <div class="news-card" data-search="MPS 800VDC 電源轉換 功率半導體 輝達 MGX 生態 MPWR IFX DELTA">
+                            <div class="news-header">
+                                <h3>輝達金手指再現！電源管理晶片大廠 MPS (MPWR) 切入 MGX 平台大漲 20%</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 電源管理 / 功率半導體</span>
+                                    <span class="source-time">來源 : 15-18 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>電源管理晶片大廠 MPS（Monolithic Power Systems, MPWR）因宣布切入輝達 MGX 生態，並展示最新的 **800VDC 到 6V 的高效電源解決方案**，股價強勢暴漲 20%。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>AI 機櫃功耗從 600KW 向超高瓦數前進。傳統 AC 電源轉換在低電壓供電下會面臨電流過高、熱耗損過大、以及電源設備吞噬機櫃內部空間等物理瓶頸。升級至 **800VDC 供電架構** 能減少轉換層級，大幅降低耗損並節省空間，這讓電源轉換設備的效率與單價大增。電源供應鏈因此可切分為四層：<br>
+                                1. **功率元件**：MPS (MPWR)、Infineon (IFX) 提供高壓 SiC/GaN 晶片。<br>
+                                2. **系統整合**：Flex (FLEX)、台達電負責提供整合式電源架構機櫃。<br>
+                                3. **電力與熱管理**：Vertiv (VRT)、Eaton (ETN) 受惠於資料中心建置。<br>
+                                4. **儲能與電網**：Fluence (FLNC)、Generac (GNRC) 與輝達合作大漲。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 3 -->
+                        <div class="news-card" data-search="Anthropic OpenAI IPO 融資 估值 科技股 CLAUDE">
+                            <div class="news-header">
+                                <h3>AI 二代巨頭 Anthropic 傳最快今年 10 月 IPO！Morgan Stanley 與高盛接下組成銷</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 人工智慧 / IPO 展望</span>
+                                    <span class="source-time">來源 : 12-15 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>據彭博社透露，輝達與亞馬遜支持的 AI 獨角獸 Anthropic 已經委託摩根士丹利與高盛擔任其 IPO 的主承銷商，最快將於今年 10 月掛牌上市，開啟 AI 純軟體大模型上市先河。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>珍妮坦言，相比 SpaceX，她個人更期待 Anthropic 與 OpenAI 的上市，因為這些 AI 助理（如 Claude 3.5）是她每天都在付費訂閱且真正帶來 5 倍以上工作效率提升的實質工具。這對 AI 純軟體公司的估值是非常好的里程碑。市場空方推論「SpaceX 若估值縮水會影響 AI 融資、進而減少輝達買盤」的說法過於牽強，AI 大模型的獲利和變現進程已在大幅提前。</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 3: 主題/標的觀點表 -->
+                <section id="tab-sectors" class="tab-content">
+                    <div class="sector-container">
+                        <!-- Sector 1 -->
+                        <div class="sector-card" data-search="電源管理 功率半導體 MPS 台達電 茂達 MPWR IFX 2308 6138">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>AI 電源管理與功率半導體</h3>
+                                    <span class="sector-subtag">機櫃升級與轉換概念</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag positive">● 看多</span>
+                                    <span class="risk-tag risk-medium">風險：中</span>
+                                    <span class="source-tag">來源 : 輝達 MGX 800VDC 生態</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>AI 機櫃高功耗推動電網配電與功率半導體架構被迫從 AC 轉向高壓 800VDC。MPS（MPWR）高壓電源轉換技術成為標配，帶動半導體元件與系統整合（如台達電）的出貨單價大幅提升。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">芯源系統 (MPWR)</td>
+                                        <td>$685.20</td>
+                                        <td class="text-red">75</td>
+                                        <td class="text-red font-medium">+20.0%</td>
+                                        <td>42.5</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">台達電 (2308.TW)</td>
+                                        <td>$342.00</td>
+                                        <td>61</td>
+                                        <td class="text-red font-medium">+8.5%</td>
+                                        <td>18.4</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Sector 2 -->
+                        <div class="sector-card" data-search="太空科技 火箭 衛星 RocketLab ASTS RKLB ASTS">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>太空科技與近地軌道衛星</h3>
+                                    <span class="sector-subtag">低軌道衛星概念</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag warning">● 警告</span>
+                                    <span class="risk-tag text-red">風險：高</span>
+                                    <span class="source-tag">來源 : 利多出盡與內部人減持</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>SpaceX 將以 1.8 兆美元市值 IPO 的消息激發太空概念股先前大漲 60%。但隨著上市日接近，內部高管大舉減持（如 RKLB COO 減持）引發市場劇烈震盪，進入利多出盡的回檔期。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">Rocket Lab (RKLB)</td>
+                                        <td>$4.85</td>
+                                        <td>42</td>
+                                        <td class="text-gray">-7.0%</td>
+                                        <td>N/A</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">AST SpaceMobile (ASTS)</td>
+                                        <td>$11.20</td>
+                                        <td>44</td>
+                                        <td class="text-gray">-9.0%</td>
+                                        <td>N/A</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 4: Q&A 投資心法詳解 -->
+                <section id="tab-qa" class="tab-content">
+                    <div class="qa-list">
+                        <!-- QA 1 -->
+                        <div class="qa-card" data-search="SpaceX 特斯拉 抽血 影響 TSLA">
+                            <div class="qa-header-row">
+                                <h3>解讀 SpaceX 歷史最大 IPO 對特斯拉（TSLA）的利弊影響</h3>
+                                <span class="qa-num">01</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：SpaceX 計畫募資 750 億美元掛牌，這對同為馬斯克執掌的特斯拉（TSLA）到底是好還是壞？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>資金排擠（抽血效應）：</strong>SpaceX 有 Starlink 這種被證明為現金流乳牛的業務，還有軌道 AI 數據中心的龐大想像空間，其「畫餅」規模遠大於傳統電動車的特斯拉，因此短期會有特斯拉資金轉向 SpaceX 的壓力。</li>
+                                    <li><strong>馬斯克精力的相對分散：</strong>作為人類史上最大 IPO，馬斯克勢必會分流精力去打理 SpaceX 首秀與路演，這會加劇市場對特斯拉「疏於照顧」的疑慮。</li>
+                                    <li><strong>長線未必是壞事：</strong>如果兩者未來能像傳聞中一樣合併或達成技術深度授權，特斯拉的車用 AI 和自動駕駛數據能接入近地軌道運算，將可開拓出極大的「本夢比」新空間。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">對一般投資人而言，短期不需要在 IPO 開放當天追入 SPCX，可先在一至兩個月前佈局低基期的太空板塊。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QA 2 -->
+                        <div class="qa-card" data-search="核彈 美伊 談判 利率 聯準會 升息 雜訊">
+                            <div class="qa-header-row">
+                                <h3>如何看穿美伊談判生變、油價上漲與聯準會「升息警告」的恐慌？</h3>
+                                <span class="qa-num">02</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：面對美伊衝突升溫、霍爾木茲海峽可能封鎖以及 Logan 警告的「升息選項」，我們是否應該立刻減倉避險？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>理解地緣政治的「短暫性」：</strong>地緣政治引起的油價上漲和談判風波，在歷史上往往只是短線雜訊。川普與伊朗的談判仍在博弈，大方向並未完全惡化。</li>
+                                    <li><strong>升息警告只是「預期管理」：</strong>聯儲官員 Logan 提出升息是為了防止通膨預期脫韁，並非真正的政策轉折。目前利率高企，再次升息的門檻極高。</li>
+                                    <li><strong>大趨勢仍在 AI 基建：</strong>只要大廠（如 Google、Meta）對 AI 硬體的 CapEx 未縮減，半導體的基本面就不會動搖。地緣政治引起的股價回檔，反倒提供了優良的逢低佈局買點。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">買在預期、賣在實現。地緣政治引起的市場下跌，是清洗融資浮額的健康調整，不應盲目殺跌。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QA 3 -->
+                        <div class="qa-card" data-search="800VDC 電源轉換 AC 功率半導體 轉換效率">
+                            <div class="qa-header-row">
+                                <h3>為什麼 AI 資料中心機櫃一定要升級到 800VDC 電源轉換架構？</h3>
+                                <span class="qa-num">03</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：傳統 AC 電源分配不好嗎，為什麼 800VDC 電源管理晶片（如 MPS）大漲且成為 MGX 的必備？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>解決高功耗的物理極限：</strong>AI 伺服器機櫃功耗高達 600KW。若使用傳統 low voltage 電源，會導致電流極大，在電線上產生嚴重的電能熱損耗。</li>
+                                    <li><strong>精簡電源轉換次數：</strong>800VDC 電源架構能直接將高壓直流電送到機櫃，省略多層 AC-DC 轉換，將熱耗損降到最低，並將轉換效率提高。</li>
+                                    <li><strong>節省珍貴的機櫃空間：</strong>減少了龐大的電源設備體積，機櫃內部可以多放兩片 GPU 運算板，這對算力輸出極度重要，因此是剛性升級。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">AI 時代，電力與熱管理的升級不再是周邊配角，而是影響算力密度與建設成本的勝負手。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Footer -->
+            <footer class="report-footer">
+                <p>投資組合終端 · 僅供參考不構成投資建議</p>
+            </footer>
+        </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

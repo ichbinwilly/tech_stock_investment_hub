@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP20260528 | 台積電再創高，費半為何跌？</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Custom theme styling for Jenny's reports */
+        .sidebar {
+            background: #1e1b4b; /* Dark indigo sidebar for Jenny */
+        }
+        .episode-item.active {
+            background: #8b5cf6; /* Purple active badge */
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+        }
+        .podcast-tag {
+            background-color: #f5f3ff;
+            color: #8b5cf6;
+        }
+        .header-bar {
+            background: linear-gradient(90deg, #8b5cf6, #d8b4fe);
+        }
+        .tab-btn.active {
+            color: #8b5cf6;
+            border-bottom: 2px solid #8b5cf6;
+        }
+        .toast {
+            border-left: 4px solid #8b5cf6;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 珍妮美股終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #4338ca; padding-top: 10px;">
+                    <a href="index.html" style="color: #c084fc; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                                                                                                                                                                    <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='jenny_ep20260611.html'">
+                    <div class="episode-meta">
+                        <span>EP20260611</span>
+                        <span>2026-06-11</span>
+                    </div>
+                    <div class="episode-title-text">通膨沒事黃金暴跌空頭來了？甲骨文盤後暴跌10%的真相</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260610.html'">
+                    <div class="episode-meta">
+                        <span>EP20260610</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">美股還沒跌完嗎？光通訊與美超微暴跌原因，Anthropic推出新模型Fable 5的啟示</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260609.html'">
+                    <div class="episode-meta">
+                        <span>EP20260609</span>
+                        <span>2026-06-09</span>
+                    </div>
+                    <div class="episode-title-text">反彈了該跑嗎？WWDC2026蘋果AI Siri Agent大革新</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260608.html'">
+                    <div class="episode-meta">
+                        <span>EP20260608</span>
+                        <span>2026-06-08</span>
+                    </div>
+                    <div class="episode-title-text">費半崩跌10%與台指夜盤大跌3千點，AI泡沫又要破了嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260604.html'">
+                    <div class="episode-meta">
+                        <span>EP20260604</span>
+                        <span>2026-06-04</span>
+                    </div>
+                    <div class="episode-title-text">SpaceX正式遞表，輝達、博通又要跌了？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260603.html'">
+                    <div class="episode-meta">
+                        <span>EP20260603</span>
+                        <span>2026-06-03</span>
+                    </div>
+                    <div class="episode-title-text">輝達欽點Marvell暴漲，帶飛光通股</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260602.html'">
+                    <div class="episode-meta">
+                        <span>EP20260602</span>
+                        <span>2026-06-02</span>
+                    </div>
+                    <div class="episode-title-text">一天漲6％，輝達還能繼續漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260601.html'">
+                    <div class="episode-meta">
+                        <span>EP20260601</span>
+                        <span>2026-06-01</span>
+                    </div>
+                    <div class="episode-title-text">COMPUTEX出狠招，輝達還能漲嗎？</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP20260528')">
+                    <div class="episode-meta">
+                        <span>EP20260528</span>
+                        <span>2026-05-28</span>
+                    </div>
+                    <div class="episode-title-text">台積電再創高，費半為何跌？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260527.html'">
+                    <div class="episode-meta">
+                        <span>EP20260527</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">美光暴漲20%，市值還能再翻倍？</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+            <!-- Header Section -->
+            <header class="report-header">
+                <div class="header-meta">
+                    <span class="podcast-tag">🎙️ 財女珍妮 美股投資學</span>
+                    <span class="dot-divider">·</span>
+                    <span class="date-tag">2026-05-28</span>
+                </div>
+                <h1 class="episode-title">EP20260528 | 台積電再創高，費半為何跌？</h1>
+                <div class="header-bar"></div>
+            </header>
+
+            <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+            <!-- Interactive Toolbar -->
+            <div class="toolbar">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="search-input" placeholder="搜尋關鍵字（例如：台積電、馬飛鵝、Salesforce、Meta）...">
+                </div>
+                <button class="print-btn" onclick="window.print()">
+                    <span class="print-icon">🖨️</span> 匯出 PDF 報告
+                </button>
+            </div>
+
+            <!-- Main Content Area -->
+            <main class="report-content">
+                <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+                <section id="tab-intro" class="tab-content active">
+                    <!-- Sponsor / Greeting Card -->
+                    <div class="card intro-card">
+                        <div class="card-header">
+                            <span class="card-icon">🎁</span>
+                            <h2>本集導讀 — 財報季爆量趕稿與直播安排</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>珍妮分享今天之所以沒有露臉，是因為盤後有大量的重磅財報（特別是 Salesforce 和 Marvell）陸續公佈。為了趕在早晨上班通勤前把這些複雜數據理順並呈現給聽眾，不得不加快製作進度。如果喜歡這種即時的專業解析，請大家一定要<strong>按讚、訂閱並開啟小鈴鐺</strong>！</p>
+                        </div>
+                    </div>
+
+                    <!-- Macro Economy Card -->
+                    <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                        <div class="card-header">
+                            <span class="card-icon">📝</span>
+                            <h2>美股大盤分析 — 道瓊創歷史新高，半導體大漲後的健康拉回</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>昨日美股道瓊工業指數上漲 0.4%（182.6 點），收盤創下歷史新高。標普 500 指數微漲 0.03% 接近持平，距離歷史新高僅差一步。然而納斯達克 100 指數下跌 0.1%，費城半導體指數跌幅較大（跌 1.4%），主要受到高通、AMD、英特爾等晶片大廠拉回拖累。珍妮指出，這是因為過去一週半導體設備、車用半導體等板塊短期累積了 10% 到 20% 的巨大漲幅，在乖離率大時出現獲利了結的健康拉回是正常現象，不必過度恐慌。</p>
+                            <p style="margin-top: 10px;">債券市場方面，長天期 30 年期美債殖利率一度跌至 4.98% 後回彈至 5% 以上，仍屬近期較佳的防守位置。隨著地緣政治和減息預期不確定性降低，多個投行分析師（如高盛、大摩、德意志銀行）已紛紛將標普 500 年底的目標價上調至 <strong>8,000 點</strong>，預示下半年多頭格局依然強勁。</p>
+                        </div>
+                    </div>
+
+                    <!-- Market View Card -->
+                    <div class="card market-card">
+                        <div class="card-header">
+                            <span class="card-icon">📈</span>
+                            <h2>輝達（Nvidia）趨勢評估 — 居高思危與大週期想像</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>輝達昨日收在約 212 美元，跌幅約 1%。雖然短期出現了震盪與修正，但其長期上升趨勢並未被破壞。隨着下半年輝達 Blackwell 晶片（Vero Reuben）開始大量出貨，基本面增長將會迎來新一波的強勁催化劑。對於長期持有者而言，應保持足夠的耐心，在乖離回測至重要均線（如月線）時，依然是極具防守回報的布局良機。</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 2: 今日新聞整理 -->
+                <section id="tab-news" class="tab-content">
+                    <div class="news-list">
+                        <!-- News 1 -->
+                        <div class="news-card" data-search="台積電 先進封裝 歷史新高 ADR TSM">
+                            <div class="news-header">
+                                <h3>台積電 ADR 大漲 2.5% 創歷史新高！先進封裝與代工供不應求</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 台積電 / 半導體</span>
+                                    <span class="source-time">來源 : 08-12 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>台積電 ADR 昨日大漲 2.5%（盤中一度漲 4.4%），收在歷史新高 422 美元，展現出極強的買盤力道。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>台積電在整個半導體產業鏈中具有無可動搖的霸主地位。不論是 AMD、英特爾，還是輝達在 AI 市場上廝殺搶單，其最終的設計晶片都必須交付台積電以先進製程與 CoWoS 先進封裝代工。台積電是整個半導體鏈的「最大公約數」與利潤收割者，護城河極深，也是多頭格局的護國神山。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 2 -->
+                        <div class="news-card" data-search="馬飛鵝 Marvell 互聯 1.6T 800G 客製化晶片 光通訊 MRVL">
+                            <div class="news-header">
+                                <h3>馬飛鵝（Marvell）業績與指引雙雙大超預期！AI 推論需求引爆 1.6T 高速互聯革命</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ Marvell / 互聯晶片</span>
+                                    <span class="source-time">來源 : 盤後財報深度解析</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>馬飛鵝（Marvell, MRVL）公佈最新財報：營收年增 28% 達 24 億美元創歷史新高，營運現金流達歷史高點 6.4 億美元，數據中心營收佔比已達 76%。公司大幅上調全年營收指引至 115 億美元（年增 40%），並將 2028 財年指引上調至 165 億美元（年增 45%）。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>Marvell 正經歷高速增長，主要來自三大業務線的結構性變革：其一是**互聯業務（Connectivity）**指引增長預期從 30% 暴升至 70%。這是因為 AI 從「訓練」向「推論（推理）」移轉。混合專家模型（MoE）的多輪推論使資料中心內部資料流量爆炸，用戶的每一次 Request 都會觸發內部數十次模型調用，這對資料調度 CPU 以及高頻寬網絡（1.6T/800G）提出了剛性需求。其二，**客製化晶片（Custom ASIC）**預計 2028 年翻倍、2029 年突破 100 億美元。其三，擴大與輝達細廣子（矽光子）與 NVLink 共同開發，將光連結營收目標從 1.5 億翻倍至 3 億美元。雖然盤後因漲多大跌 5%，但長線趨勢極佳，拉回月線是絕佳買點。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 3 -->
+                        <div class="news-card" data-search="Meta 訂閱服務 Meta 1 Plus Premium 廣告變現 META">
+                            <div class="news-header">
+                                <h3>Meta 上漲 3.4%！推出付費訂閱服務，挑戰 X 與 Snapchat 的變現模式</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ Meta / 訂閱經濟</span>
+                                    <span class="source-time">來源 : 15-20 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>Meta 昨日大漲 3.4%。公司宣布推出兩大付費訂閱服務：基礎版的 Meta 1 Plus（每月 7.99 美元）與進階版的 Premium（每月 19.99 美元）。功能包括更多個人化小裝飾、故事分析顯示時間延長、客製鈴聲等。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>珍妮坦言，這些針對一般用戶的付費功能「相當雞肋，沒什麼用」。但這代表 Meta 在仿效 X 和 Snapchat 的做法，意圖降低對廣告市場週期性的單一依賴。只要有 5-10% 的高黏度用戶（如創作者和企業）轉化，就能帶來數十億美元的經常性收入。相較之下，能提升生產力的軟體訂閱（如 ChatGPT, Gemini, Claude）更具付費價值。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 4 -->
+                        <div class="news-card" data-search="Salesforce Zscaler 軟體股暴雷 股票回購 現金流 CRM ZS">
+                            <div class="news-header">
+                                <h3>軟體股寒冬？Zscaler 暴跌 30% / Salesforce 財報超預期的貓膩與現金流下修</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 軟體股 / 財務操作</span>
+                                    <span class="source-time">來源 : 盤後重磅</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>網路安全大廠 Zscaler（ZS）盤後暴跌超 30%，拖累 CrowdStrike、Palo Alto 下跌。Salesforce（CRM）財報雖然超預期，但指引與自由現金流目標雙雙大砍。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>軟體股正遭遇嚴重困境。Zscaler 業績優於預期，但下調未來自由現金流利潤率，主因是建置 AI 資料中心導致硬體資本支出暴增，壓縮了利潤。Salesforce 調整後 EPS 達 $3.88 看似亮眼，但實際上是執行了 250 億美元加速股票回購、註銷了 10% 流通股，屬於「財報股票操作」。且因為回購產生的利息，其全年現金流指引被大砍一半（至 4-5%）。軟體股仍處於明顯下降趨勢，在未站回年線前，不建議盲目抄底，機會成本過高。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 5 -->
+                        <div class="news-card" data-search="Snowflake 亞馬遜 合作 30% SNOW AWS">
+                            <div class="news-header">
+                                <h3>Snowflake 盤後大漲 30%！攜手亞馬遜 AWS 簽署五年合作大單</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ Snowflake / 雲端合作</span>
+                                    <span class="source-time">來源 : 盤後即時</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>Snowflake（SNOW）盤後股價暴力拉升 30%，成為疲軟軟體板塊中的亮點。主因是公司宣布與亞馬遜 AWS 簽署了一份長達 5 年的深度合作協議。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>Snowflake 與亞馬遜在庫存和資料倉儲產品（如 AWS Redshift）上本有競爭關係，但面對巨大的市場，兩大巨頭選擇通過聯手合作來擴大客戶覆蓋、共享生態利潤。這極大提振了市場對 Snowflake 前瞻業績的信心。詳細合作分析將在明天的節目中做深度解析。</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 3: 主題/標的觀點表 -->
+                <section id="tab-sectors" class="tab-content">
+                    <div class="sector-container">
+                        <!-- Sector 1 -->
+                        <div class="sector-card" data-search="半導體 台積電 護國神山 TSM 2330">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>半導體代工與封裝</h3>
+                                    <span class="sector-subtag">美/台半導體龍頭</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag positive">● 看多</span>
+                                    <span class="risk-tag risk-low">風險：低</span>
+                                    <span class="source-tag">來源 : 歷史新高</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>先進製程與 CoWoS 封裝產能極度緊缺，台積電（TSM）作為全球晶片龍頭的唯一代工廠，其獲利確定性最高。ADR 股價再創歷史新高 $422，具備極強的長線護城河。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">台積電 (TSM)</td>
+                                        <td>$422.00</td>
+                                        <td class="text-red">75</td>
+                                        <td class="text-red font-medium">+18.5%</td>
+                                        <td>26.5</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Sector 2 -->
+                        <div class="sector-card" data-search="互聯晶片 Marvell 1.6T MRVL">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>資料中心高速互聯</h3>
+                                    <span class="sector-subtag">美股互聯晶片龍頭</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag positive">● 看多</span>
+                                    <span class="risk-tag risk-medium">風險：中</span>
+                                    <span class="source-tag">來源 : 財報展望</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>Marvell（MRVL）互聯指引大幅調升至 70%，受惠於 AI 推論帶來的頻寬爆炸需求。客製化晶片與光連結業務預計未來兩年高速增長，提供估值提升的強勁底座。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">Marvell (MRVL)</td>
+                                        <td>$85.50</td>
+                                        <td>68</td>
+                                        <td class="text-red font-medium">+28.2%</td>
+                                        <td>32.4</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Sector 3 -->
+                        <div class="sector-card" data-search="SaaS 軟體 Zscaler Salesforce CRM ZS">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>SaaS 軟體與網路安全</h3>
+                                    <span class="sector-subtag">美股SaaS巨頭</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag warning">● 警告</span>
+                                    <span class="risk-tag text-red">風險：高</span>
+                                    <span class="source-tag">來源 : 指引保守與自由現金流下修</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>SaaS 板塊分化嚴重，ZS 和 CRM 面臨 AI 硬體設備成本上升、資本支出擴大，以及股票回購利息壓縮自由現金流利潤率的窘境，指引偏軟，股價技術形態上仍處下降趨勢。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">Salesforce (CRM)</td>
+                                        <td>$245.10</td>
+                                        <td>42</td>
+                                        <td class="text-gray">-14.5%</td>
+                                        <td>26.5</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">Zscaler (ZS)</td>
+                                        <td>$156.40</td>
+                                        <td>35</td>
+                                        <td class="text-gray">-28.0%</td>
+                                        <td>32.8</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 4: Q&A 投資心法詳解 -->
+                <section id="tab-qa" class="tab-content">
+                    <div class="qa-list">
+                        <!-- QA 1 -->
+                        <div class="qa-card" data-search="費半 軟體股 資金 輪動 避險">
+                            <div class="qa-header-row">
+                                <h3>費半大跌而軟體股反彈：解讀資金的「同池輪動」現象</h3>
+                                <span class="qa-num">01</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：為什麼昨天費半指數顯著下跌，而部分先前疲軟的軟體股（如 Snowflake 盤後）卻出現暴漲，這是否代表市場風格要發生長線轉換？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>資金池總量有限：</strong>美股市場的增量資金是有上限的。當半導體與 AI 硬體板塊漲幅過大（過去一週設備股暴漲 10-20%），資金自然會選擇高檔獲利了結。</li>
+                                    <li><strong>回流低估值板塊避險：</strong>賣出半導體的資金需要尋找去處，此時估值偏低、回測到底部的優質軟體股，便成為資金短期停靠避險的目標。</li>
+                                    <li><strong>觀察跨度應拉長：</strong>這種板塊切換通常只維持一兩天，並不代表長線趨勢轉向，投資人不能以單日表現生搬硬套，應拉長至一個月以上評估。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">資金同池輪動是多頭市場的健康特徵，硬體長線趨勢依然是多頭核心，軟體則需等待底部結構突破。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QA 2 -->
+                        <div class="qa-card" data-search="Salesforce 回購股票 流通股數 財務操作">
+                            <div class="qa-header-row">
+                                <h3>如何看穿 Salesforce（CRM）財報中「超預期」的股票回購財報操作？</h3>
+                                <span class="qa-num">02</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：Salesforce 財報顯示調整後 EPS $3.88 遠高於預期的 $3.12，為什麼股價表現卻不佳，甚至指引遭到大砍？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>加速股票回購的障眼法：</strong>Salesforce 本季執行了 250 億美元的股票回購，使流通股數年減 10%。這使得分母變小，直接將 EPS 撐高了 0.23 美元。</li>
+                                    <li><strong>現金流被負債利息壓縮：</strong>回購需要龐大資金甚至舉債，導致全年自由現金流指引被大砍至 4-5%。</li>
+                                    <li><strong>前瞻增速放緩：</strong>下一季的剩餘履約義務（cRPO）增速僅年增 14%，低於預期，顯示出其核心 SaaS 生意增長面臨瓶頸。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">買股票要買核心業務高成長的公司。單純靠一次性回購撐起 EPS 的「數字遊戲」，無法帶來長線的估值躍升。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QA 3 -->
+                        <div class="qa-card" data-search="AI推論 網絡互聯 CPU 數據流量">
+                            <div class="qa-header-row">
+                                <h3>AI 下半場「推論階段」對資料中心網路頻寬與 CPU 的實質需求</h3>
+                                <span class="qa-num">03</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：為什麼 AI 開始走向推論（推理）應用時，馬飛鵝（Marvell）的互聯業務指引會暴升至 70% 這麼驚人的數字？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>推論觸發多輪流量呼叫：</strong>在模型訓練時，資料是批次輸入的。但在推論（如 AI 代理人/混合專家模型）運作時，使用者的一次 Request 會在資料中心內部呼叫幾十次模型。</li>
+                                    <li><strong>內部流量呈指數級暴增：</strong>這導致資料中心內部的東西向（東-西）流量爆炸，對高頻寬網絡（1.6T / 800G）提出剛性需求。</li>
+                                    <li><strong>調度工作的 CPU 剛需：</strong>在大量流量調用時，負責網頁流覽與工作調度的 CPU 與客製化 ASIC 需求大增。這正是 Marvell 與台積電代工端業績高企的底層原因。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">AI 代理人推論時代，頻寬與調度晶片不再是配角，而是決定 AI 反應延遲與效能瓶頸的勝負關鍵。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Footer -->
+            <footer class="report-footer">
+                <p>投資組合終端 · 僅供參考不構成投資建議</p>
+            </footer>
+        </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

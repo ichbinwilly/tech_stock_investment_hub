@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP20260602 | 一天漲6％，輝達還能繼續漲嗎？</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Custom theme styling for Jenny's reports */
+        .sidebar {
+            background: #1e1b4b; /* Dark indigo sidebar for Jenny */
+        }
+        .episode-item.active {
+            background: #8b5cf6; /* Purple active badge */
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+        }
+        .podcast-tag {
+            background-color: #f5f3ff;
+            color: #8b5cf6;
+        }
+        .header-bar {
+            background: linear-gradient(90deg, #8b5cf6, #d8b4fe);
+        }
+        .tab-btn.active {
+            color: #8b5cf6;
+            border-bottom: 2px solid #8b5cf6;
+        }
+        .toast {
+            border-left: 4px solid #8b5cf6;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 珍妮美股終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #4338ca; padding-top: 10px;">
+                    <a href="index.html" style="color: #c084fc; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                                                                                                        <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='jenny_ep20260611.html'">
+                    <div class="episode-meta">
+                        <span>EP20260611</span>
+                        <span>2026-06-11</span>
+                    </div>
+                    <div class="episode-title-text">通膨沒事黃金暴跌空頭來了？甲骨文盤後暴跌10%的真相</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260610.html'">
+                    <div class="episode-meta">
+                        <span>EP20260610</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">美股還沒跌完嗎？光通訊與美超微暴跌原因，Anthropic推出新模型Fable 5的啟示</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260609.html'">
+                    <div class="episode-meta">
+                        <span>EP20260609</span>
+                        <span>2026-06-09</span>
+                    </div>
+                    <div class="episode-title-text">反彈了該跑嗎？WWDC2026蘋果AI Siri Agent大革新</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260608.html'">
+                    <div class="episode-meta">
+                        <span>EP20260608</span>
+                        <span>2026-06-08</span>
+                    </div>
+                    <div class="episode-title-text">費半崩跌10%與台指夜盤大跌3千點，AI泡沫又要破了嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260604.html'">
+                    <div class="episode-meta">
+                        <span>EP20260604</span>
+                        <span>2026-06-04</span>
+                    </div>
+                    <div class="episode-title-text">SpaceX正式遞表，輝達、博通又要跌了？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260603.html'">
+                    <div class="episode-meta">
+                        <span>EP20260603</span>
+                        <span>2026-06-03</span>
+                    </div>
+                    <div class="episode-title-text">輝達欽點Marvell暴漲，帶飛光通股</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP20260602')">
+                    <div class="episode-meta">
+                        <span>EP20260602</span>
+                        <span>2026-06-02</span>
+                    </div>
+                    <div class="episode-title-text">一天漲6％，輝達還能繼續漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260601.html'">
+                    <div class="episode-meta">
+                        <span>EP20260601</span>
+                        <span>2026-06-01</span>
+                    </div>
+                    <div class="episode-title-text">COMPUTEX出狠招，輝達還能漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260528.html'">
+                    <div class="episode-meta">
+                        <span>EP20260528</span>
+                        <span>2026-05-28</span>
+                    </div>
+                    <div class="episode-title-text">台積電再創高，費半為何跌？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260527.html'">
+                    <div class="episode-meta">
+                        <span>EP20260527</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">美光暴漲20%，市值還能再翻倍？</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+            <!-- Header Section -->
+            <header class="report-header">
+                <div class="header-meta">
+                    <span class="podcast-tag">🎙️ 財女珍妮 美股投資學</span>
+                    <span class="dot-divider">·</span>
+                    <span class="date-tag">2026-06-02</span>
+                </div>
+                <h1 class="episode-title">EP20260602 | 一天漲6％，輝達還能繼續漲嗎？</h1>
+                <div class="header-bar"></div>
+            </header>
+
+            <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+            <!-- Interactive Toolbar -->
+            <div class="toolbar">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="search-input" placeholder="搜尋關鍵字（例如：谷歌、波克夏、黃仁勳、Rubin、AIPC）...">
+                </div>
+                <button class="print-btn" onclick="window.print()">
+                    <span class="print-icon">🖨️</span> 匯出 PDF 報告
+                </button>
+            </div>
+
+            <!-- Main Content Area -->
+            <main class="report-content">
+                <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+                <section id="tab-intro" class="tab-content active">
+                    <!-- Sponsor / Greeting Card -->
+                    <div class="card intro-card">
+                        <div class="card-header">
+                            <span class="card-icon">🎁</span>
+                            <h2>本集導讀 — 蹭熱點的標題與開播碎碎念</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>珍妮幽默地分享，這週適逢 COMPUTEX 台北國際電腦展，影片標題非常好想：昨天是「輝達還能漲嗎？」，今天是「一天漲6％，輝達還能繼續漲嗎？」，要是明天再漲，就叫「輝達還沒漲完嗎？」，要是跌了，就叫「輝達已經漲完了嗎？」。她也分享了聽眾對於「號哥」和「小針」年齡的有趣討論，並呼籲觀眾<strong>按讚、訂閱、開啟小鈴鐺</strong>來給予節目支持。</p>
+                        </div>
+                    </div>
+
+                    <!-- Macro Economy Card -->
+                    <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                        <div class="card-header">
+                            <span class="card-icon">📝</span>
+                            <h2>美股與地緣政治 — 美伊談判疑雲與美債利率反彈</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>週一美股收盤，道瓊微漲 0.1%，S&P 500 上漲 0.3%，納斯達克 100 上漲 0.9%。在黃仁勳大會與 COMPUTEX 效應帶領下，費城半導體指數表現最為強勢。然而，羅素 2000 中小型股指數逆勢下跌 0.5%，資金高度集中的特徵明顯。</p>
+                            <p style="margin-top: 10px;">盤中市場因地緣政治消息出現恐慌：據伊朗媒體稱，鑑於以色列對黎巴嫩的持續打擊，美伊雙方已暫停通過調解員進行的談判，並揚言封鎖霍爾木茲海峽。雖然川普隨後否認有收到暫停談判的要求，但恐慌指數（VIX）與原油價格在盤中被刺激拉升，通膨與緊縮預期的復燃也使 10 年期美債殖利率反彈至 4.47%。珍妮強調，地緣政治對優質資產往往是短期噪音，反倒提供了長線逢低佈局的機會。</p>
+                        </div>
+                    </div>
+
+                    <!-- Market View Card -->
+                    <div class="card market-card">
+                        <div class="card-header">
+                            <span class="card-icon">📈</span>
+                            <h2>JP Morgan 觀點 — 鎖定具有「短缺與漲價題材」的 AI 贏家</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>摩根大通（JP Morgan）最新研究報告指出，現階段尋找 AI 受惠股時，資金最青睞「在 AI 發展過程中面臨嚴重產能瓶頸、有短缺與漲價題材」的類股。小摩特別指出了三個關鍵產業節點：</p>
+                            <p style="margin-top: 10px;">
+                                1. <strong>高頻寬記憶體（HBM）</strong>：為 AI 伺服器的核心瓶頸，美光（MU）週一上漲近 7%，三星大漲 10%，海力士持續創新高。<br>
+                                2. <strong>高速光通訊（Connectivity）</strong>：資料傳輸與頻寬瓶頸，博通（AVGO）上漲 3%，Coherent (COHR) 表現強勢。<br>
+                                3. <strong>散熱與電力（Cooling & Power）</strong>：Vertiv (VRT) 等散熱廠在短期大漲後拉回整理，若回測月線或季線是絕佳的分批佈局機會。
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 2: 今日新聞整理 -->
+                <section id="tab-news" class="tab-content">
+                    <div class="news-list">
+                        <!-- News 1 -->
+                        <div class="news-card" data-search="谷歌 融資 800億 AI基建 波克夏 認購 巴菲特 GOOG GOOGL KO">
+                            <div class="news-header">
+                                <h3>Alphabet (Google) 史詩級融資 800 億美元建 AI 基建！波克夏認購百億成為前五大持股</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 科技巨頭 / 股權融資</span>
+                                    <span class="source-time">來源 : 10-15 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>Google 母公司 Alphabet 宣布將透過三個管道募集高達 800 億美元的股權資金，全數投向 AI 基礎設施。募集方式包含 ATM 隨時發行計劃（400億）、公開增發（300億），以及向波克夏（Berkshire Hathaway）私下配售（100億美元）。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>以往科技巨頭主要以發債或強勁的自有現金流支持資本支出。此次 Google 選擇大規模股權融資，顯示 AI CapEx（Google 2026年 CapEx 預計達 1800-1900億美元）對現金流的消耗極大。而巴菲特接班人 Greg Abel 帶領波克夏認購 100 億美元，是價值投資界的里程碑。這使波克夏在 Google 的持股攀升至 266 億美元，躍升為其前五大公開持股之一，與巴菲特最愛的「可口可樂」並駕齊驅，看好 Google AI 基礎設施長期帶來穩定現金流的能力。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 2 -->
+                        <div class="news-card" data-search="黃仁勳 輝達 代理式AI Token 算力 變現 CUDA NVDA">
+                            <div class="news-header">
+                                <h3>黃仁勳 COMPUTEX 演講深度解構：算力即營收，Agentic AI 時代降臨</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 輝達 / AI 趨勢</span>
+                                    <span class="source-time">來源 : 15-20 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>黃仁勳宣示 AI 已正式跨入「Agentic AI（代理式 AI）」的實用階段。AI 公司最核心的商業模式轉變為「算力生成 Token，再把 Token 賣給客戶賺取收入」，Token 成為 AI 的最小產品計量單位。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>生產力的提升速度是驚人的。GitHub 代碼提交量從 2023 年 3 億次暴增至 2026 年初近 9 億次（3倍增長）。全球 3000 多萬名軟體工程師（薪資總額約 3 兆美元）在 AI 輔助下將產生相當於 9 兆美元的實質產出。黃仁勳認為這不會導致工程師失業，反而會擴大企業價值邊界，激發企業聘用更多「懂得使用 AI 提升生產力」的稀缺人才。Nvidia 靠 CUDA 二十年來積累的函式庫建構了無法複製的軟體護城河。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 3 -->
+                        <div class="news-card" data-search="N1X 晶片 AIPC 聯發科 台積電 Arm CPU 3nm ARM TSM 2454">
+                            <div class="news-header">
+                                <h3>輝達 AIPC 終端晶片 N1X 曝光！攜手微軟與 Arm 顛覆傳統 PC 架構</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ AIPC / 終端算力</span>
+                                    <span class="source-time">來源 : 20-25 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>Nvidia、微軟、Arm 聯合宣布 Windows on Arm 筆電 SoC (專案代號 N1X)。採用台積電 3nm 製程，配備 20核心 Arm v9 CPU 與 Blackwell GPU 架構，算力達 1 Petaflops，並由聯發科提供 CPU 與 Wi-Fi 晶片技術支援。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>N1X 晶片將原本需要在雲端超級電腦運行的推理任務直接搬到本地筆電，免去了網絡延遲與高昂的雲端 API 費用。黃仁勳預言，未來每個家庭都將配備一台 24 小時運行的個人/家庭 AI 超級電腦（如路由器一般普及）。這直接激發了 CPU 架構授權商 Arm 週一大漲 16%，硬體商 Dell 漲 10%，HPQ 漲 30%。短線上高通 (QCOM) 面臨 Windows on Arm 的激烈競爭，而傳統 x86 雙雄 Intel 與 AMD 的 PC 市佔也將面臨嚴重威脅。</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 3: 主題/標的觀點表 -->
+                <section id="tab-sectors" class="tab-content">
+                    <div class="sector-container">
+                        <!-- Sector 1 -->
+                        <div class="sector-card" data-search="AIPC 輝達 Arm 台積電 聯發科 NVDA ARM TSM 2454">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>AIPC 與 Windows on Arm 聯盟</h3>
+                                    <span class="sector-subtag">地端 AIPC 供應鏈</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag positive">● 看多</span>
+                                    <span class="risk-tag risk-medium">風險：中</span>
+                                    <span class="source-tag">來源 : COMPUTEX 大會</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>Nvidia 推出 Blackwell 架構 AIPC 晶片 N1X，利用台積電 3nm 生產並授權 Arm 架構。這帶動 PC 生態向地端超級運算轉移。Arm 作為架構方每顆晶片均可抽取授權權利金，台積電代工地位無可取代。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">輝達 (NVDA)</td>
+                                        <td>$227.80</td>
+                                        <td class="text-red">78</td>
+                                        <td class="text-red font-medium">+6.0%</td>
+                                        <td>37.5</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">Arm (ARM)</td>
+                                        <td>$149.00</td>
+                                        <td class="text-red">82</td>
+                                        <td class="text-red font-medium">+16.0%</td>
+                                        <td>55.4</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">台積電 (TSM)</td>
+                                        <td>$162.50</td>
+                                        <td>70</td>
+                                        <td class="text-red font-medium">+12.3%</td>
+                                        <td>27.5</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">聯發科 (2454.TW)</td>
+                                        <td>$1310.00</td>
+                                        <td>64</td>
+                                        <td class="text-red font-medium">+5.2%</td>
+                                        <td>18.5</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Sector 2 -->
+                        <div class="sector-card" data-search="HBM 存儲 記憶體 美光 三星 NetApp MU NTAP">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>HBM 記憶體與資料存儲管理</h3>
+                                    <span class="sector-subtag">AI 伺服器瓶頸與短缺板塊</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag positive">● 看多</span>
+                                    <span class="risk-tag risk-medium">風險：中</span>
+                                    <span class="source-tag">來源 : 小摩研究報告</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>HBM 的產能短缺與漲價題材使其成為資金最青睞的 AI 節點。地端 RTX 超級電腦配備 128GB 高規格記憶體，也極大推升了存儲與高效資料管理（如 NetApp）的需求。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">美光 (MU)</td>
+                                        <td>$134.20</td>
+                                        <td class="text-red">76</td>
+                                        <td class="text-red font-medium">+12.5%</td>
+                                        <td>10.5</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">NetApp (NTAP)</td>
+                                        <td>$148.50</td>
+                                        <td class="text-red">74</td>
+                                        <td class="text-red font-medium">+22.1%</td>
+                                        <td>24.3</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Sector 3 -->
+                        <div class="sector-card" data-search="電力 散熱 能源 Vertiv Constellation Vistra VRT CEG VST">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>AI 電力與散熱基礎設施</h3>
+                                    <span class="sector-subtag">AI 資料中心物理底座</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag neutral">● 中立</span>
+                                    <span class="risk-tag risk-medium">風險：中</span>
+                                    <span class="source-tag">來源 : 乖離修正與拉回月線</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>在黃仁勳的五層蛋糕中，電力與能源是底座。散熱（如 Vertiv）與核能發電（如 Vistra、Constellation）大漲後雖有健康整理，但長線需求強勁，拉回是極佳的介入點。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">Vertiv (VRT)</td>
+                                        <td>$98.50</td>
+                                        <td>58</td>
+                                        <td class="text-gray">-2.5%</td>
+                                        <td>38.2</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">Constellation Energy (CEG)</td>
+                                        <td>$215.00</td>
+                                        <td>54</td>
+                                        <td class="text-gray">-5.2%</td>
+                                        <td>30.5</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">Vistra (VST)</td>
+                                        <td>$85.20</td>
+                                        <td>52</td>
+                                        <td class="text-gray">-4.8%</td>
+                                        <td>28.4</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 4: Q&A 投資心法詳解 -->
+                <section id="tab-qa" class="tab-content">
+                    <div class="qa-list">
+                        <!-- QA 1 -->
+                        <div class="qa-card" data-search="Google 增資 波克夏 稀釋 算力 基建">
+                            <div class="qa-header-row">
+                                <h3>解讀 Google 砸 800 億美元股權融資的長線投資邏輯</h3>
+                                <span class="qa-num">01</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：Google 罕見地宣布進行高達 800 億美元的股權融資，這是否會顯著稀釋 EPS，波克夏出資認購 100 億的背後含義是什麼？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>AI 基礎建設是巨大的資金無底洞：</strong>在 AI 擴張的早期，僅依靠企業的自由現金流跟不上全球算力圈地的速度。稀釋少量股權來獲取龐大基建優勢，長線是利大於弊的。</li>
+                                    <li><strong>波克夏百億認購是價值投資風向標：</strong>巴菲特接班人 Greg Abel 出手認購，顯示其高度看好 Google 在 AI 基建落成後產生的穩定超額現金流回報，並對管理層配置大資金的能力投下信任票。</li>
+                                    <li><strong>Google 的持股結構變更：</strong>此筆交易後，Google 已成為波克夏的前五大公開持股之一，與可口可樂齊名。這代表 Google 的估值底層已具備價值股的防守與強大護城河屬性。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">買入 AI 基建期能大舉融資且有頂級資本背書的巨頭，是牛市中勝率極高的配置。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QA 2 -->
+                        <div class="qa-card" data-search="Vero CPU AIPC 延遲 算力 輝達 競爭">
+                            <div class="qa-header-row">
+                                <h3>輝達為何要自主研發 Vero CPU 與切入 Windows on Arm AIPC 領域？</h3>
+                                <span class="qa-num">02</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：輝達已經在 GPU 領域絕對壟斷，為何還要開發 Vero CPU，並夥同微軟與 Arm 強推 AIPC 晶片 (N1X)？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>為 Agentic AI 解決超低延遲：</strong>傳統的 CPU 架構處理系統延遲是以秒為計量單位，而 AI Agent 的多輪自動推理和任務編排需要微秒級（極低延遲）的響應。Nvidia 的 Vero CPU 是為此量身定做的。</li>
+                                    <li><strong>擺脫對 x86 (Intel/AMD) 的依賴：</strong>輝達不希望地端 AIPC 的控制權被 x86 雙雄壟斷。夥同微軟與 Arm 開發 N1X 晶片，能將超級運算本地化，免去高昂的雲端 API 計費，建立起個人的 AIPC 閉環生態。</li>
+                                    <li><strong>將超級電腦搬入家庭：</strong>黃仁勳的願景是未來每家每戶都會有一台個人 AI 超級電腦，成為 24 小時運行的個人/家庭助理，這會引爆 PC 產業自 Windows 問世以來的最大換機革命。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">個人超級電腦的標配化將在未來數年為 Arm 架構、台積電代工與 HBM 記憶體廠商帶來長線的剛性需求。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QA 3 -->
+                        <div class="qa-card" data-search="母單 加碼 操作 波動 心態 投資 測試">
+                            <div class="qa-header-row">
+                                <h3>強勢股高檔震盪與如何建立「母單 + 加碼單」的科學操盤策略</h3>
+                                <span class="qa-num">03</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：面對大漲後回檔震盪的強勢股（如輝達、Arm），或是不確定前景但有潛力的新型雲端股（如 Coreweave），該如何部署資金？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>在悲觀與震盪期建立「測試母單」：</strong>不要在大漲 6% 的當天無腦追高。可以在股價拉回、市場相對悲觀整理時，建立一部分的小倉位（母單/底倉）。這樣即使被套，因為倉位小，心態依然能保持平穩。</li>
+                                    <li><strong>等趨勢突破確認後「加碼」：</strong>當股價成功突破整理區間，或是在重要均線（如月線 20MA、季線 50MA）獲得強大支撐回彈時，再順勢加碼。</li>
+                                    <li><strong>科學控制部位平衡 (Balance)：</strong>強勢股帶來超額回報，低估值/已站上年線的底部股（如 Okta, NetApp）提供防守。兩者結合可以大幅平抑投資組合的波動。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">科學的資金配置與分批進場，能打破人性在大漲大跌中的情緒起伏，讓持股拿得更穩健。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Footer -->
+            <footer class="report-footer">
+                <p>投資組合終端 · 僅供參考不構成投資建議</p>
+            </footer>
+        </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

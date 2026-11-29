@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP668 | Computex 的出圈與地端 AI PC 的實用主義</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 報告終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #374151; padding-top: 10px;">
+                    <a href="index.html" style="color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                                                                                                                                                                                                                    <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='gooyai_ep717.html'">
+                    <div class="episode-meta">
+                        <span>EP717</span>
+                        <span>2026-11-25</span>
+                    </div>
+                    <div class="episode-title-text">🦪 GTA 都不敢編的黃仁勳復職劇本與長短料濾網</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep714.html'">
+                    <div class="episode-meta">
+                        <span>EP714</span>
+                        <span>2026-11-14</span>
+                    </div>
+                    <div class="episode-title-text">🥏 紅酒壓力測試與老黃辭職後的 AI 供應鏈新變數</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep711.html'">
+                    <div class="episode-meta">
+                        <span>EP711</span>
+                        <span>2026-11-04</span>
+                    </div>
+                    <div class="episode-title-text">🕊️ 完賽 10K 與 Palantir 開啟的 SI × 邊緣 AI 新賽道</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep710.html'">
+                    <div class="episode-meta">
+                        <span>EP710</span>
+                        <span>2026-10-31</span>
+                    </div>
+                    <div class="episode-title-text">🍒 萬聖節的壓力指數與詭譎盤面</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep694.html'">
+                    <div class="episode-meta">
+                        <span>EP694</span>
+                        <span>2026-09-05</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-09-05)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep686.html'">
+                    <div class="episode-meta">
+                        <span>EP686</span>
+                        <span>2026-08-09</span>
+                    </div>
+                    <div class="episode-title-text">🕸 資金輪動新風向與 800V AI 電源需求爆發</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep682.html'">
+                    <div class="episode-meta">
+                        <span>EP682</span>
+                        <span>2026-07-25</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-25)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep675.html'">
+                    <div class="episode-meta">
+                        <span>EP675</span>
+                        <span>2026-07-01</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-01)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep672.html'">
+                    <div class="episode-meta">
+                        <span>EP672</span>
+                        <span>2026-06-21</span>
+                    </div>
+                    <div class="episode-title-text">資金輪動的新風向與 MOSFET/IDM 的長前置時間 Bottleneck</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep670.html'">
+                    <div class="episode-meta">
+                        <span>EP670</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">說明書的代價與 SpaceX 的夢</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep669.html'">
+                    <div class="episode-meta">
+                        <span>EP669</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">這片汪洋，還要考驗我們到什麼時候</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP668')">
+                    <div class="episode-meta">
+                        <span>EP668</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">Computex 的出圈與地端 AI PC 的實用主義</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep667.html'">
+                    <div class="episode-meta">
+                        <span>EP667</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">頂級品酒的語言學與 AI PC 的第二次挑戰</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep666.html'">
+                    <div class="episode-meta">
+                        <span>EP666</span>
+                        <span>2026-05-30</span>
+                    </div>
+                    <div class="episode-title-text">誰敢說他們老</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep665.html'">
+                    <div class="episode-meta">
+                        <span>EP665</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">整組做壞掉了</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep664.html'">
+                    <div class="episode-meta">
+                        <span>EP664</span>
+                        <span>2026-05-23</span>
+                    </div>
+                    <div class="episode-title-text">🐟</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+        <!-- Header Section -->
+        <header class="report-header">
+            <div class="header-meta">
+                <span class="podcast-tag">🎙️ GOOYAI Podcast</span>
+                <span class="dot-divider">·</span>
+                <span class="date-tag">2026-06-13</span>
+            </div>
+            <h1 class="episode-title">EP668 | Computex 的出圈與地端 AI PC 的實用主義</h1>
+            <div class="header-bar"></div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+        <!-- Interactive Toolbar -->
+        <div class="toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="搜尋關鍵字（例如：Computex、黃仁勳、Blackwell、RTX PC、ROG眼鏡、機櫃）...">
+            </div>
+            <button class="print-btn" onclick="window.print()">
+                <span class="print-icon">🖨️</span> 匯出 PDF 報告
+            </button>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="report-content">
+            
+            <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+            <section id="tab-intro" class="tab-content active">
+                <!-- Sponsor Card -->
+                <div class="card intro-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎁</span>
+                        <h2>本集贊助 — Saily eSIM 國際旅遊上網助手</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>本集節目由知名網路安全團隊 Nord Security 旗下 <strong>Saily eSIM</strong> 贊助。出國旅遊網路導航是求生第一要務，告別排隊買實體網卡或繁瑣的換卡程序：</p>
+                        <p style="margin-top: 10px;">
+                            • <strong>簡單易用</strong>：出國前在台灣透過 App 快速下載設定，落地直接連線上網，不需插拔針與卡片。<br>
+                            • <strong>流量即時監控</strong>：在 App 內可隨時追蹤用量，用完即時加購，覆蓋全球超過 200 個國家和地區。<br>
+                            • <strong>系統無縫切換</strong>：iOS 系統支援原生 eSIM 自動切換，出國自動套用旅遊方案，回國自動切回本地方案。<br>
+                            🎁 <strong>專屬優惠</strong>：現在下載 Saily App 輸入優惠代碼 <strong>GOOAYE</strong> 即可享聽眾限定折扣。讓您的出國網路安全又順暢！
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Reflections Card -->
+                <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                    <div class="card-header">
+                        <span class="card-icon">📝</span>
+                        <h2>本集導讀 — Computex 實用主義回歸與「出圈」機會</h2>
+                    </div>
+                    <div class="card-body">
+                        <p><strong>1. Computex 的「出圈」現象</strong><br>
+                        針對網路上有聲音批評 Computex 湧入過多「非圈內人、一般百姓與追星族（黃仁勳粉絲）」，導致現場第一線人員無效溝通增加。孟恭認為「出圈」是極大的好事。一個產業要蓬勃發展，必須吸引圈外人的注意。看似不相關的普通人可能就是未來的潛在客戶，例如高中生回去向擔任決策者的父親提及技術，進而為企業帶來採購案。只要人潮進來，產業產生的邊際利潤與機會就會成倍成長。</p>
+                        
+                        <p style="margin-top: 15px;"><strong>2. 實用主義的科技進步</strong><br>
+                        過去一兩年科技展會充斥著打高空的 AI 概念，如各種機器狗、人形機器人或不明所以的 AI 加密貨幣，讓人擔憂 AI 泡沫。然而今年的 Computex 走向了極致的實用主義：所有的展示都是實實在在、能直接優化工作效率、提升生產力的具體軟硬體。這種「Shut up and take my money」的感受，標誌著 AI 已經從純作夢題材全面落地為實質產品。</p>
+                    </div>
+                </div>
+
+                <!-- Market Card -->
+                <div class="card market-card">
+                    <div class="card-header">
+                        <span class="card-icon">📈</span>
+                        <h2>大盤看法 — 融資大清算，台股夜盤大洗盤有利籌碼健康</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>台指期夜盤在短時間內出現大場面，跌幅一度摸到 -10% 跌停限制，隨後拉回至 -6%。孟恭指出，這種洗盤雖然會造成短線陣痛，甚至導致大量融資開太大的投機散戶、做高股息槓桿的部位被強制斷頭自殺，但從籌碼面看，跌是必然且健康的。在 Computex 現場看到的產業基本面非常強勁，並無任何結構性問題。因此，對於沒有開大槓桿、抱現股的長期投資者，利用這波下跌出清浮額（槓桿仔），正好是清理籌碼的落底前哨戰，不必過度恐慌。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: 今日新聞整理 -->
+            <section id="tab-news" class="tab-content">
+                <div class="news-list">
+                    
+                    <!-- News 1 -->
+                    <div class="news-card" data-search="NVIDIA TICC Enterprise Blackwell CPU LPU 機櫃">
+                        <div class="news-header">
+                            <h3>NVIDIA Enterprise 機櫃與硬體架構觀展心得</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ AI 硬體 / 伺服器機櫃</span>
+                                <span class="source-time">來源 : 10-25 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>NVIDIA 今年於 TICC 舉辦 Enterprise 私展。展出重點包括龐大的 Blackwell CPU/GPU 機櫃（用於 Agentic AI 協同調度，因目前 Agentic 工作流尚未優化完畢常撞牆，需要大量 CPU 進行任務派遣）；此外，LPU（Liquid cooling/Linkage Processing Unit）機櫃預計年出貨量達 1 萬至 1.5 萬台，唯目前多數關鍵互連組件在展場中均被黑色散熱板遮蔽防洩密。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>雖然軟體優化可能在未來降低單次任務的運算需求，但根據 Jevons Paradox（傑文斯悖論），運算成本下降將爆發出指數級的 AI 應用場景，整體伺服器與機櫃元件需求量只會持續暴增。另外，機櫃內部的高速訊號傳輸結構（如 Midplane 中介背板、正交結構以及 Cu 銅導線高速互連技術）是業界技術難點，隨地緣政治和工藝門檻演進，是長線值得關注的硬體核心。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 2 -->
+                    <div class="news-card" data-search="AtoB Adobe 合作 軟體股 淘汰 RTX PC 算力">
+                        <div class="news-header">
+                            <h3>Adobe 攜手 NVIDIA 闢謠「AI淘汰論」，軟體工作流直觀躍升</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 軟體股 / AI 應用</span>
+                                <span class="source-time">來源 : 25-35 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>先前市場普遍認為生成式 AI 將徹底淘汰 Adobe (AtoB) 等傳統創意軟體巨頭。然而 Computex 上，NVIDIA 與 Adobe 展示了深度合作成果：利用 RTX PC 的 Local GPU 算力加速，使 Adobe Premiere Pro 與 Photoshop 的渲染、剪片切鏡、圖像生成速度提升 3 到 5 倍。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>這打破了「AI 全自動化將取代人類」的極端幻想。AI 發文、AI 剪片若完全全自動化，會喪失人格特質，淪為乏味且觸及率極低的 "AI Slop"。今年展會反映出「人重回舞台正中間」，AI 是加速人類創意、提升工作流效率 the 工具。被視為夕陽的 Adobe 透過深度底層優化重回主流合作，顯示具備專家數據的優質軟體服務商在硬體加持下依然有深厚的護城河。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 3 -->
+                    <div class="news-card" data-search="RTX PC N1X N1 記憶體 邊緣運算 Edge AI 5070 GTA6">
+                        <div class="news-header">
+                            <h3>RTX AI 筆電規格分水嶺：記憶體容量是硬傷</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 邊緣運算 / 地端筆電</span>
+                                <span class="source-time">來源 : 35-45 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>聯發科與 NVIDIA 合作開發的消費端筆電晶片即將上市，規格分為高規 N1X（單機台幣 9-10 萬）與低規 N1（單機 5-6 萬）。N1X 提供巨大的 Unified Memory（統一記憶體）共享架構。這台晶片效能等同於 RTX 5070，不僅能執行 Local 端的 Agentic AI 模型，未來也能無痛暢玩 GTA 6 等 3A 大作。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>消費者若想入手地端 AI 筆電，<strong>必須直接購買頂規 N1X 版本</strong>。因為 Local 跑 AI 模型與高畫質補幀極度依賴 Unified Memory 容量，若買了低規 N1 將會因記憶體瓶頸導致卡頓，重蹈先前高通 AI 筆電銷量不佳的覆轍。對於重度 AI 使用者（如每期支付數千月費爬資料的人），買一台頂規 RTX 筆電跑地端模型，省下的雲端 Token 費在 10 個月內即可回本。</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 3: 主題/標的觀點表 -->
+            <section id="tab-sectors" class="tab-content">
+                <div class="sector-container">
+                    
+                    <!-- Sector 1 -->
+                    <div class="sector-card" data-search="機櫃 PCB 中介板 正交背板 CCL 金像電">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>伺服器機櫃高速互連 PCB</h3>
+                                <span class="sector-subtag">Midplane 中介板與正交背板技術</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 15-25 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>隨著機櫃傳輸速率邁向 112G/224G，傳統銅纜連接器由於工藝極其複雜，機櫃正朝無纜化的「中介背板（Midplane）」與「正交背板」演進，Rubin 世代 PCB 層數將迎來暴增，高階 PCB 龍頭產值將大幅躍升。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="stock-name">金像電 (2368)</td>
+                                    <td>$215.50</td>
+                                    <td>68</td>
+                                    <td class="text-red font-medium">+12.3%</td>
+                                    <td>19.8</td>
+                                </tr>
+                                <tr>
+                                    <td class="stock-name">滬士電子 (002463)</td>
+                                    <td>$38.40</td>
+                                    <td>74</td>
+                                    <td class="text-red font-medium">+28.5%</td>
+                                    <td>24.2</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 2 -->
+                    <div class="sector-card" data-search="RTX PC 聯發科 華碩 ROG 5070">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>消費端地端 AI PC</h3>
+                                <span class="sector-subtag">RTX N1X 高階筆電與輕量 AR 眼鏡</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-low">風險：低</span>
+                                <span class="source-tag">來源 : 35-50 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>高規格 RTX AI 電競筆電（N1X 具備高容量統一記憶體與 5070 等效顯卡）能夠無縫兼顧本地 AI 生產力與遊戲娛樂，成功機率極高。此外，華碩 ROG 展出的輕量化 AR 眼鏡，顯示效果媲美 Apple Vision Pro 但重量極輕，極具商業潛力。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="stock-name">華碩 (2357)</td>
+                                    <td>$495.00</td>
+                                    <td>65</td>
+                                    <td class="text-red font-medium">+8.5%</td>
+                                    <td>15.2</td>
+                                </tr>
+                                <tr>
+                                    <td class="stock-name">聯發科 (2454)</td>
+                                    <td>$1280.00</td>
+                                    <td>70</td>
+                                    <td class="text-red font-medium">+14.2%</td>
+                                    <td>21.5</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 4: Q&A 投資心法詳解 -->
+            <section id="tab-qa" class="tab-content">
+                <div class="qa-list">
+                    
+                    <!-- QA 1 -->
+                    <div class="qa-card" data-search="融資 槓桿 夜盤 跌停 股息">
+                        <div class="qa-header-row">
+                            <h3>面對夜盤跌停大場面與槓桿部位處理</h3>
+                            <span class="qa-num">01</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：台指期夜盤暴跌、週一將迎來大洗盤，此時投資人該如何自處？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                <li><strong>嚴控槓桿</strong>：股市大跌時，受傷最重的一向是超額融資與使用高槓桿的投資者，甚至有部分高股息質押套利的人在此時面臨斷頭自殺。保持現股交易、保留充足現金是活下來的基本條件。</li>
+                                <li><strong>基本面未變</strong>：Computex 所揭示的 AI 及硬體產業趨勢毫無敗象。只要基本面沒有壞，短期的價格回檔只是「籌碼的清洗」而非「價值的終結」。</li>
+                                <li><strong>清洗浮額是好事</strong>：當槓桿仔與高投機資金被大跌清場後，大盤籌碼會重新趨於健康，有利於後續行情的穩健上攻。</li>
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">嚴禁融資追高，在市場舒服時隨時做好承受下跌的心理準備，抱緊現股即可安然渡過波折。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 2 -->
+                    <div class="qa-card" data-search="物理治療 呼吸 腹式呼吸 訓練 痠痛">
+                        <div class="qa-header-row">
+                            <h3>投資小農的腰酸背痛與功能性復健</h3>
+                            <span class="qa-num">02</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：小農聽眾深受腰酸背痛困擾。孟恭自己是如何解決久坐痠痛問題的？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                <li><strong>尋求專業物理治療與功能性訓練</strong>：久坐的背痛、下背痛不是「年紀到了」的必然結果，而是可以透過物理治療、功能性訓練（Functional Training）與伸展來根治的。</li>
+                                <li><strong>呼吸法調整（腹式呼吸至後背）</strong>：下背痛常與不正確的呼吸模式有關。學習在吸氣時，讓氣流向後背鼓起、頂住靠背（可以把拳頭放在下背頂住吸氣體驗），能迅速釋放背部壓力。</li>
+                                <li><strong>針對性肌肉強化</strong>：例如孟恭的左下背弱是因打網球揮拍造成，需要做具備阻力、膝蓋頂物扭轉的「箭步蹲（弓箭步）」來拉回骨盆與臀大肌，恢復身體平衡。</li>
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">久坐痠痛是可以被主動解決的。不要擺爛，積極尋求功能性訓練與物理治療，找出結構性病灶並加以鍛鍊。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="report-footer">
+            <p>投資組合終端 · 僅供參考不構成投資建議</p>
+        </footer>
+    </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

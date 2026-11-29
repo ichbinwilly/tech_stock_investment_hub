@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP714 | 🥏 紅酒壓力測試與老黃辭職後的 AI 供應鏈新變數</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 報告終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #374151; padding-top: 10px;">
+                    <a href="index.html" style="color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                                                        <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='gooyai_ep717.html'">
+                    <div class="episode-meta">
+                        <span>EP717</span>
+                        <span>2026-11-25</span>
+                    </div>
+                    <div class="episode-title-text">🦪 GTA 都不敢編的黃仁勳復職劇本與長短料濾網</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP714')">
+                    <div class="episode-meta">
+                        <span>EP714</span>
+                        <span>2026-11-14</span>
+                    </div>
+                    <div class="episode-title-text">🥏 紅酒壓力測試與老黃辭職後的 AI 供應鏈新變數</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep711.html'">
+                    <div class="episode-meta">
+                        <span>EP711</span>
+                        <span>2026-11-04</span>
+                    </div>
+                    <div class="episode-title-text">🕊️ 完賽 10K 與 Palantir 開啟的 SI × 邊緣 AI 新賽道</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep710.html'">
+                    <div class="episode-meta">
+                        <span>EP710</span>
+                        <span>2026-10-31</span>
+                    </div>
+                    <div class="episode-title-text">🍒 萬聖節的壓力指數與詭譎盤面</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep694.html'">
+                    <div class="episode-meta">
+                        <span>EP694</span>
+                        <span>2026-09-05</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-09-05)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep686.html'">
+                    <div class="episode-meta">
+                        <span>EP686</span>
+                        <span>2026-08-09</span>
+                    </div>
+                    <div class="episode-title-text">🕸 資金輪動新風向與 800V AI 電源需求爆發</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep682.html'">
+                    <div class="episode-meta">
+                        <span>EP682</span>
+                        <span>2026-07-25</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-25)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep675.html'">
+                    <div class="episode-meta">
+                        <span>EP675</span>
+                        <span>2026-07-01</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-01)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep672.html'">
+                    <div class="episode-meta">
+                        <span>EP672</span>
+                        <span>2026-06-21</span>
+                    </div>
+                    <div class="episode-title-text">資金輪動的新風向與 MOSFET/IDM 的長前置時間 Bottleneck</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep670.html'">
+                    <div class="episode-meta">
+                        <span>EP670</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">說明書的代價與 SpaceX 的夢</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep669.html'">
+                    <div class="episode-meta">
+                        <span>EP669</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">這片汪洋，還要考驗我們到什麼時候</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep668.html'">
+                    <div class="episode-meta">
+                        <span>EP668</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">Computex 的出圈與地端 AI PC 的實用主義</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep667.html'">
+                    <div class="episode-meta">
+                        <span>EP667</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">頂級品酒的語言學與 AI PC 的第二次挑戰</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep666.html'">
+                    <div class="episode-meta">
+                        <span>EP666</span>
+                        <span>2026-05-30</span>
+                    </div>
+                    <div class="episode-title-text">誰敢說他們老</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep665.html'">
+                    <div class="episode-meta">
+                        <span>EP665</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">整組做壞掉了</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep664.html'">
+                    <div class="episode-meta">
+                        <span>EP664</span>
+                        <span>2026-05-23</span>
+                    </div>
+                    <div class="episode-title-text">🐟</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+        <!-- Header Section -->
+        <header class="report-header">
+            <div class="header-meta">
+                <span class="podcast-tag">🎙️ GOOYAI Podcast</span>
+                <span class="dot-divider">·</span>
+                <span class="date-tag">2026-11-14</span>
+            </div>
+            <h1 class="episode-title">EP714 | 🥏 紅酒壓力測試與老黃辭職後的 AI 供應鏈新變數</h1>
+            <div class="header-bar"></div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+        <!-- Interactive Toolbar -->
+        <div class="toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="搜尋關鍵字...">
+            </div>
+            <button class="print-btn" onclick="window.print()">
+                <span class="print-icon">🖨️</span> 匯出 PDF 報告
+            </button>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="report-content">
+            
+            <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+            <section id="tab-intro" class="tab-content active">
+                <!-- Sponsor Card -->
+                <div class="card intro-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎁</span>
+                        <h2>NordVPN — 網路資安與帳號風控專屬優惠（優惠碼：gooaye）</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>本集由 NordVPN 贊助。11 月進入盤點全年投資績效的時節，許多投資人買股票懂得做風控、研究財報與評估風險，但面對股票 App、網銀與信用卡等網路帳號，卻常一組密碼用十年、亂點陌生連結，讓風控在收盤後「直接下班」。NordVPN 除了可切換各國伺服器（出國連回台灣使用熟悉服務、或在咖啡廳與機場連公共 Wi-Fi 時加密連線防攔截），還具備兩大實用功能：①威脅防護——阻擋已知釣魚網站、惡意網站與惡意下載，降低踩雷機率；②暗網監測——偵測到電子郵件相關資訊出現在外洩資料庫時主動提醒，讓用戶及時更換密碼並開啟雙重驗證。單一帳號最多可同時連接 10 台裝置（手機、電腦、平板、Smart TV），並採無日誌政策保障隱私。透過專屬連結 nordvpn.com/gooaye 或結帳輸入優惠碼「gooaye」享股癌專屬優惠與首次訂閱 30 天退款保證。此外，節目也替老朋友「優勢資本」宣傳交易員徵才：順利通關培訓的交易員，三個月可累積漸進式薪資達 40 萬元，適合對交易有熱忱的朋友挑戰。</p>
+                    </div>
+                </div>
+
+                <!-- Reflections Card -->
+                <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                    <div class="card-header">
+                        <span class="card-icon">📝</span>
+                        <h2>紅酒入坑的實戰「壓力測試」與 AI 時代對「靈魂」的識別</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>孟恭開場提到近期因頻繁運動、抵抗力提升，處於「聲音沙啞像要感冒、卻一直沒真正發病」的狀態。接著分享前一天將幾個月來累積的紅酒知識投入實戰「壓力測試」：為與一位遊戲開發領域的 Founder 洽談合作（肖楠資本／金兆近期凝聚了超出預期的資金力量，AUM 已達標並能全額 Cover，反而更積極尋找優秀團隊），事前進行了細膩的情蒐——了解對方團隊結構、飲食喜好與地雷，並預訂有包廂的台菜餐廳。考量對方是帶點反骨與探索精神的遊戲開發者，而非單純追求名牌標籤（Price Tag）、只拍酒王酒后的類型，孟恭特別搭配三支具故事性的酒單：① 2018 Anne Gros Richebourg（花香奔放、略帶脂粉氣息的新鮮美好風味，尾韻較短）；② 1998 Biondi-Santi Brunello di Montalcino（阿公級老酒，Sangiovese 厚皮葡萄帶來厚重口感與綿長尾韻，照顧重口味愛好者）；③ 2016 Château Ausone（Cabernet Franc 與 Merlot 混釀，順口中庸、開瓶帶奶香；孟恭也藉電影《Sideways》主角表面貶抑 Merlot、私下珍藏的白馬堡卻富含 Merlot 的反諷，分享自己不搞鄙視鏈、勇於嘗試的態度）。結果對方是個超級 Easy-going、單純熱情的創業者，但「禮多人不怪」，最終促膝長談達成良好共識。孟恭由此感觸：在 AI 工具槓桿下，Coding 或翻譯等技術都有標準答案，但聊幾句就能分辨對方是不是「看 AI 現學的一日粉絲」；真正無法被 AI 取代的是「有沒有靈魂」——包含過往累積的真知灼見、有所為有所不為的堅持、信守承諾（Deliver Promise）的誠信，以及把人生經歷化為養分「說故事打動人」的能力。</p>
+                    </div>
+                </div>
+
+                <!-- Market Card -->
+                <div class="card market-card">
+                    <div class="card-header">
+                        <span class="card-icon">📈</span>
+                        <h2>老黃辭職震撼彈與「風起雲湧」的高波動盤面：避開風暴第一排</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>近期盤面表現不佳、波動劇烈，連身邊做動能交易的朋友都因行情缺乏延續性而哀號。市場從過去「大唐盛世、Fun and Games」的順風局，進入各種突發變數交織的「風起雲湧」階段——雖然今年整體 YTD 績效依舊亮眼（台股表現極佳，美股自 7 月創高後則偏悶），但年底至明年仍不斷拋出震撼彈。面對 NVIDIA 創辦人黃仁勳（老黃）突然辭職引發的劇烈震盪（消息當下市場甚至一度視作「利空出盡」暴力反彈，打臉社群上全面看崩的膝反射言論），孟恭提醒市場永遠會提前 Pricing，切勿輕易下定論。操作策略上，由於晶片板塊波動與風險急遽放大，他選擇先行減碼、避開海景第一排受衝擊的晶片股，避免陷入「GPU 下、ASIC 與 AMD 上，若後續調查轉折又反手雙巴」的短線泥淖，轉而將資金移往不受此消彼長直接衝擊的題材（如上集提及 SpaceX 合作將伺服器打上太空的軌道資料中心／Kestrel 概念等），先退到一旁冷靜觀察局勢演變。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: 今日新聞整理 -->
+            <section id="tab-news" class="tab-content">
+                <div class="news-list">
+                    
+                    <!-- News 1 -->
+                    <div class="news-card" data-search="NVIDIA NVDA 黃仁勳 老黃 辭職 Founder Mode 本益比 Buyback">
+                        <div class="news-header">
+                            <h3>老黃（黃仁勳）閃電辭職：利空出盡反彈背後的長線敘事改變</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ AI 晶片 / 企業治理</span>
+                                <span class="source-time">來源 : 11-18 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>NVIDIA 創辦人黃仁勳（老黃）因捲入桃色與疑似中國間諜（Chinese spy）相關調查風波而閃電辭職。消息公布當下，市場並未如社群媒體預期的全面崩盤，反而以「利空出盡」拉出一波強勁反彈；同時 NVIDIA 遠期本益比已跌破 10 倍，市場亦傳出可能啟動庫藏股（Buyback）護盤的風聲。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>短線搶反彈無可厚非，但長線 Narrative 勢必改變。網路酸民常說「沒有人是不可取代的」，但孟恭強烈反駁：老黃採取極度扁平的組織管理（一人直接對數十位主管）且未培養接班人，他兼具「瘋狗般拿鞭子逼推供應鏈規格」、「與供應鏈吃飯綁定龐大產能的話語權」以及「敢冒高風險進行技術大躍進」的 Founder Mode 特質。少了老黃，NVIDIA 很難維持過去的超高速衝刺。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 2 -->
+                    <div class="news-card" data-search="黃仁勳 創業 Tim Cook Apple 供應鏈 賣壓 接班人">
+                        <div class="news-header">
+                            <h3>老黃若另起爐灶創業 vs.「供應鏈管理大師」接班的極端劇本推演</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 半導體 / 市場推演</span>
+                                <span class="source-time">來源 : 18-28 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>針對老黃離開後的局勢，孟恭推演數種可能劇本：①調查尚未結束即倉促辭職，不排除一個月後若釐清並非間諜問題、安頓好家庭後重返公司；②若老黃不回歸甚至決定「出來創業」，不少視他為財神爺的 NVIDIA 核心員工願意跟隨跳槽，且老黃（持股約 3% 多）與配偶若因離婚或創業籌資而拋售股票，將帶來沉重賣壓；③市場外資與美國總統圈傳出可能找 Tim Cook 等「供應鏈管理大師」接手。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>最理想的劇本是老黃接受應有懲處後回歸帶領公司；最壞的劇本則是「老黃出去創業＋派供應鏈管理大師接管 NVIDIA」。觀察 Apple 伺服器供應鏈可知，Apple 把伺服器當消費級筆電般做得極致精美、排線雷雕一絲不苟，卻不願在規格上瘋狂衝刺，且極力壓榨供應鏈價格。市場要的是敢畫大餅、賣夢、開拓 TAM 的狂人（如老黃、馬斯克），若由守成型管理大師接手，將加速供應鏈進入標準化與削價競爭。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 3 -->
+                    <div class="news-card" data-search="Out of China OOC 台股供應鏈 CCL 銅箔基板 液冷 散熱 Rubin ASIC AMD">
+                        <div class="news-header">
+                            <h3>台系供應鏈受惠主因是 OOC（Out of China）政策，「規格領頭羊」最需當心</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ AI 供應鏈 / 地緣政治</span>
+                                <span class="source-time">來源 : 21-24 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>外界擔憂老黃下台後，台灣 AI 供應鏈將失去能見度與世界舞台；同時盤面上 ASIC 與 AMD 因市場預期 NVIDIA 受調查將掉單而立刻噴出。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>把台灣供應鏈崛起完全歸功於老黃是過度誇大，真正的核心驅動力是美國「Out of China（OOC）／American First」去中化政策——否則以中國廠商的內捲能力與低環保顧慮，板子與組裝完全能做得更好（接下來記憶體就會看到類似狀況）。真正因老黃下台而需要小心的，是「每次跟著老黃瘋狂開規格、估值最貴的技術躍進型領頭羊公司」（如高階銅箔基板 CCL、高速材料、從氣冷一路跳到 Rubin 100% 液冷的散熱先鋒），因為市場過去願意給予高倍數本益比，是相信老黃開什麼科幻規格他們就能兌現，如今這個信仰正被動搖。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 4 -->
+                    <div class="news-card" data-search="SpaceX 太空伺服器 Kestrel 軌道資料中心 避風港">
+                        <div class="news-header">
+                            <h3>太空資料中心／軌道伺服器：避開晶片多空混戰的另類題材</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 太空 AI / 另類題材</span>
+                                <span class="source-time">來源 : 24-26 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>延續上集討論的 SpaceX 合作將伺服器打上太空（Kestrel / 太空軌道伺服器相關概念），雖然目前整體量體仍不大，但在近期動盪盤勢中相對獨立於晶片人事風暴。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>當市場在 GPU 與 ASIC／AMD 之間因消息面反覆拉扯時，這類不處於晶片多空交火第一排的題材，反而成為孟恭現階段將資金移往避風並持續觀察的方向。</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 3: 主題/標的觀點表 -->
+            <section id="tab-sectors" class="tab-content">
+                <div class="sector-container">
+                    
+                    <!-- Sector 1 -->
+                    <div class="sector-card" data-search="AI 晶片與加速器 (GPU vs. ASIC)">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>AI 晶片與加速器 (GPU vs. ASIC)</h3>
+                                <span class="sector-subtag">老黃辭職引發短線強弱易位</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag warning">● 警告</span>
+                                <span class="risk-tag risk-high">風險：高</span>
+                                <span class="source-tag">來源 : 11-28 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>NVIDIA 雖跌至遠期本益比 10 倍以下並具利空出盡反彈與庫藏股想像，但失去 Founder Mode 恐動搖長線敘事；AMD 與 ASIC 短線受惠轉單預期而噴出，惟後續若調查轉折又可能反轉，波動極大，孟恭選擇先減碼觀望。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">NVIDIA (NVDA)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">AMD (AMD)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 2 -->
+                    <div class="sector-card" data-search="高規 AI 硬體供應鏈 (液冷 / CCL 材料)">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>高規 AI 硬體供應鏈 (液冷 / CCL 材料)</h3>
+                                <span class="sector-subtag">失去狂人推手後的估值考驗</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag neutral">● 中立</span>
+                                <span class="risk-tag risk-high">風險：高</span>
+                                <span class="source-tag">來源 : 13-24 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>過去靠老黃拿鞭子趕進度、從氣冷直推 100% 液冷與高階 CCL 材料的領頭羊享有極高估值倍數；若接班人轉向標準化與成本控管，技術躍進溢價恐將收斂，但台灣整體代工仍受惠 Out of China 政策保護。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">高階散熱 / 液冷供應鏈</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">高階 CCL / 銅箔基板供應鏈</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 3 -->
+                    <div class="sector-card" data-search="太空伺服器 / 軌道資料中心">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>太空伺服器 / 軌道資料中心</h3>
+                                <span class="sector-subtag">不受晶片人事風波直接衝擊</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 中立看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 24-26 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>SpaceX 合作將伺服器送入太空的相關概念，雖目前量體不大，但可避開 GPU 與 ASIC 此消彼長的消息面雙巴風險。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">SpaceX 太空伺服器概念</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 4: Q&A 投資心法詳解 -->
+            <section id="tab-qa" class="tab-content">
+                <div class="qa-list">
+                    
+                    <!-- QA 1 -->
+                    <div class="qa-card" data-search="備孕三年「每月等財報」都落空，如何調整心態求好孕？">
+                        <div class="qa-header-row">
+                            <h3>備孕三年「每月等財報」都落空，如何調整心態求好孕？</h3>
+                            <span class="qa-num">01</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：與太太努力備孕三年、連續 36 個月像等上市公司財報開獎卻始終沒驚喜，請問孟恭備孕撇步與加持？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>電玩群組裡的「懷孕大師」教過倒立、墊枕頭等偏方，但婦產科醫師與實測都證明沒有實際效果。</li>
+                                <li>觀察身邊朋友最常見的成功經驗，反而是「決定放棄」或「出國放鬆渡假」時就突然懷上了。</li>
+                                <li>壓力是最常被低估的阻礙因子——把備孕當成盯財報、算日子按表操課，夫妻雙方長期處於緊繃狀態反而事與願違。</li>
+                                <li>試著套用孟恭的八字心法：「來都來了，死了算了」，放寬心、抱持順其自然的態度去嘗試。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">過度緊繃的壓力會透過無形訊號影響身體；放下「盯財報」的得失心，往往才是最好的備孕處方。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 2 -->
+                    <div class="qa-card" data-search="網路酸民落井下石抹紅老黃，如何在社群時代過濾雜訊？">
+                        <div class="qa-header-row">
+                            <h3>網路酸民落井下石抹紅老黃，如何在社群時代過濾雜訊？</h3>
+                            <span class="qa-num">02</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：近日媒體與網友試圖把老黃抹紅或瘋狂落井下石，無視他對台灣供應鏈的貢獻，該如何看待這種網路生態？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>社群演算法特別喜歡推播負能量與「難道只有我不喜歡嗎」這類引戰貼文；若去 DD 那些大談闊論者的背景，會發現多數在現實中毫無生產力（He's a fucking nobody）。</li>
+                                <li>在公司裡你不會聽最沒生產力的人指點江山，到了網路上卻認真看魯蛇高談闊論並氣到內傷，非常不划算——這也是孟恭刪掉許多社群 App 的原因。</li>
+                                <li>對於每天抓著別人道德瑕疵瘋狂踩踏的 KOL、政治人物或意見領袖，直接 Mute 或封鎖即可，這反而是一個絕佳的「人品過濾器（Filter）」。</li>
+                                <li>世上沒有完人，別把公眾人物或企業家當成完美無瑕的「獨角獸」或選老公，保持距離、遠離集體獵巫的情結。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">善用封鎖與靜音功能保護自己的注意力；會連日落井下石的人，在現實中也絕非值得信賴的對象。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 3 -->
+                    <div class="qa-card" data-search="發現父親長期背著母親與年輕單親媽媽曖昧，身為子女該戳破嗎？">
+                        <div class="qa-header-row">
+                            <h3>發現父親長期背著母親與年輕單親媽媽曖昧，身為子女該戳破嗎？</h3>
+                            <span class="qa-num">03</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：父親長期戴耳機小聲與大自己 2–3 歲、有小孩的女生講電話並單獨吃飯，過去曾被母親抓包爭吵。不忍母親被蒙在鼓裡卻又怕她受傷，該怎麼做？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭設身處地給出核心原則：先問自己「關我屁事」，把注意力聚焦在自己的「最小家庭單位」（自己、伴侶、小孩），不要試圖當拯救所有人的超級英雄。</li>
+                                <li>許多家庭並非表面上的典型相愛模式，夫妻維持關係可能各有旁人不知的理由（經濟、陪伴或默契）；就像《模擬城市》或《駭客任務》裡，有些看似不協調的系統只要沒壞、還能運作，刻意去翻開戳破，反而會讓點出問題的人變成問題本身。</li>
+                                <li>若實在過意不去，可以客觀把觀察到的現象告訴母親，由母親自己做決斷；如果母親選擇不處理，「不決斷本身也是一種決斷」，子女過好自己的人生就是最好的解法。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">不要替父母背負他們課題的十字架；沒有壞掉的家庭平衡別強行拆解，守好自己的人生邊界才能走得穩。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 4 -->
+                    <div class="qa-card" data-search="外資為何也買賣主被動 ETF？退休財務自由後如何養成「直上」不窮酸的習慣？">
+                        <div class="qa-header-row">
+                            <h3>外資為何也買賣主被動 ETF？退休財務自由後如何養成「直上」不窮酸的習慣？</h3>
+                            <span class="qa-num">04</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：外資資金龐大足以自組投組分散風險，為何仍常買賣 ETF？另外從小家境清寒、退休財務自由後仍改不掉比價習慣，如何像孟恭一樣養成「凡事直上」的心態？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>「外資」並非單一法人，裡面混雜海外大基金、Family Office、公司派假外資與地方主力分點；把外資當成同一個人去解讀「為何昨買今賣」毫無意義，必須精確追蹤到特定券商分點與背後交易室才有參考價值。</li>
+                                <li>「直上」與「比價」完全不衝突！孟恭買頂規筆電、單車、滑鼠甚至買股票（比本益比倍數）都超愛比價，比價是不當臭盤子的快樂泉源。</li>
+                                <li>之所以養成「直上頂規」的習慣，是因為多年經驗體悟出四個字——「買錯最貴」。買次頂規回家後整天上網 Google「如果當初買頂規會不會更順」，耗費的心神遠超過那一點價差。</li>
+                                <li>在預算允許下直上頂規，買的其實是「心靈平靜（Peace of Mind）」，消除所有 What-if 的內耗，再去市場多賺一點把價差補回來即可。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">直上是為了消除「早知道買頂規」的心理內耗；比價則是聰明消費的樂趣，兩者並行不悖。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 5 -->
+                    <div class="qa-card" data-search="結婚生子老婆要求「房子登記她名下＋簽出軌淨身出戶協議」合理嗎？">
+                        <div class="qa-header-row">
+                            <h3>結婚生子老婆要求「房子登記她名下＋簽出軌淨身出戶協議」合理嗎？</h3>
+                            <span class="qa-num">05</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：結婚生小孩，老婆要求房子登記在她名下，並簽署「出軌就淨身出戶」協議，孟恭會接受嗎？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭笑稱：「我上禮拜也沒跟台股簽協議，怎麼就被台股淨身出戶了？」若是雙向對等的「出軌淨身出戶」協議，兩人都簽完全沒問題。</li>
+                                <li>至於房子登記誰名下，若為婚後共同累積購買，原則上仍屬夫妻共有財產；但會上來發問，代表心裡已經覺得不合理、產生嫌隙了。</li>
+                                <li>提醒世人「不要以為自己很聰明、很會算」——無論在商場或婚姻裡，當一方機關算盡想討便宜或留後路，對方一定感受得到，最終往往「機關算盡太聰明，反算掉自己的姻緣」。</li>
+                                <li>配偶是這輩子唯一能自己選擇的家人，若連婚姻與親密關係都要白紙黑字處處防備算計，代表缺乏基本信任與共識；真正的感情往往帶點「無畏的衝動」。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">婚姻靠的是共識與信任而非精明算計；當夫妻開始在財產與條款上互相防備時，感情往往已經出現裂痕。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="report-footer">
+            <p>投資組合終端 · 僅供參考不構成投資建議</p>
+        </footer>
+    </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

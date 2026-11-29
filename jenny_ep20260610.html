@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP20260610 | 美股還沒跌完嗎？光通訊與美超微暴跌原因，Anthropic推出新模型Fable 5的啟示</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Custom theme styling for Jenny's reports */
+        .sidebar {
+            background: #1e1b4b; /* Dark indigo sidebar for Jenny */
+        }
+        .episode-item.active {
+            background: #8b5cf6; /* Purple active badge */
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+        }
+        .podcast-tag {
+            background-color: #f5f3ff;
+            color: #8b5cf6;
+        }
+        .header-bar {
+            background: linear-gradient(90deg, #8b5cf6, #d8b4fe);
+        }
+        .tab-btn.active {
+            color: #8b5cf6;
+            border-bottom: 2px solid #8b5cf6;
+        }
+        .toast {
+            border-left: 4px solid #8b5cf6;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 珍妮美股終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #4338ca; padding-top: 10px;">
+                    <a href="index.html" style="color: #c084fc; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                    <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='jenny_ep20260611.html'">
+                    <div class="episode-meta">
+                        <span>EP20260611</span>
+                        <span>2026-06-11</span>
+                    </div>
+                    <div class="episode-title-text">通膨沒事黃金暴跌空頭來了？甲骨文盤後暴跌10%的真相</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP20260610')">
+                    <div class="episode-meta">
+                        <span>EP20260610</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">美股還沒跌完嗎？光通訊與美超微暴跌原因，Anthropic推出新模型Fable 5的啟示</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260609.html'">
+                    <div class="episode-meta">
+                        <span>EP20260609</span>
+                        <span>2026-06-09</span>
+                    </div>
+                    <div class="episode-title-text">反彈了該跑嗎？WWDC2026蘋果AI Siri Agent大革新</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260608.html'">
+                    <div class="episode-meta">
+                        <span>EP20260608</span>
+                        <span>2026-06-08</span>
+                    </div>
+                    <div class="episode-title-text">費半崩跌10%與台指夜盤大跌3千點，AI泡沫又要破了嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260604.html'">
+                    <div class="episode-meta">
+                        <span>EP20260604</span>
+                        <span>2026-06-04</span>
+                    </div>
+                    <div class="episode-title-text">SpaceX正式遞表，輝達、博通又要跌了？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260603.html'">
+                    <div class="episode-meta">
+                        <span>EP20260603</span>
+                        <span>2026-06-03</span>
+                    </div>
+                    <div class="episode-title-text">輝達欽點Marvell暴漲，帶飛光通股</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260602.html'">
+                    <div class="episode-meta">
+                        <span>EP20260602</span>
+                        <span>2026-06-02</span>
+                    </div>
+                    <div class="episode-title-text">一天漲6％，輝達還能繼續漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260601.html'">
+                    <div class="episode-meta">
+                        <span>EP20260601</span>
+                        <span>2026-06-01</span>
+                    </div>
+                    <div class="episode-title-text">COMPUTEX出狠招，輝達還能漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260528.html'">
+                    <div class="episode-meta">
+                        <span>EP20260528</span>
+                        <span>2026-05-28</span>
+                    </div>
+                    <div class="episode-title-text">台積電再創高，費半為何跌？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260527.html'">
+                    <div class="episode-meta">
+                        <span>EP20260527</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">美光暴漲20%，市值還能再翻倍？</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+            <!-- Header Section -->
+            <header class="report-header">
+                <div class="header-meta">
+                    <span class="podcast-tag">🎙️ 財女珍妮 美股投資學</span>
+                    <span class="dot-divider">·</span>
+                    <span class="date-tag">2026-06-10</span>
+                </div>
+                <h1 class="episode-title">EP20260610 | 美股還沒跌完嗎？光通訊與美超微暴跌原因，Anthropic推出新模型Fable 5的啟示</h1>
+                <div class="header-bar"></div>
+            </header>
+
+            <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+            <!-- Interactive Toolbar -->
+            <div class="toolbar">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="search-input" placeholder="搜尋關鍵字（例如：CPO、Semianalysis、美超微、Fable 5、Anthropic、Google融資）...">
+                </div>
+                <button class="print-btn" onclick="window.print()">
+                    <span class="print-icon">🖨️</span> 匯出 PDF 報告
+                </button>
+            </div>
+
+            <!-- Main Content Area -->
+            <main class="report-content">
+                <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+                <section id="tab-intro" class="tab-content active">
+                    <!-- Sponsor / Greeting Card -->
+                    <div class="card intro-card">
+                        <div class="card-header">
+                            <span class="card-icon">🎁</span>
+                            <h2>本集導讀 — 心態穩健是長期投資的護城河</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>珍妮看到聊天室裡有聽眾說：『如果週一沒有減碼，今天不要去減，等今天晚上 CPI 公佈後，明天再減。』珍妮非常認同此觀點，她這兩天也沒有大幅調動部位。在震盪盤中，多餘的操作往往只會增加心理負擔，呼籲聽眾們<strong>按讚、訂閱、開啟小鈴鐺</strong>支持。想要了解美股財報或是每個禮拜看盤前的盤勢分析，也可以在珍妮的訂閱專欄看更詳細的分析文章，連結都放在資訊欄中。</p>
+                        </div>
+                    </div>
+
+                    <!-- Macro Economy Card -->
+                    <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                        <div class="card-header">
+                            <span class="card-icon">📝</span>
+                            <h2>美股大盤分析 — 科技股領跌為估值冷卻，大盤尋求月季線支撐</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>週二美股震盪，S&P 500下跌0.3%、納指下跌1.1%、費半跌1.9%，而道瓊與羅素2000逆勢小漲0.2%與0.4%。這顯示最弱的仍是先前大漲的科技股，說明這是一次高估值的修正與均值回歸，而非全面的經濟衰退。10年期美債殖利率回落至4.5%，部分資金流入債券防禦，黃金、比特幣亦跟著修正。</p>
+                            <p style="margin-top: 10px;">今晚將公佈5月CPI，市場普遍預期受到美伊地緣關係推高油價影響，整體通膨會有所反彈，但排除食品能源的<strong>核心 CPI（預期月增 0.52%，年增 2.8%）</strong>若能維持溫和放緩，市場壓力將非常有限。在大盤未跌破季線前，不宜做過多做空反向操作，保持資金配置靈活度即可。</p>
+                        </div>
+                    </div>
+
+                    <!-- Market View Card -->
+                    <div class="card market-card">
+                        <div class="card-header">
+                            <span class="card-icon">📈</span>
+                            <h2>投資策略觀點 — 避開內控瑕疵標的，回檔優選強勢龍頭</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>隨著各大獨角獸準備 IPO，以及 Google、Meta、SMCI 等公司的股票增發募資計畫，市場正經歷吸收新股供給的排擠期。此時在挑選標的上，應避開內控有瑕疵、政策監管風險難測的標的（如美超微），而應將資金集中在治理優良、具有實質算力或基礎建設剛需的科技巨頭。光通訊等主題大跌後回測季線支撐，若止跌仍是長期趨勢下的好機會。</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 2: 今日新聞整理 -->
+                <section id="tab-news" class="tab-content">
+                    <div class="news-list">
+                        <!-- News 1 -->
+                        <div class="news-card" data-search="美超微 SMCI 股票增發 股權稀釋 先進伺服器 出口管制">
+                            <div class="news-header">
+                                <h3>增發股票籌資 70 億美元，內控風險發酵致美超微（SMCI）盤後大跌 9%</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ AI伺服器 / 股權增發</span>
+                                    <span class="source-time">來源 : 08-15 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>AI 伺服器大廠美超微（SMCI）宣佈計畫發行新股募集 70 億美元資金以投資 AI 產能，造成股權稀釋恐慌，盤後股價重挫 9%。此前該公司於 3 月剛面臨共同創辦人涉嫌規避出口管制、走私數十億美元 NVIDIA 伺服器至中國的起訴風波。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>相比 Dell 或 HPE，美超微最大的風險在於公司內部控制不佳與潛在政策監管風險。在高估值、高波動且有誠信瑕疵的背景下，增發新股雖然解決了部分 AI 基建的資金缺口，但股權稀釋令股東更加悲觀，投資人此時應謹慎避開該標的。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 2 -->
+                        <div class="news-card" data-search="Semianalysis CPO 共同封裝光學 可插拔光模組 Lumentum Coherent AOI">
+                            <div class="news-header">
+                                <h3>Semianalysis 報告：共同封裝光學（CPO）商用推遲至 2028，光通訊板塊暴跌</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 光通訊 / 技術延期</span>
+                                    <span class="source-time">來源 : 15-22 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>知名研究機構 Semianalysis 發布報告指出，由於製造良率低、散熱整合難度高和成本可靠性挑戰，原本預計 2026 年下半年量產的共同封裝光學（CPO）技術，大規模商業化部署將延遲到 2028-2029 年。此利空重創光通訊板塊，Lumentum、Coherent 下跌 10%，AOI（應用光電）暴跌 17%。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>CPO 的推遲意味著傳統的 **800G、1.6T 可插拔光模組** 及銅纜方案在市場上的主導地位將被顯著拉長。這是一次預期落空帶來的估值修正，但長期而言 AI 光學互連的必然趨勢未變。光通訊類股在暴跌至季線支撐後，整理止跌將是極佳的價值買點。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 3 -->
+                        <div class="news-card" data-search="NFIB 小企業樂觀指數 資本支出 招聘計畫 成屋銷售 房市">
+                            <div class="news-header">
+                                <h3>NFIB 小企業樂觀指數創年底選後新低，而美國房市呈現解凍跡象</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 總經數據 / 小企業信心</span>
+                                    <span class="source-time">來源 : 22-26 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>美國 5 月 NFIB 中小企業樂觀指數跌至 95.3，創 2024 年 10 月以來新低。70% 企業表示供應鏈中斷，36% 的中小企業已被迫漲價（3年來最高）。然而，其招聘意願與資本支出卻分別降至 6 年與 2009 年以來低點。對比之下，5 月美國 Existing Home Sales 成屋銷售反彈至 417 萬戶的年內最高，使 Home Depot（HD）上漲 4%。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>地緣戰爭及原油高漲引發的高油價與不確定性，壓抑了中小企業的投資意願。但消費者在大額支出（如購房）上卻表現出韌性，顯示消費者資產負債表強健，尚未出現衰退跡象。房市的復甦對防禦型零售板塊有支撐作用。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 4 -->
+                        <div class="news-card" data-search="Google Anthropic 融資擔保 信用擔保 晶片租賃 博通">
+                            <div class="news-header">
+                                <h3>Google 擔保 Anthropic 350億美元租賃案，組建 AI 金三角生態閉環</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 雲端基建 / 融資擔保</span>
+                                    <span class="source-time">來源 : 26-35 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>AI 巨頭 Anthropic 完成一筆 350 億美元的晶片租賃種子案，向美國 5 個由加密貨幣礦場轉型的資料中心承租算力。Google 在其中扮演關鍵的「信用擔保人」，若 Anthropic 違約將由 Google 代為支付租金。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>這是一次創新的融資架構。博通（AVGO）負責設計晶片與網通、Google 負責算力採購與開發、Anthropic 承租，Google 利用其強大的資產負債表做擔保。這種 AI 閉環交易讓三者互利共贏，顯示 AI 基礎建設的資金動能依然驚人，市場將此解讀為 Google 的利多。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 5 -->
+                        <div class="news-card" data-search="Anthropic Fable5 企業安全 分級部署 商業化變現">
+                            <div class="news-header">
+                                <h3>Anthropic 推出新模型 Fable 5，帶領 AI 大模型步入企業級可控部署時代</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 人工智慧 / 安全模型</span>
+                                    <span class="source-time">來源 : 35-42 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>Anthropic 發布全新旗艦大模型 Fable 5（源於拉丁文「寓言」）。評測排行位列業界第一，擁有頂尖的蛋白質設計與自我糾錯功能。為防堵漏洞被駭客利用，Fable 5 特別設計安全過濾，在面臨敏感安全或生物查詢時自動切換至 Opus 4.8，在 95% 的普通對話中用戶完全無感。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>AI 模型戰場已從單純的分數比拼走向「可控、穩定與安全」。為高付費的金融、法律與醫療企業提供安全合規的分級模型，是 AI Agent 商業化變現的真正入口。高階推理的 Token 定價是未來變現的關鍵，這使 Anthropic 與 OpenAI 相比於一般軟體股更具投資本夢比。</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 3: 主題/標的觀點表 -->
+                <section id="tab-sectors" class="tab-content">
+                    <div class="sector-container">
+                        <!-- Sector 1 -->
+                        <div class="sector-card" data-search="博通 谷哥 微軟 AVGO GOOG MSFT">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>AI 生態與大模型平台</h3>
+                                    <span class="sector-subtag">雲端巨頭與晶片設計</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag positive">● 看多</span>
+                                    <span class="risk-tag risk-medium">風險：中</span>
+                                    <span class="source-tag">來源 : 350 億美元融資與安全模型</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>大型雲端業者（如 Google、微軟）與晶片設計巨頭（如博通）透過信用擔保與股權投資與 Anthropic、OpenAI 深度綁定，算力建置需求依然旺盛，商業化變現進程在 Fable 5 推動下正在加速。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">Alphabet (GOOG)</td>
+                                        <td>$172.50</td>
+                                        <td>50</td>
+                                        <td class="text-red font-medium">+0.2%</td>
+                                        <td>22.5</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">微軟 (MSFT)</td>
+                                        <td>$415.00</td>
+                                        <td>46</td>
+                                        <td class="text-gray">-1.2%</td>
+                                        <td>32.5</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Sector 2 -->
+                        <div class="sector-card" data-search="Lumentum 應用光電 美超微 LITE AOI SMCI">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>光通訊與 AI 伺服器硬體</h3>
+                                    <span class="sector-subtag">光模組與先進伺服器機櫃</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag warning">● 中立 / 警告</span>
+                                    <span class="risk-tag text-red">風險：高</span>
+                                    <span class="source-tag">來源 : 技術部署延遲與增發股票</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>CPO 技術大規模部署延期打擊光通訊股短線估值，使 Lumentum 與 AOI 暴跌至季線支撐。美超微因 70 億美元新股稀釋與內控風險發酵，股價面臨拉回壓力。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">Lumentum (LITE)</td>
+                                        <td>$48.50</td>
+                                        <td>38</td>
+                                        <td class="text-gray">-10.0%</td>
+                                        <td>20.5</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">應用光電 (AOI)</td>
+                                        <td>$12.80</td>
+                                        <td>32</td>
+                                        <td class="text-gray">-17.0%</td>
+                                        <td>N/A</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">美超微 (SMCI)</td>
+                                        <td>$780.00</td>
+                                        <td>41</td>
+                                        <td class="text-gray">-9.0%</td>
+                                        <td>30.2</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 4: Q&A 投資心法詳解 -->
+                <section id="tab-qa" class="tab-content">
+                    <div class="qa-list">
+                        <!-- QA 1 -->
+                        <div class="qa-card" data-search="CPO 延期 銅纜 可插拔 季線">
+                            <div class="qa-header-row">
+                                <h3>CPO 大規模部署延期，光通訊板塊是否該拋售？</h3>
+                                <span class="qa-num">01</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：Semianalysis 指出 CPO 商業化將推遲到 2028 年，光通訊股（如 Lumentum, AOI）應聲暴跌，該如何因應？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>理解產業過渡期：</strong>CPO 的延遲意味著 800G、1.6T 可插拔光模組和銅纜在未來 2-3 年將擁有更長的生命週期，並非產業需求消失，只是技術更迭時間被拉長。</li>
+                                    <li><strong>好故事需要估值重整：</strong>在大多頭中無人質疑的「本夢比」，在回檔時會被放大檢視。這只是一次高估值的情緒修正。</li>
+                                    <li><strong>觀察均線防守：</strong>目前光通訊個股多數已被殺回至季線支撐，季線通常是多頭強勢股的中期防護，若在季線附近止跌震盪，不宜情緒化盲目殺跌。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">拉回測試是檢視持股耐受度的壓力測試。技術遲到是常態，待估值回調合理後反而具備更好的中長線性價比。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QA 2 -->
+                        <div class="qa-card" data-search="美超微 融資 股票發行 內控 監管">
+                            <div class="qa-header-row">
+                                <h3>如何解讀美超微（SMCI）股票增發與內控風險的關聯？</h3>
+                                <span class="qa-num">02</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：美超微計畫發行新股融資 70 億美元，這對股價有何影響？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>短期股權稀釋利空：</strong>增發新股會直接稀釋每股盈餘（EPS），在大盤波動時通常被市場以利空解讀。</li>
+                                    <li><strong>疊加誠信內控問題：</strong>SMCI 共同創辦人今年 3 月涉嫌走私伺服器至中國違反出口管制被起訴，再加上歷史上的會計誠信汙點，使得這次募資更增添了市場的不信任感。</li>
+                                    <li><strong>投資效率的觀察：</strong>相較於治理良好的大廠（如 Dell 或 HPE），SMCI 雖在伺服器液冷技術領先，但治理風險過高，不適合作為市場回檔時的超底首選。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">高波動市場中，公司治理與合規是首要考量。應避開內控有瑕疵、監管風險難測的標的，將資金集中於穩健的巨頭上。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Footer -->
+            <footer class="report-footer">
+                <p>投資組合終端 · 僅供參考不構成投資建議</p>
+            </footer>
+        </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

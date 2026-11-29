@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP20260601 | COMPUTEX出狠招，輝達還能漲嗎？</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Custom theme styling for Jenny's reports */
+        .sidebar {
+            background: #1e1b4b; /* Dark indigo sidebar for Jenny */
+        }
+        .episode-item.active {
+            background: #8b5cf6; /* Purple active badge */
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+        }
+        .podcast-tag {
+            background-color: #f5f3ff;
+            color: #8b5cf6;
+        }
+        .header-bar {
+            background: linear-gradient(90deg, #8b5cf6, #d8b4fe);
+        }
+        .tab-btn.active {
+            color: #8b5cf6;
+            border-bottom: 2px solid #8b5cf6;
+        }
+        .toast {
+            border-left: 4px solid #8b5cf6;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 珍妮美股終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #4338ca; padding-top: 10px;">
+                    <a href="index.html" style="color: #c084fc; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                                                                                                                                            <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='jenny_ep20260611.html'">
+                    <div class="episode-meta">
+                        <span>EP20260611</span>
+                        <span>2026-06-11</span>
+                    </div>
+                    <div class="episode-title-text">通膨沒事黃金暴跌空頭來了？甲骨文盤後暴跌10%的真相</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260610.html'">
+                    <div class="episode-meta">
+                        <span>EP20260610</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">美股還沒跌完嗎？光通訊與美超微暴跌原因，Anthropic推出新模型Fable 5的啟示</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260609.html'">
+                    <div class="episode-meta">
+                        <span>EP20260609</span>
+                        <span>2026-06-09</span>
+                    </div>
+                    <div class="episode-title-text">反彈了該跑嗎？WWDC2026蘋果AI Siri Agent大革新</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260608.html'">
+                    <div class="episode-meta">
+                        <span>EP20260608</span>
+                        <span>2026-06-08</span>
+                    </div>
+                    <div class="episode-title-text">費半崩跌10%與台指夜盤大跌3千點，AI泡沫又要破了嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260604.html'">
+                    <div class="episode-meta">
+                        <span>EP20260604</span>
+                        <span>2026-06-04</span>
+                    </div>
+                    <div class="episode-title-text">SpaceX正式遞表，輝達、博通又要跌了？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260603.html'">
+                    <div class="episode-meta">
+                        <span>EP20260603</span>
+                        <span>2026-06-03</span>
+                    </div>
+                    <div class="episode-title-text">輝達欽點Marvell暴漲，帶飛光通股</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260602.html'">
+                    <div class="episode-meta">
+                        <span>EP20260602</span>
+                        <span>2026-06-02</span>
+                    </div>
+                    <div class="episode-title-text">一天漲6％，輝達還能繼續漲嗎？</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP20260601')">
+                    <div class="episode-meta">
+                        <span>EP20260601</span>
+                        <span>2026-06-01</span>
+                    </div>
+                    <div class="episode-title-text">COMPUTEX出狠招，輝達還能漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260528.html'">
+                    <div class="episode-meta">
+                        <span>EP20260528</span>
+                        <span>2026-05-28</span>
+                    </div>
+                    <div class="episode-title-text">台積電再創高，費半為何跌？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260527.html'">
+                    <div class="episode-meta">
+                        <span>EP20260527</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">美光暴漲20%，市值還能再翻倍？</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+            <!-- Header Section -->
+            <header class="report-header">
+                <div class="header-meta">
+                    <span class="podcast-tag">🎙️ 財女珍妮 美股投資學</span>
+                    <span class="dot-divider">·</span>
+                    <span class="date-tag">2026-06-01</span>
+                </div>
+                <h1 class="episode-title">EP20260601 | COMPUTEX出狠招，輝達還能漲嗎？</h1>
+                <div class="header-bar"></div>
+            </header>
+
+            <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+            <!-- Interactive Toolbar -->
+            <div class="toolbar">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="search-input" placeholder="搜尋關鍵字（例如：輝達、Okta、NetApp、AIPC、電力）...">
+                </div>
+                <button class="print-btn" onclick="window.print()">
+                    <span class="print-icon">🖨️</span> 匯出 PDF 報告
+                </button>
+            </div>
+
+            <!-- Main Content Area -->
+            <main class="report-content">
+                <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+                <section id="tab-intro" class="tab-content active">
+                    <!-- Sponsor / Greeting Card -->
+                    <div class="card intro-card">
+                        <div class="card-header">
+                            <span class="card-icon">🎁</span>
+                            <h2>本集導讀 — 露臉點閱率的奇特數據發現</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>珍妮笑稱自己最近發現沒露臉的影片點閱率竟然比露臉時還高，開玩笑地質疑以後是不是不需要露臉了。但如果觀眾還是希望她能持續露臉分享，請務必<strong>按讚、訂閱、開啟小鈴鐺</strong>。這能讓更多人看到這個節目，也是給創作者的實質鼓勵，支持團隊持續產製高質量的分析內容。</p>
+                        </div>
+                    </div>
+
+                    <!-- Macro Economy Card -->
+                    <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                        <div class="card-header">
+                            <span class="card-icon">📝</span>
+                            <h2>美股大盤分析 — 5月納指大漲8%與美國GDP下修</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>上週美股表現強勁，標普 500 指數週五收漲 0.2%，連續第 9 週收漲，創下 2023 年底以來最長連勝紀錄。納斯達克 100 指數上漲 0.4%，5 月份整月上漲 8%。珍妮指出，這打破了傳統統計學「Sell in May and go away」的迷思，若因為統計記錄空手將錯失巨大行情。因此，投資組合中不應完全空手，應至少配置 ETF 或部分強勢科技股。</p>
+                            <p style="margin-top: 10px;">總體經濟方面，美國第一季 GDP 修正值下修至 1.6%（低於初值 2.0% 與預期的 1.9%），主要因為庫存縮減超預期，佔 GDP 70% 的個人消費被同步小調。但與此同時，企業對 AI 算力基礎設施的支出依然極其慷慨。美債市場有所回暖，10 年期美債殖利率從 4.7% 回落至 4.4% 附近。本週焦點在 ISM 製造業 PMI、非農就業數據（NFP）與失業率。</p>
+                        </div>
+                    </div>
+
+                    <!-- Market View Card -->
+                    <div class="card market-card">
+                        <div class="card-header">
+                            <span class="card-icon">📈</span>
+                            <h2>投資策略觀點 — COMPUTEX 前瞻、輝達趨勢與電力底座</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>COMPUTEX 台北國際電腦展登場，黃仁勳的演講再度點燃市場，其核心架構圍繞著「五層蛋糕」（晶片、基礎設施、軟體、模型、應用等）發展。而在硬體晶片端，台積電亦延伸出「三層蛋糕」觀點（製程、先進封裝、高階傳輸）。隨著 AI 訓練逐步走向地端推論，硬體長線上升趨勢仍未被破壞。</p>
+                            <p style="margin-top: 10px;">此外，電力與散熱是五層蛋糕架構中的最關鍵物理基礎。雖然近期電力及核能相關公司有健康拉回，但散熱大廠 Vertiv (VRT)、電力及核能概念如 Constellation Energy (CEG)、Vistra (VST) 仍在整個 AI 資料中心剛需浪潮中，具備強健的長線關注價值。</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 2: 今日新聞整理 -->
+                <section id="tab-news" class="tab-content">
+                    <div class="news-list">
+                        <!-- News 1 -->
+                        <div class="news-card" data-search="輝達 微軟 Arm AIPC 筆電 晶片 N1X TSMC 聯發科 3nm NVDA ARM MSFT 2454">
+                            <div class="news-header">
+                                <h3>AIPC 陣營出狠招！Nvidia、Microsoft、Arm 聯手發表 Windows on Arm 新晶片</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ AIPC / 晶片架構</span>
+                                    <span class="source-time">來源 : 18-22 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>5/29 輝達、微軟、Arm 三方同時發文預告 PC 新時代。核心為輝達首款 **Windows on Arm 筆電 SoC (專案代號 N1X)**，搭載台積電 3nm 製程、20核 Arm v9 CPU 與 Blackwell GPU 架構，原生支援 CUDA，預計聯發科提供 CPU 與 Wi-Fi 相關技術。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>三巨頭強強聯手，各取所需。Nvidia 藉微軟生態切入消費 PC 市場，降低對單一雲端巨頭營收的依賴；微軟藉 Nvidia GPU 算力與軟體工具鏈（CUDA）強化其 Edge AI 生態；Arm 則每賣出一顆晶片即可收取高額權利金。這對 x86 雙雄 Intel 與 AMD 是直接威脅，短線上也對 Qualcomm (Snapdragon X Elite) 帶來競爭壓力，但對 Arm PC 市場的擴大是極大加分。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 2 -->
+                        <div class="news-card" data-search="Okta 資訊安全 身分驗證 IAM 財報 暴漲 年線 OKTA">
+                            <div class="news-header">
+                                <h3>獨立身份驗證巨頭 Okta (OKTA) 財報後暴漲 30%！擺脫低迷強勢站上年線</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 資訊安全 / SaaS</span>
+                                    <span class="source-time">來源 : 10-15 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>Okta 公布第一季財報，營收年增 11% 超預期，EPS 亦優於預期。公司上調全年營收指引至 9% 增幅，並提高營業利潤率與自由現金流利潤率，刺激股價跳空大漲 30% 收在 $123 附近。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>Okta 作為全球最大獨立 IAM（身份與存取管理）平台，具備極高的客戶黏性。雖然過去兩年受到政府預算縮減與高利率壓抑，但最壞情況已過。未來 AI Agent 時代，除了人類，成千上萬的 AI Agent 也需要身份驗證與授權管理，為 Okta 帶來全新長線想像空間。建議不要在跳空當日追高，可等拉回月線或 10 日線時分批佈局。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 3 -->
+                        <div class="news-card" data-search="NetApp 混合雲 存儲 資料管理 雲端 財報 NTAP">
+                            <div class="news-header">
+                                <h3>混合雲存儲龍頭 NetApp (NTAP) 財報大漲 20%，重返 2000 年網路泡沫高點</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 雲端存儲 / 基礎設施</span>
+                                    <span class="source-time">來源 : 14-17 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>NetApp 財報顯著超越預期，股價跳空大漲超 20%，直接衝破 2000 年網路泡沫時創下的歷史高點（~$148）。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>NetApp 成功從單純存儲硬體商轉型為混合雲、多雲環境（AWS、Google Cloud、Azure）資料管理與備份服務商。在 AI 代理人（Agentic AI）時代，大量的推論與訓練工作負載使資料流量呈指數級暴增，高效且安全的資料存儲與流動管理成為剛需，NetApp 正好站在這一需求的交叉點，提供估值提升的強大題材。</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 3: 主題/標的觀點表 -->
+                <section id="tab-sectors" class="tab-content">
+                    <div class="sector-container">
+                        <!-- Sector 1 -->
+                        <div class="sector-card" data-search="AIPC Arm PC 輝達 Arm 聯發科 台積電 NVDA ARM TSM 2454">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>AIPC 與 Windows on Arm 聯盟</h3>
+                                    <span class="sector-subtag">AIPC 軟硬體生態鏈</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag positive">● 看多</span>
+                                    <span class="risk-tag risk-medium">風險：中</span>
+                                    <span class="source-tag">來源 : COMPUTEX 前瞻</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>Nvidia 聯手微軟與 Arm，利用台積電 3nm 製程打造 Blackwell 架構的 N1X 筆電晶片，強勢切入消費 PC 市場，破壞 Intel/AMD 的雙頭壟斷，帶動 PC 生態鏈向 Arm 架構大規模轉移。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">輝達 (NVDA)</td>
+                                        <td>$215.00</td>
+                                        <td class="text-red">76</td>
+                                        <td class="text-red font-medium">+15.5%</td>
+                                        <td>35.8</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">Arm (ARM)</td>
+                                        <td>$128.50</td>
+                                        <td class="text-red">72</td>
+                                        <td class="text-red font-medium">+12.3%</td>
+                                        <td>45.2</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">台積電 (TSM)</td>
+                                        <td>$155.20</td>
+                                        <td>68</td>
+                                        <td class="text-red font-medium">+10.2%</td>
+                                        <td>26.8</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">聯發科 (2454.TW)</td>
+                                        <td>$1290.00</td>
+                                        <td>62</td>
+                                        <td class="text-red font-medium">+8.5%</td>
+                                        <td>18.2</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Sector 2 -->
+                        <div class="sector-card" data-search="SaaS 資訊安全 身份驗證 Okta NetApp OKTA NTAP">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>企業級 SaaS 軟體與數據管理</h3>
+                                    <span class="sector-subtag">底部反彈 SaaS 概念</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag positive">● 看多</span>
+                                    <span class="risk-tag risk-medium">風險：中</span>
+                                    <span class="source-tag">來源 : 財報展望調升</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>SaaS 板塊在經歷低迷後，部分優質公司（如 Okta, NetApp）藉由強勁財報與 AI 存儲/身分安全新需求爆發，股價跳空站上年線，擺脫弱勢格局，資金出現健康的同池輪動流入。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">Okta (OKTA)</td>
+                                        <td>$123.00</td>
+                                        <td class="text-red">70</td>
+                                        <td class="text-red font-medium">+28.5%</td>
+                                        <td>28.5</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">NetApp (NTAP)</td>
+                                        <td>$148.50</td>
+                                        <td class="text-red">74</td>
+                                        <td class="text-red font-medium">+22.1%</td>
+                                        <td>24.3</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Sector 3 -->
+                        <div class="sector-card" data-search="電力 散熱 能源 核能 Vertiv Constellation Vistra VRT CEG VST">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>AI 電力與散熱基礎設施</h3>
+                                    <span class="sector-subtag">AI 資料中心物理底座</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag neutral">● 中立</span>
+                                    <span class="risk-tag risk-medium">風險：中</span>
+                                    <span class="source-tag">來源 : 高檔乖離修復</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>電力仍是五層蛋糕架構的最底層。電力及核能板塊近期雖有拉回，但在資料中心運行的巨大電力需求下，仍具備高度防守與成長的雙重特質。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">Vertiv (VRT)</td>
+                                        <td>$98.50</td>
+                                        <td>58</td>
+                                        <td class="text-gray">-2.5%</td>
+                                        <td>38.2</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">Constellation Energy (CEG)</td>
+                                        <td>$215.00</td>
+                                        <td>54</td>
+                                        <td class="text-gray">-5.2%</td>
+                                        <td>30.5</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">Vistra (VST)</td>
+                                        <td>$85.20</td>
+                                        <td>52</td>
+                                        <td class="text-gray">-4.8%</td>
+                                        <td>28.4</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 4: Q&A 投資心法詳解 -->
+                <section id="tab-qa" class="tab-content">
+                    <div class="qa-list">
+                        <!-- QA 1 -->
+                        <div class="qa-card" data-search="AIPC x86 聯盟 高通 競爭 Arm">
+                            <div class="qa-header-row">
+                                <h3>輝達攜手微軟、Arm 推出 N1X 晶片：對 PC 市場格局的實質衝擊</h3>
+                                <span class="qa-num">01</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：Nvidia 聯手微軟與 Arm 發表 Windows on Arm SoC，這對 traditional x86 陣營與高通有何影響？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>擠壓傳統 x86 市場份額：</strong>Intel 和 AMD 的傳統 x86 獨占/雙頭壟斷地位將被進一步蠶食，Arm PC 在消費級的滲透率將大幅上揚。</li>
+                                    <li><strong>對高通帶來短線競爭：</strong>高通原本希望藉由 Snapdragon X Elite 獨享微軟 Windows on Arm 的紅利，Nvidia 的加入在筆電晶片端會搶奪高通的潛在市佔率。</li>
+                                    <li><strong>長期把餅做大：</strong>雖然高通短線承壓，但越多人投入 Windows on Arm 生態，這塊市場的規模就會成長得越快，長線來看，授權方 Arm 與代工廠台積電將是穩定的最大贏家。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">Windows on Arm 的加速落地，將重構整個 PC 的估值邏輯，Arm 與 TSMC 是此趨勢的剛需護城河。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QA 2 -->
+                        <div class="qa-card" data-search="資金 輪動 軟體 半導體 平衡">
+                            <div class="qa-header-row">
+                                <h3>如何看穿半導體回檔與軟體股暴漲背後的「同池輪動」？</h3>
+                                <span class="qa-num">02</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：為什麼費半下跌的同時，部分先前疲軟的軟體股（如 Okta 暴漲 30%）卻出現報復性上漲，這代表風格轉換嗎？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>資金池的物理限制：</strong>市場資金總額有限。當半導體與硬體板塊近期累積巨大漲幅時，資金會選擇高檔獲利了結。</li>
+                                    <li><strong>回流至低基期、低估值板塊避險：</strong>賣出半導體的資金需要尋找去處，這時已經回測到底部、剛開出好財報的優質軟體股便成為避風港。</li>
+                                    <li><strong>採取 Balance（平衡）佈局策略：</strong>不需要立刻清空硬體去追軟體。健康的牛市本來就是輪動的，部分配置高成長硬體龍頭，部分資金配置已站上年線、底部打底完成的優質軟體股，是最好的平衡方法。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">同池輪動是多頭市場的健康特徵，避開情緒化追高，多在輪動低點做佈局。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QA 3 -->
+                        <div class="qa-card" data-search="暴漲 追高 進場 支撐 月線">
+                            <div class="qa-header-row">
+                                <h3>面對 Okta、NetApp 財報後暴漲 20-30% 的操作策略</h3>
+                                <span class="qa-num">03</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：像 Okta、NetApp 這類強勢股開完財報後跳空暴漲，我們該如何選擇進場時機與做防守？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>拒絕跳空大漲當日無腦追高：</strong>在跳空大漲的頂點，風險回報比（R/R）通常極差，短期獲利回吐的賣壓重。</li>
+                                    <li><strong>等候拉回支撐線：</strong>在多頭上漲格局中，強勢股的股價在拉回月線（20MA）或 10 日線附近時，通常是極佳的防守測試與分批佈局點。</li>
+                                    <li><strong>設定明確停損：</strong>進場前必須明確下檔防守點，一旦跌破多頭支撐線（如跌破月線且無法收復）則果斷退出，以小虧損換取大波段機會。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">買在合理的回檔支撐線，比追在跳空的狂歡頂點，更能讓你在波動的市場中拿穩持股。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Footer -->
+            <footer class="report-footer">
+                <p>投資組合終端 · 僅供參考不構成投資建議</p>
+            </footer>
+        </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

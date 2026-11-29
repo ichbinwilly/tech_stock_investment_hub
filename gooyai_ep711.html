@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP711 | 🕊️ 完賽 10K 與 Palantir 開啟的 SI × 邊緣 AI 新賽道</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 報告終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #374151; padding-top: 10px;">
+                    <a href="index.html" style="color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                                                                    <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='gooyai_ep717.html'">
+                    <div class="episode-meta">
+                        <span>EP717</span>
+                        <span>2026-11-25</span>
+                    </div>
+                    <div class="episode-title-text">🦪 GTA 都不敢編的黃仁勳復職劇本與長短料濾網</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep714.html'">
+                    <div class="episode-meta">
+                        <span>EP714</span>
+                        <span>2026-11-14</span>
+                    </div>
+                    <div class="episode-title-text">🥏 紅酒壓力測試與老黃辭職後的 AI 供應鏈新變數</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP711')">
+                    <div class="episode-meta">
+                        <span>EP711</span>
+                        <span>2026-11-04</span>
+                    </div>
+                    <div class="episode-title-text">🕊️ 完賽 10K 與 Palantir 開啟的 SI × 邊緣 AI 新賽道</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep710.html'">
+                    <div class="episode-meta">
+                        <span>EP710</span>
+                        <span>2026-10-31</span>
+                    </div>
+                    <div class="episode-title-text">🍒 萬聖節的壓力指數與詭譎盤面</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep694.html'">
+                    <div class="episode-meta">
+                        <span>EP694</span>
+                        <span>2026-09-05</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-09-05)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep686.html'">
+                    <div class="episode-meta">
+                        <span>EP686</span>
+                        <span>2026-08-09</span>
+                    </div>
+                    <div class="episode-title-text">🕸 資金輪動新風向與 800V AI 電源需求爆發</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep682.html'">
+                    <div class="episode-meta">
+                        <span>EP682</span>
+                        <span>2026-07-25</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-25)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep675.html'">
+                    <div class="episode-meta">
+                        <span>EP675</span>
+                        <span>2026-07-01</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-01)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep672.html'">
+                    <div class="episode-meta">
+                        <span>EP672</span>
+                        <span>2026-06-21</span>
+                    </div>
+                    <div class="episode-title-text">資金輪動的新風向與 MOSFET/IDM 的長前置時間 Bottleneck</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep670.html'">
+                    <div class="episode-meta">
+                        <span>EP670</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">說明書的代價與 SpaceX 的夢</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep669.html'">
+                    <div class="episode-meta">
+                        <span>EP669</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">這片汪洋，還要考驗我們到什麼時候</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep668.html'">
+                    <div class="episode-meta">
+                        <span>EP668</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">Computex 的出圈與地端 AI PC 的實用主義</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep667.html'">
+                    <div class="episode-meta">
+                        <span>EP667</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">頂級品酒的語言學與 AI PC 的第二次挑戰</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep666.html'">
+                    <div class="episode-meta">
+                        <span>EP666</span>
+                        <span>2026-05-30</span>
+                    </div>
+                    <div class="episode-title-text">誰敢說他們老</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep665.html'">
+                    <div class="episode-meta">
+                        <span>EP665</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">整組做壞掉了</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep664.html'">
+                    <div class="episode-meta">
+                        <span>EP664</span>
+                        <span>2026-05-23</span>
+                    </div>
+                    <div class="episode-title-text">🐟</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+        <!-- Header Section -->
+        <header class="report-header">
+            <div class="header-meta">
+                <span class="podcast-tag">🎙️ GOOYAI Podcast</span>
+                <span class="dot-divider">·</span>
+                <span class="date-tag">2026-11-04</span>
+            </div>
+            <h1 class="episode-title">EP711 | 🕊️ 完賽 10K 與 Palantir 開啟的 SI × 邊緣 AI 新賽道</h1>
+            <div class="header-bar"></div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+        <!-- Interactive Toolbar -->
+        <div class="toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="搜尋關鍵字...">
+            </div>
+            <button class="print-btn" onclick="window.print()">
+                <span class="print-icon">🖨️</span> 匯出 PDF 報告
+            </button>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="report-content">
+            
+            <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+            <section id="tab-intro" class="tab-content active">
+                <!-- Sponsor Card -->
+                <div class="card intro-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎁</span>
+                        <h2>修麗可 SkinCeuticals — 雙 11 股癌限定優惠</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>本集由台灣萊雅集團旗下頂級醫學美容品牌修麗可贊助，雙 11 為全年折扣力道最大的時點。重磅新品為「P-TIOX 超肽抗皺逆時無痕霜」，主打撫平動態紋與老化毛孔，以雙效類肉毒科技模擬傳統肉毒與微滴肉毒的效果。節目以「資產配置」比喻三種組合：①抗皺全配組——P-TIOX 精華（類肉毒小滴管）負責撫平淺層動態紋，搭配乳霜處理已生成的皺紋與老化毛孔；②全面緊緻 V 臉組——A.G.E. 緊緻精華（電波 V 臉）拯救鬆弛輪廓，再以 A.G.E. 緊緻霜照顧膠原蛋白結構、逆轉糖化老化；③先抗氧再抗老——經典明星 CE 抗氧精華，可單獨使用或搭配所有抗老保養。賣場滿 8,000 送訂製美眠禮盒、滿 15,000 再加贈大容量好禮，下單另送 P-TIOX 精華體驗品，並可登記抽 iPhone 18 Pro。孟恭提醒：若最近老婆、女友或媽媽提到眼周與法令紋變深，正好趁低點買進當聖誕禮物。</p>
+                    </div>
+                </div>
+
+                <!-- Reflections Card -->
+                <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                    <div class="card-header">
+                        <span class="card-icon">📝</span>
+                        <h2>完成 New Balance 10K：身體是唯一的「飆股」</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>孟恭週日順利完成 New Balance 10K 路跑，深刻體會「人生要設定目標去挑戰，完成後會對自己有不一樣的認識」。他推薦 Pink Floyd 的〈Time〉，認為這首歌回答了許多聽眾關於時光飛逝與人生規劃的疑問。這次參賽源自 New Balance 的廣告合作，加上群組裡常跑步的兄弟一句「你就報看看，我陪你去」。回顧起初：當兵時頂多跑 3–5K，第一次在跑步機上硬跑 10K 後花了一週才恢復；後來發現 1–3K 最難、3–5K 會喘，熬過去後 6–7K 開始進入身心平和的狀態，也越來越享受不聽音樂跑步。比賽當天其實是跑者眼中「太曬」的壞天氣，但他跑完反而覺得還能繼續，最後衝刺完賽，手錶配速約 6 分 50 秒、官方成績每公里 7 分出頭，遠優於原本預期的 7 分半到 8 分。之後也報名了明年一月的半馬與 Garmin 路跑，朋友幫忙排課表；還被聽眾指出原本鞋子穿錯，New Balance 另外贈送了競速跑鞋與日常鞋。持續運動後，睡眠心率從過去的 80–90 降到 60 多下；先前藉瘦瘦針快速回到合適體態，停用後體重也沒有反彈。他強調：股票這段時間沒買到飆股，總有一天輪到你；但身體只有一個，經營好身體的回報遠勝買到任何飆股。</p>
+                    </div>
+                </div>
+
+                <!-- Market Card -->
+                <div class="card market-card">
+                    <div class="card-header">
+                        <span class="card-icon">📈</span>
+                        <h2>盤中急殺後收腳出量：比上週更好的進攻訊號</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>孟恭表示很喜歡今天的盤：盤中直接殺出一段急跌，接著開始收下影線並出量，是比上週三、四更好的進攻訊號。上週的嘗試因為「做得太躁進」，已在週末砍掉——他以法律上的「毒樹果實理論」及「為了吃到飽先喝黑咖啡清腸胃」比喻：起心動念的心態一開始就不對，後面很難修正。這次則調整得更穩健：先拉高指數部位（因為發現融資的龍頭股其實尚未被殺出來），等到融資龍頭真正爆掉時再轉做個股，因此即使後面再出現重挫，也不覺得必須處理部位。外部利空如伊朗局勢、美國選舉選情，市場往往早已提前反應；若壞消息出來卻不跌甚至上漲，就是「利空出盡」，應改用不同心態面對。融資方面，前一天已殺出 200 多億，他反而希望融資大戶「乖乖倒地」，盤中加速下殺越多，越有機會撿到便宜。他也提醒盤勢看法因人、因持股題材而異，僅作簡單筆記分享。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: 今日新聞整理 -->
+            <section id="tab-news" class="tab-content">
+                <div class="news-list">
+                    
+                    <!-- News 1 -->
+                    <div class="news-card" data-search="Palantir PLTR 財報 Q3 營收 加速 Rule of 40 估值">
+                        <div class="news-header">
+                            <h3>Palantir Q3 財報亮眼，連續 13 季加速成長</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 軟體 / AI 應用</span>
+                                <span class="source-time">來源 : 18-22 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>Palantir 第三季美國業務成長加速至約 96%，整體營收連續 13 季加速成長，單季營收首度突破 20 億美元，Rule of 40 指標維持在 150 以上（依節目口述），屬於非常驚人的數字。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>產業面與基本面都很好，最大的問題只有「太貴」。但高成長股往往「你覺得貴它會更貴」，數年後回看才發現當時不一定貴，因為同樣的明年 EPS，後年成長率 50% 與 10% 的公司理應給予不同本益比，這是投資中最重要的功課之一。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 2 -->
+                    <div class="news-card" data-search="主權AI 開源模型 小模型 Edge AI L3Harris RTX Spark 微調 GPT">
+                        <div class="news-header">
+                            <h3>主權 AI 與小模型：微調開源模型 48 小時超越前沿模型、成本降 95%</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 開源模型 / 邊緣 AI</span>
+                                <span class="source-time">來源 : 22-27 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>Palantir 法說會分享：主權 AI 客戶用自有資料在其平台上對開源權重模型進行後訓練，權重由客戶自行持有。L3Harris 以自有資料微調開源模型，48 小時內即超越原本使用的前沿模型，成本降低約 95%；另一案例部署了可直接放進 RTX Spark、AI 筆電等邊緣裝置的小參數模型，在特定任務上的表現勝過參數達數兆的 GPT-5.x 級前沿模型。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>最值錢的不是模型（終將商品化），而是企業自己的數據。這代表「小模型與開源模型的春天」，過去被視為 Buzzword 的 Edge Device 開始有真實可行的 Use Case，孟恭預期半年到一年內會有更多公司跟進。但不必糾結開源與閉源誰會贏：市場仍在高速成長時大家都會成長，被吃掉一點市佔無傷大雅；真正的問題要等到成長停滯、像中國那樣內卷殺價時才會出現。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 3 -->
+                    <div class="news-card" data-search="SI 系統整合 Palantir vibe coding 企業 AI 資安 外包 定海神針">
+                        <div class="news-header">
+                            <h3>SI 系統整合商將吃到肉：想喝牛奶不必自己養牛</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 系統整合 SI</span>
+                                <span class="source-time">來源 : 27-33 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>這裡的 SI 指 System Integration（系統整合）：替企業採購硬體、配置軟體、部署模型、整理數據並串接各種系統，再收取維護費用。孟恭指出，Palantir 這次的財報讓這個趨勢更加確定。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>「想喝牛奶不必自己養牛，找小農定期送奶即可」——企業不會因為網路上的 vibe coding 或「養龍蝦」教學就自己從頭打造，單一簡單應用（如美髮沙龍的會員儲值系統）可以自己 vibe coding，但整合行銷、庫存、CRM 的企業級系統需要有人負責資安與後續維護。若 SI 能說「原本付大模型 100 元，我幫你省下 95 元」，即使有 Markup 企業也會買單。Palantir 就像當年確認 AI 盛世的 NVIDIA，成為高估值的「定海神針」，其他 SI 與邊緣 AI 相關公司（台美皆有）則在股災中逆勢走強、補漲估值。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 4 -->
+                    <div class="news-card" data-search="量化交易 大模型 小模型 地端 Edge 怪咖 差異化">
+                        <div class="news-header">
+                            <h3>通用大模型不適合交易：量化朋友談「怪咖」與 Edge</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ AI × 交易</span>
+                                <span class="source-time">來源 : 25-28 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>孟恭與量化交易朋友討論 Palantir 的小模型說法，對方認為小模型在特定領域取代大模型「滿有機會」。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>通用大模型給出的答案本質上是「投票結果」——多數人怎麼說，AI 就怎麼回答；但交易中從眾沒有 Edge，會做交易的人很多是「怪咖」。若改用只專注處理自家量化數據的地端特化模型，才能與別人產生差異化。同理，許多企業要的是固定重複、資料保全遠大於一切的專用方案，而非昂貴且同質化的雲端通用產品。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 5 -->
+                    <div class="news-card" data-search="AMD 財報 Q3 資料中心 MI450 CPU 毛利率 EPS PC">
+                        <div class="news-header">
+                            <h3>AMD Q3 雙雙超標，資料中心大幅成長、CPU 表現佳</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 半導體 / Server CPU</span>
+                                <span class="source-time">來源 : 33-36 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>AMD 第三季營收超越財測高標，Non-GAAP EPS 約 2.09 美元（市場預期約 1.9 多），毛利率來到 54%，資料中心業務成長約 97%，MI450 開始出貨。公司雖未拆分 GPU 與 CPU 各自金額，但從說法可知 CPU 表現很好，與 Intel 的數據相互印證。消費端預期下一季可能下滑約 20%。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>PC 疲弱同樣出現在 AMD，但市場這次並未特別在意。股價下跌未必是因為新聞反覆炒作的消息，有時只是大戶下車或有人玩夠了。CPU 題材仍維持相當 bullish 的狀態，在弱勢盤中要保有「辨別哪些東西仍然很好」的 Sense，修正時做好研究，機會來時才能出手。</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 3: 主題/標的觀點表 -->
+            <section id="tab-sectors" class="tab-content">
+                <div class="sector-container">
+                    
+                    <!-- Sector 1 -->
+                    <div class="sector-card" data-search="AI 軟體 / 系統整合 (SI)">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>AI 軟體 / 系統整合 (SI)</h3>
+                                <span class="sector-subtag">Palantir 開啟的新賽道</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-high">風險：高</span>
+                                <span class="source-tag">來源 : 18-33 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>企業 AI 導入需要可負責的整合者，SI 業者可在數據歸屬、模型微調與部署中分得一杯羹。龍頭估值極高，但成長力強勁；相關台美 SI 公司在股災中逆勢上漲。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Palantir (PLTR)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 2 -->
+                    <div class="sector-card" data-search="邊緣 AI 裝置 (Edge AI)">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>邊緣 AI 裝置 (Edge AI)</h3>
+                                <span class="sector-subtag">小模型 × 地端部署</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 中立看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 22-27 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>特化小模型在特定任務超越前沿大模型，讓 AI 筆電、RTX Spark 等邊緣裝置從 Buzzword 轉為可落地的應用，預期半年到一年內逐步發酵。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">NVIDIA (NVDA)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 3 -->
+                    <div class="sector-card" data-search="Server CPU">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>Server CPU</h3>
+                                <span class="sector-subtag">AMD 與 Intel 數據互相印證</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 33-36 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>AMD 資料中心成長強勁、CPU 表現佳，與 Intel 法說一致；PC／消費端疲弱已是共識，CPU 題材仍維持 bullish。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">AMD (AMD)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Intel (INTC)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 4 -->
+                    <div class="sector-card" data-search="台積電">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>台積電</h3>
+                                <span class="sector-subtag">長期成長股非價值陷阱</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 中立看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 42-46 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>以 2022 年股災時約 12 倍本益比、明年 EPS 假設約 145 元推算，極端情境下約 1,800 元；若無股災，通常在較高倍數就會止跌反彈。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">台積電 (2330)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 4: Q&A 投資心法詳解 -->
+            <section id="tab-qa" class="tab-content">
+                <div class="qa-list">
+                    
+                    <!-- QA 1 -->
+                    <div class="qa-card" data-search="中小型股殺爆，現在買台積電會掉入價值陷阱嗎？">
+                        <div class="qa-header-row">
+                            <h3>中小型股殺爆，現在買台積電會掉入價值陷阱嗎？</h3>
+                            <span class="qa-num">01</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：經歷過金融海嘯等大殺盤的聽眾觀察到中小型股殺爆、台積電卻沒什麼跌，用明年 EPS 算怎麼都便宜，現在買會不會是價值陷阱？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>近期盤面確實出現恐慌感，盤中加速下殺是孟恭喜歡的型態；上週恐慌還不夠，這週則可以開始試單。</li>
+                                <li>「會不會更便宜」的討論最後常沒有意義：若最終漲到 1,500–2,000，回頭看 300 多、420 或 466 的成本其實差不多，都是在便宜區。</li>
+                                <li>參考 2022 年股災：台積電約跌到 12 倍本益比；以明年 EPS 假設約 145 元乘以 12 倍，約 1,740–1,800 元，那是股災劇本，不是沒看過的情境；若無股災，可能 15 倍就止跌反彈。</li>
+                                <li>價值陷阱多用於景氣循環股：本益比低到 3–5 倍時往往是高點，因為獲利不可持續；不能套用在長期成長型標的上。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">價值陷阱不可一體適用；先分清楚是景氣循環股還是長期成長股，再判斷「便宜」的意義。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 2 -->
+                    <div class="qa-card" data-search="即將被收購的股票該怎麼處理？">
+                        <div class="qa-header-row">
+                            <h3>即將被收購的股票該怎麼處理？</h3>
+                            <span class="qa-num">02</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：收購消息一出股價噴出時，應該直接賣出還是放著等被收購？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭兩種做法都做過：有些放著等收購完成，有些在之後找個好價格處理掉。</li>
+                                <li>既然已知價格基本到了終點，就依自己的資金規劃決定即可。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">收購價形同天花板，持有到底與提早換股各有機會成本，依規劃選擇即可。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 3 -->
+                    <div class="qa-card" data-search="美國人又不會做股票了嗎？">
+                        <div class="qa-header-row">
+                            <h3>美國人又不會做股票了嗎？</h3>
+                            <span class="qa-num">03</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：最近美股表現，是不是美國人又開始不會做股票？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>這一波美國其實還好，很多標的依然很強，主要是半導體比較弱。</li>
+                                <li>這波比較像是台灣人「不會做股票」：台股高度集中在美國重挫的族群，一刀切全部下殺。</li>
+                                <li>相比之下，今年三月那波才真的像美國人不會做股票；這次該檢討的可能是韓國與台灣市場。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">市場結構決定跌幅：族群集中度越高的市場，在板塊修正時越難找到避風港。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 4 -->
+                    <div class="qa-card" data-search="男友說「都好看」是在敷衍嗎？">
+                        <div class="qa-header-row">
+                            <h3>男友說「都好看」是在敷衍嗎？</h3>
+                            <span class="qa-num">04</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：女生問男生哪套造型好看，男生回答「都好看」，是不是在敷衍？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>這明顯是經驗豐富、充滿求生慾的回答。</li>
+                                <li>孟恭分享：他稱讚老婆某個瞬間特別有魅力時，老婆會反問「所以其他時候你不喜歡嗎？」</li>
+                                <li>累積經驗後就會知道，回答「都喜歡、都好看」才是最安全的選擇。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">「都好看」不一定是敷衍，很可能是踩過坑後學會的生存智慧。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 5 -->
+                    <div class="qa-card" data-search="當爸爸後的神情變化與成功前輩的「面相」">
+                        <div class="qa-header-row">
+                            <h3>當爸爸後的神情變化與成功前輩的「面相」</h3>
+                            <span class="qa-num">05</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：比較六年前的受訪影片，孟恭的神情多了溫暖健康的氛圍，是相由心生嗎？成功的前輩們在面相上看得出共通點嗎？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>當爸爸是人生重大轉捩點之一：過去沒耐性、開車易路怒，現在耐性大幅變好；生氣時會把自己關進房間，提醒自己孩子還在發展中。</li>
+                                <li>看到工人來組裝孩子的升降書桌時突然恐慌——孩子要開始念書、有自己的生活了，深感孩子終將長大。</li>
+                                <li>有了孩子後情緒不再大起大落，這可能是氣場改變的主因。</li>
+                                <li>孟恭見過最厲害的是一群中部的交易前輩，有人方頭大耳像三國武將，但也有其貌不揚卻超強的人；共通點是從容、不受外界影響，這可能也和年紀有關。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">沒有絕對的「有錢人面相」，真正的共通點是情緒穩定與從容的心態。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 6 -->
+                    <div class="qa-card" data-search="孟恭與台通主持人如何成為朋友？">
+                        <div class="qa-header-row">
+                            <h3>孟恭與台通主持人如何成為朋友？</h3>
+                            <span class="qa-num">06</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：股癌與台通的風格、主持人調性天差地遠，當初是怎麼認識變成朋友的？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>記憶中是由百靈果的凱莉牽線介紹，大家吃飯見面後一拍即合。</li>
+                                <li>互動很像大學男生宿舍，大家都是坦誠、善良的人。</li>
+                                <li>個性、工作屬性或努力方向不同都不是問題，重點是你是不是一個「機掰人」。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">交朋友不必風格相同，人品才是能否長久相處的關鍵。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 7 -->
+                    <div class="qa-card" data-search="發現伴侶出軌後為孩子維持婚姻八年，該結束嗎？">
+                        <div class="qa-header-row">
+                            <h3>發現伴侶出軌後為孩子維持婚姻八年，該結束嗎？</h3>
+                            <span class="qa-num">07</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：無意間發現太太與公司小鮮肉的曖昧紀錄與在外過夜；攤牌後為了照顧小孩分房維持婚姻八年，仍過不去也放不下，該如何處理？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭直言：以吵架、加班為由在外過夜，不可能只是單純親臉，一定發生了關係，不要自欺欺人。</li>
+                                <li>在對方已有出軌事實、雙方心思早已不在彼此身上的情況下，不舒服就應該結束婚姻。</li>
+                                <li>小孩其實非常敏感，父母想掩蓋的事情孩子都感覺得到；所謂「完整的家庭」若只是同床異夢，對孩子並不是好事。</li>
+                                <li>「為了孩子」往往只是不想面對的說法，應該採取行動。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">不要把孩子當成維持關係的擺飾；真誠面對問題，才是對孩子與自己負責。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 8 -->
+                    <div class="qa-card" data-search="黃金葛澆水與部位回撤：照顧好植物也照顧好部位">
+                        <div class="qa-header-row">
+                            <h3>黃金葛澆水與部位回撤：照顧好植物也照顧好部位</h3>
+                            <span class="qa-num">08</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：聽眾提醒孟恭的「指標黃金葛」該澆水了，並分享第一次參加路跑就巧遇孟恭，明年將挑戰人生第一場全馬。</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>自上次「黃金葛之亂」後，孟恭密集照顧黃金葛，看到不好的葉子就修掉，這次一直養得很好。</li>
+                                <li>對照部位：七月最大回撤一度到 30% 以上，這波可能連 10% 都不到，相對幸運。</li>
+                                <li>這位聽眾曾在健身房跑步機旁一起跑，孟恭笑說兩人都在偷看對方，也因此激勵自己跑得更久。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">風控得宜的部位與細心照顧的植物一樣，穩定才是長期報酬的基礎。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="report-footer">
+            <p>投資組合終端 · 僅供參考不構成投資建議</p>
+        </footer>
+    </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

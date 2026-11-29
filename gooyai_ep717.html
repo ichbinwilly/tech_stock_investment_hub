@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP717 | 🦪 GTA 都不敢編的黃仁勳復職劇本與長短料濾網</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 報告終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #374151; padding-top: 10px;">
+                    <a href="index.html" style="color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                        <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item active" onclick="showToast('EP717')">
+                    <div class="episode-meta">
+                        <span>EP717</span>
+                        <span>2026-11-25</span>
+                    </div>
+                    <div class="episode-title-text">🦪 GTA 都不敢編的黃仁勳復職劇本與長短料濾網</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep714.html'">
+                    <div class="episode-meta">
+                        <span>EP714</span>
+                        <span>2026-11-14</span>
+                    </div>
+                    <div class="episode-title-text">🥏 紅酒壓力測試與老黃辭職後的 AI 供應鏈新變數</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep711.html'">
+                    <div class="episode-meta">
+                        <span>EP711</span>
+                        <span>2026-11-04</span>
+                    </div>
+                    <div class="episode-title-text">🕊️ 完賽 10K 與 Palantir 開啟的 SI × 邊緣 AI 新賽道</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep710.html'">
+                    <div class="episode-meta">
+                        <span>EP710</span>
+                        <span>2026-10-31</span>
+                    </div>
+                    <div class="episode-title-text">🍒 萬聖節的壓力指數與詭譎盤面</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep694.html'">
+                    <div class="episode-meta">
+                        <span>EP694</span>
+                        <span>2026-09-05</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-09-05)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep686.html'">
+                    <div class="episode-meta">
+                        <span>EP686</span>
+                        <span>2026-08-09</span>
+                    </div>
+                    <div class="episode-title-text">🕸 資金輪動新風向與 800V AI 電源需求爆發</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep682.html'">
+                    <div class="episode-meta">
+                        <span>EP682</span>
+                        <span>2026-07-25</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-25)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep675.html'">
+                    <div class="episode-meta">
+                        <span>EP675</span>
+                        <span>2026-07-01</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-01)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep672.html'">
+                    <div class="episode-meta">
+                        <span>EP672</span>
+                        <span>2026-06-21</span>
+                    </div>
+                    <div class="episode-title-text">資金輪動的新風向與 MOSFET/IDM 的長前置時間 Bottleneck</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep670.html'">
+                    <div class="episode-meta">
+                        <span>EP670</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">說明書的代價與 SpaceX 的夢</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep669.html'">
+                    <div class="episode-meta">
+                        <span>EP669</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">這片汪洋，還要考驗我們到什麼時候</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep668.html'">
+                    <div class="episode-meta">
+                        <span>EP668</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">Computex 的出圈與地端 AI PC 的實用主義</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep667.html'">
+                    <div class="episode-meta">
+                        <span>EP667</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">頂級品酒的語言學與 AI PC 的第二次挑戰</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep666.html'">
+                    <div class="episode-meta">
+                        <span>EP666</span>
+                        <span>2026-05-30</span>
+                    </div>
+                    <div class="episode-title-text">誰敢說他們老</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep665.html'">
+                    <div class="episode-meta">
+                        <span>EP665</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">整組做壞掉了</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep664.html'">
+                    <div class="episode-meta">
+                        <span>EP664</span>
+                        <span>2026-05-23</span>
+                    </div>
+                    <div class="episode-title-text">🐟</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+        <!-- Header Section -->
+        <header class="report-header">
+            <div class="header-meta">
+                <span class="podcast-tag">🎙️ GOOYAI Podcast</span>
+                <span class="dot-divider">·</span>
+                <span class="date-tag">2026-11-25</span>
+            </div>
+            <h1 class="episode-title">EP717 | 🦪 GTA 都不敢編的黃仁勳復職劇本與長短料濾網</h1>
+            <div class="header-bar"></div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+        <!-- Interactive Toolbar -->
+        <div class="toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="搜尋關鍵字...">
+            </div>
+            <button class="print-btn" onclick="window.print()">
+                <span class="print-icon">🖨️</span> 匯出 PDF 報告
+            </button>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="report-content">
+            
+            <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+            <section id="tab-intro" class="tab-content active">
+                <!-- Sponsor Card -->
+                <div class="card intro-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎁</span>
+                        <h2>樂天 Kobo 電子書 — Kobo Plus 訂閱制實現閱讀自由</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>本集由樂天 Kobo 電子書贊助。孟恭分享自己過去覺得跑步很無聊，但養成規律習慣後便能享受專注呼吸、與自己相處的沉浸體驗；閱讀也是如此，他每天都會使用樂天 Kobo 閱讀器靜下心看書。除了單本購書外，Kobo Plus 訂閱制服務提供全球上百萬本中外文電子書與有聲書，從商管雜誌、文學小說到親子童書一應俱全，非常適合拿來探索跨領域書籍——看到有興趣就打開翻閱，不合胃口就換下一本；搭配輕薄好攜帶的 Kobo 閱讀器，通勤或出國旅遊都能跨裝置自動同步閱讀進度。股票會綠，但投資大腦與投資身體都是高勝率的事。Kobo Plus 每月僅需 199 元起（電子書或有聲書任選；每月 259 元暢享電子書＋有聲書），看一本就回本，新用戶再享 14 天免費試用。</p>
+                    </div>
+                </div>
+
+                <!-- Reflections Card -->
+                <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                    <div class="card-header">
+                        <span class="card-icon">📝</span>
+                        <h2>《GTA 6》第二章的感動、童年夏日回憶與蒙格的「反向思維」</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>孟恭分享《GTA 6》已推進到第二章，盛讚遊戲製作精妙。針對網路上批評女主角 Lucia 是 DEI 政確產物，他提出「馬蹄鐵理論」——左派與右派推到極端其實都像白癡；主角不一定要是白人，Lucia 在第二章 Carry 男主角的表現很棒，若玩家看她不順眼，建議去 Vice City 海灘（Vice Beach）精品店買套高衩泳裝配高跟鞋，「光看背影就知道整天在遊戲裡 Workout」，無法改變環境就換個 Skin 轉念。能在 34 歲玩到等了十多年的大作令他既感動又感傷：下一代《GTA 7》問世時自己恐怕已 40 多歲，現在趁盤不好才有空每天斷斷續續玩半小時到一小時（還得中斷去幫兒子唸故事），再也回不去童年夏天柏油路冒著熱浪、去隔壁柑仔店買塑膠袋裝的冰棒咬破吃、開著泛黃又吵的窗型冷氣在房間打一整個下午電動的時光。他引用投資名言「種樹最好的時間是十年前，其次是現在」提醒大家：十年後回看現在，一定也會懷念只有兩個小孩、還能打電動的此刻，因此必須細細品味每個當下。面對逆境，荷包厚可喝勃根地（Burgundy），荷包薄可喝納帕（Napa）甚至在地玉泉紅葡萄酒，追求的不是虛無的快樂，而是「心境的平靜」。最後他也分享設定人生 Role Model 與查理·蒙格（Charlie Munger）的「反向思維（Inversion）」：與其苦思如何成功，不如先列出「做哪些事會把自己弄死、無法達成目標」，將這些反向行為剔除，就能把事情做好。</p>
+                    </div>
+                </div>
+
+                <!-- Market Card -->
+                <div class="card market-card">
+                    <div class="card-header">
+                        <span class="card-icon">📈</span>
+                        <h2>真正的 Armageddon 尚未到來：在詭譎盤面中「縮圈」並剔除漲價長料</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>面對近期如同世界末日（Armageddon）般的史詩級崩跌與高波動，孟恭以體感判斷「真正的 Armageddon 可能還沒來」——較可能的路徑是這波先修正、迎來一段 Recovery 反彈後，才會出現真正的大魔王，但無論如何都要預做最壞打算並保持高現金與低槓桿（每次 VIX 飆高事後看都是抄底良機，但槓桿開太大在過程就會被掃出場，如同每次大斷頭後的漲停派對都與斷頭者無關）。操作策略上，當盤面詭譎、連產業老手都看不懂為何長線 Roadmap 沒問題的股票也腰斬時，最核心的做法是「縮圈」——就像樂高蓋太大遇到地震時，別去救邊緣掉落的磁吸片，先回防自己最熟悉、最不易犯錯的核心能力圈，把部位縮小到心情平靜、不因心態炸裂而做出多餘判斷。選股濾網（Filter）方面，過去市場熱衷「Bottleneck Trading（缺貨漲價概念股）」，但隨著交期拉長與需求下修，過去已充分反應漲價預期、外資模型假設每季持續漲價的「舊 Bottleneck／長料 Components」即便股價打五折也可能是價值陷阱（因未來 ASP 與 EPS 下修後本益比反而變貴）；反彈選股應優先剔除單純炒作缺貨漲價的零組件，聚焦真正具備技術世代交替（Value-add / Roadmap 推進）或未來全新出現的 Bottleneck。此外，孟恭也坦言自己在半導體設備股約 10 倍本益比（且有先進封裝產能支撐）時進場抄底，沒想到一路跌到剩 5 倍、被市場通殺，因此即便自認安全也必須嚴守部位上限與風控。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: 今日新聞整理 -->
+            <section id="tab-news" class="tab-content">
+                <div class="news-list">
+                    
+                    <!-- News 1 -->
+                    <div class="news-card" data-search="黃仁勳 老黃 復職 NVIDIA Bessent 聽證會 Roadmap 光通訊 散熱 CCL">
+                        <div class="news-header">
+                            <h3>黃仁勳未開聽證會即奇蹟復職：「連 GTA 都不敢這樣編劇」</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ AI 晶片 / 政商博弈</span>
+                                <span class="source-time">來源 : 09-14 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>兩個月前誰也想不到 AI 史詩級崩跌竟源於黃仁勳（老黃）的桃色與國安調查風波；更離譜的是，在國會聽證會都還沒召開前，老黃竟閃電復職重返 NVIDIA。此前對老黃言詞犀利的美國官員（如 Bessent 等），受訪被問到「不是要找公司外部人士接手嗎？」時，竟鬼轉稱「黃仁勳現在就在 Outside，所以他就是外部人！」消息一出市場先大噴，隔天卻又吐回漲幅甚至跌破低點。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>孟恭直呼「連 GTA 編劇都不敢這樣寫」，也推測美方高層之所以放行老黃回歸，未必是喜歡他，而是 NVIDIA 與 AI 崩盤已從單一科技板塊外溢拖累標普 500 與道瓊指數，危及美國整體經濟。從「變與不變」剖析：①變的是老黃回歸消除了前瞻技術 Roadmap 的不確定性，由他主推的光通訊、先進散熱與高階 CCL 板材得以維持迭代與 ASP 提升動能；②不變的是民主黨政客仍持續叫囂調查 NVIDIA 與川普政府，可能干擾資料中心建置進度，且 BIS 針對中國企業在海外租用算力的封殺令已正式收網。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 2 -->
+                    <div class="news-card" data-search="BIS 中國 海外算力 Moonshot Push-out 長料 短料 記憶體 報價 漲價">
+                        <div class="news-header">
+                            <h3>BIS 封殺中國海外算力租賃與 2028 Push-out：長短料命運分歧</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ AI 供應鏈 / 零組件</span>
+                                <span class="source-time">來源 : 14-21 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>美國 BIS 正式堵上中國企業（及背後官方單位）在海外租用 AI 算力的漏洞。孟恭估算輝達間接曝險於中國海外算力的營收占比約在 20% 以下（近期外媒 The Information 亦點名中國 AI 公司 Moonshot 等案例）；同時外資券商悲觀預期約有 20% 的 2028 年建置需求將往後遞延（Push-out）至 2029–2030 年。此外，連最缺的短料「記憶體」近期在中國內地的現貨報價都開始回落，DRAM 漲勢也見收斂。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>雖然中國退出的算力份額最終由美系 CSP 接手綽綽有餘，但訂單取消與遞延的空窗期將徹底改變採購心態。就像周杰倫演唱會宣布加開兩場，即便最後仍會秒殺，黃牛票價也立刻失去狂飆的 FOMO 動能。當交期從急單變為可等 90–180 天，採購對交期短、供給充足的「長料」將拒絕接受漲價；連最缺的記憶體報價都出現鬆動（一說為中國買不到晶片而砍周邊貴料，另一產業內線則指出是先前需求量確實高估），代表單純靠「缺貨漲價」支撐高估值的零組件故事已告終結。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 3 -->
+                    <div class="news-card" data-search="衛星 Satellite 資安 Cloudflare SI 機器人 設備股 抄底">
+                        <div class="news-header">
+                            <h3>盤面資金尋找避風港：衛星股補跌、台股資安股與機器人題材評估</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 資金輪動 / 題材探索</span>
+                                <span class="source-time">來源 : 21-25 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>孟恭先前為避開 AI 硬體風暴而將美股部位轉往衛星（Satellite）族群，雖相對抗跌但近期也開始補跌；與此同時，台股盤面資金突然點火資安股（對標美股長期走強的 Cloudflare 等），市場朋友亦開始討論機器人（Robotics）是否能成為下一個帶動大盤的主流。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>當泛硬體連衛星都扛不住時，必須重新審視風險。台股資安公司多偏向包套服務政府與機構的 SI（系統整合），雖有局部機會，但資安本質上是全球化服務，且台股資安族群市值極小，根本無法扛起大盤；至於機器人，真正顯著放量至少要到 2028 年，當前弱勢盤連近在咫尺的業績股都殺到見骨，很難去拉動 2028 年的遠期題材。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 4 -->
+                    <div class="news-card" data-search="Elon Musk 馬斯克 SpaceX Tesla 合併 xAI 算力租賃 NeoCloud 斬殺線 SoftBank 軟銀 Arm OpenAI">
+                        <div class="news-header">
+                            <h3>All Eyes on Elon Musk：SpaceX 與 Tesla 合併傳聞及 xAI 算力降價的「斬殺線」推演</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 美股巨頭 / 算力市場</span>
+                                <span class="source-time">來源 : 25-30 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>券商報告傳出 SpaceX 與 Tesla 討論合併的時間表可能提前；同時海外研究機構指出，馬斯克旗下 xAI 的算力租賃價格出現下調，引發市場擔憂 AI 算力需求是否見頂破裂。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>繼老黃之後，美股接下來的焦點將是「All Eyes on Elon Musk」——若馬斯克取得更大主導權，旗下的衛星 AI 與機器人最有機會為市場注入新想像。針對 xAI 算力租賃降價，孟恭分析：①馬斯克集團的算力定價原本就高於同業，短期下調不代表需求崩潰，空頭盤勢下常有誇大小作文；②若以極端情境推演，馬斯克財務實力雄厚，極有動機效法韓國記憶體廠在景氣下行時「逆勢擴產殺價」——只要把算力租金壓到每小時 4–5 美元的「NeoCloud 斬殺線」以下，高槓桿舉債的 NeoCloud 將直接破產倒閉（同理，軟銀也有將 LTV 控制在資產價值 25% 以下的斬殺線，若 Arm 或 OpenAI 估值暴跌就得被迫拋售資產），屆時馬斯克頂多從一年回本變成兩三年回本，卻能將破產對手的份額全部收編，成為最終大贏家。</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 3: 主題/標的觀點表 -->
+            <section id="tab-sectors" class="tab-content">
+                <div class="sector-container">
+                    
+                    <!-- Sector 1 -->
+                    <div class="sector-card" data-search="AI 先進技術 Roadmap (光通訊 / 液冷散熱 / 高階 CCL)">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>AI 先進技術 Roadmap (光通訊 / 液冷散熱 / 高階 CCL)</h3>
+                                <span class="sector-subtag">老黃復職消除規格推進疑慮</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 中立看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 12-20 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>黃仁勳重返辦公室確保了前瞻技術迭代與 ASP 提升路線不變。相較於單純炒作缺貨漲價的標準品長料，具備真實技術世代交替（Value-add）的領頭羊在股價大幅修正後更具長期檢視價值。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">NVIDIA (NVDA)</td>
+                                    <td>$150.49</td>
+                                    <td class="text-red">36</td>
+                                    <td class="text-gray font-medium">-29.5%</td>
+                                    <td>16.17</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Lumentum (LITE)</td>
+                                    <td>$514.63</td>
+                                    <td class="text-red">48</td>
+                                    <td class="text-gray font-medium">-44.0%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Coherent (COHR)</td>
+                                    <td>$223.79</td>
+                                    <td class="text-red">50</td>
+                                    <td class="text-gray font-medium">-5.7%</td>
+                                    <td>46.34</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Vertiv (VRT)</td>
+                                    <td>$178.71</td>
+                                    <td class="text-red">41</td>
+                                    <td class="text-gray font-medium">-27.3%</td>
+                                    <td>33.43</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">台光電 (2383)</td>
+                                    <td>NT$3,605.00</td>
+                                    <td class="text-red">37</td>
+                                    <td class="text-gray font-medium">-28.0%</td>
+                                    <td>38.64</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">奇鋐 (3017)</td>
+                                    <td>NT$2,805.00</td>
+                                    <td class="text-red">50</td>
+                                    <td class="text-gray font-medium">-9.7%</td>
+                                    <td>31.33</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 2 -->
+                    <div class="sector-card" data-search="漲價概念零組件與記憶體 (長短料 Components)">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>漲價概念零組件與記憶體 (長短料 Components)</h3>
+                                <span class="sector-subtag">2028 Push-out 與 FOMO 退潮</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag warning">● 警告</span>
+                                <span class="risk-tag risk-high">風險：高</span>
+                                <span class="source-tag">來源 : 15-21 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>受 BIS 海外算力封殺與建置遞延影響，連最缺的記憶體在中國內地現貨價都開始回落；交期較短的「長料」將率先失去漲價能力，過去以每季連續漲價推算 EPS 的個股恐面臨獲利與本益比雙殺。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Micron (MU)</td>
+                                    <td>$646.95</td>
+                                    <td class="text-red">46</td>
+                                    <td class="text-gray font-medium">-30.9%</td>
+                                    <td>8.70</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Western Digital (WDC)</td>
+                                    <td>$292.11</td>
+                                    <td class="text-red">57</td>
+                                    <td class="text-gray font-medium">-26.1%</td>
+                                    <td>11.35</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">南亞科 (2408)</td>
+                                    <td>NT$308.00</td>
+                                    <td class="text-red">35</td>
+                                    <td class="text-gray font-medium">-35.4%</td>
+                                    <td>6.17</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">華邦電 (2344)</td>
+                                    <td>NT$104.00</td>
+                                    <td class="text-red">32</td>
+                                    <td class="text-gray font-medium">-39.0%</td>
+                                    <td>6.54</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 3 -->
+                    <div class="sector-card" data-search="馬斯克生態系與算力斬殺線 (SpaceX / Tesla / xAI / 軟銀質押)">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>馬斯克生態系與算力斬殺線 (SpaceX / Tesla / xAI / 軟銀質押)</h3>
+                                <span class="sector-subtag">All Eyes on Elon Musk</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 25-30 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>SpaceX 與 Tesla 合併時程傳聞提前；xAI 雖傳出下調算力租金，但馬斯克具備雄厚資本優勢，若算力價格戰觸發 4–5 美元的 NeoCloud 斬殺線（及軟銀 LTV 25% 的 Arm 質押斬殺線），反而能清洗高槓桿對手、一統江湖。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Tesla (TSLA)</td>
+                                    <td>$400.00</td>
+                                    <td class="text-red">63</td>
+                                    <td class="text-gray font-medium">-0.8%</td>
+                                    <td>439.85</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Arm (ARM)</td>
+                                    <td>$171.57</td>
+                                    <td class="text-red">49</td>
+                                    <td class="text-gray font-medium">-25.0%</td>
+                                    <td>196.61</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 4 -->
+                    <div class="sector-card" data-search="半導體設備 / 衛星 / 資安">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>半導體設備 / 衛星 / 資安</h3>
+                                <span class="sector-subtag">弱勢盤下的防禦與抄底檢視</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag neutral">● 中立</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 21-25 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>衛星股雖相對抗跌但近期亦出現補跌；美股資安指標股表現抗跌，台股資安股則偏向在地 SI 整合且市值較小；半導體設備股雖無漲價業力且訂單能見度佳，但在恐慌盤中仍跟著修正，需嚴控抄底部位上限。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Cloudflare (NET)</td>
+                                    <td>$296.79</td>
+                                    <td class="text-red">51</td>
+                                    <td class="text-gray font-medium">-4.4%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Rocket Lab (RKLB)</td>
+                                    <td>$50.88</td>
+                                    <td class="text-red">48</td>
+                                    <td class="text-gray font-medium">-13.9%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">AST SpaceMobile (ASTS)</td>
+                                    <td>$26.85</td>
+                                    <td class="text-red">41</td>
+                                    <td class="text-gray font-medium">-37.6%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Applied Materials (AMAT)</td>
+                                    <td>$322.04</td>
+                                    <td class="text-red">48</td>
+                                    <td class="text-gray font-medium">-23.6%</td>
+                                    <td>25.51</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">ASML (ASML)</td>
+                                    <td>$1,325.82</td>
+                                    <td class="text-red">42</td>
+                                    <td class="text-gray font-medium">-20.7%</td>
+                                    <td>34.54</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 4: Q&A 投資心法詳解 -->
+            <section id="tab-qa" class="tab-content">
+                <div class="qa-list">
+                    
+                    <!-- QA 1 -->
+                    <div class="qa-card" data-search="半年沒開證券 App，為什麼這麼多股票進行「分割」？">
+                        <div class="qa-header-row">
+                            <h3>半年沒開證券 App，為什麼這麼多股票進行「分割」？</h3>
+                            <span class="qa-num">01</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：半年沒有打開證券 App，想問為什麼最近這麼多股票都進行分割？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭苦笑回應：「這個問得我也想問！」</li>
+                                <li>輕則「一分割成二」（腰斬 50%），重則「一分割成四」（暴跌 75%），近期的盤勢殺伐慘烈，「真的他媽不是人幹的」。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">空頭修正時的幽默自嘲——股價腰斬再腰斬宛如強制股票分割，保留現金與低槓桿才能苦中作樂。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 2 -->
+                    <div class="qa-card" data-search="出資給家人創業有賺錢，家人卻挪用獲利被投資詐騙，該照合約求償 1,000 萬嗎？">
+                        <div class="qa-header-row">
+                            <h3>出資給家人創業有賺錢，家人卻挪用獲利被投資詐騙，該照合約求償 1,000 萬嗎？</h3>
+                            <span class="qa-num">02</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：前年出資給家人創業且持續獲利，今年卻發現家人把獲利拿去投資遭詐騙（或買錯硬賴給詐騙）。合約載明動用公款須賠償約 1,000 萬，直接求償對方肯定倒，但又覺得出資權益受損，該怎麼辦？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>與家人算帳本就困難，若為了出一口氣強行要求一次賠 1,000 萬（且懲罰性違約金上法院通常也會被酌減），等於「殺雞取卵」，對方直接擺爛倒閉，你連一毛都拿不回來。</li>
+                                <li>既然公司本業真的有賺錢能力，建議「踩個剎車給教訓，但留活路分期回收」：例如將賠償金額協商折衷為 300–500 萬，從公司每月獲利分潤中按月扣還 10–15 萬。</li>
+                                <li>更重要的是「順勢退場切割」：當一個人展露真實的信用瑕疵（Credit 問題），這是老天給你的警訊，因為有第一次往往就有下一次。趁對方分期還款的同時，要求對方把你的原始股份一併買回，拿回本金與賠償後和平切割，既不傷親情底線也保護自身資產。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">商業糾紛切忌情緒化「殺雞取卵」；當合夥人暴露出誠信瑕疵時，設計分期回收機制並優雅退股，才是最聰明的止損。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 3 -->
+                    <div class="qa-card" data-search="「捏卵兒女」現身打氣：父母當年的陪伴與尊重，孩子長大都看得到">
+                        <div class="qa-header-row">
+                            <h3>「捏卵兒女」現身打氣：父母當年的陪伴與尊重，孩子長大都看得到</h3>
+                            <span class="qa-num">03</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：聽眾分享父母從小鼓勵自己自由做決定、比賽時在場邊加油，長大後深刻意識到自己有多幸運、來世還要當他們的小孩，並代表「捏卵兒女」替所有用心陪伴孩子的「捏卵爸媽」打氣。</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭感性表示這段話正是他現在最需要的鼓勵：雖然工作繁忙，但他花在陪伴小孩的時間放在同儕 Benchmark 中絕對有 PR98–99。</li>
+                                <li>新一代父母不搞情緒勒索、不求孩子長大「孝順奉養」，只希望未來孩子想去打球或去海邊吃東西時，會把爸爸當成好朋友主動約他一起去。</li>
+                                <li>回想自己父親屬於不擅表達的傳統長輩，但那次陪他去看 Oasis（綠洲合唱團）演唱會，明明大排長龍卻還故作瀟灑說「我出去一下」幫他買周邊回來，讓他感動萬分——每一代父母或許都在用自己的方式盡力，期許自己能比上一代做得更好，與孩子成為真正的好麻吉。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">父母投入在孩子身上的時間與尊重從不會白費；不求回報的陪伴，終會在孩子心中種下像朋友般信任的連結。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 4 -->
+                    <div class="qa-card" data-search="銀座買的日本紅酒 Domaine Takahiko 開瓶體驗與紅酒入坑警告">
+                        <div class="qa-header-row">
+                            <h3>銀座買的日本紅酒 Domaine Takahiko 開瓶體驗與紅酒入坑警告</h3>
+                            <span class="qa-num">04</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：在東京銀座買的 Domaine Takahiko（農樂藏／タカヒコ）開了嗎？風味如何？另外聽眾半年內把 Sake Time 前 30 名清酒快開完一輪，想聽主委分享清酒與紅酒的探索心得。</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭澄清不是在 GINZA SIX 樓下的 ENOTECA 買的（不過上次在那裡買到酒莊直出、狀態極佳的 2002 Vieux Château Certan，樓上西餐廳開蔡刀園價格甚至比台灣零售還便宜），而是在銀座 Google 評價 4.8–4.9 分的高級紅酒店購入——價格沒比台灣 Wine-Searcher 便宜，純粹是「到了日本就要給日本黃牛賺」的儀式感。</li>
+                                <li>回台後與肖楠資本原始核心股東一起開了 Takahiko 以及新政酒造的「農民藝術概論」與實驗酒。Takahiko 帶有自然酒（Natural Wine）略偏混濁的色澤與一點 Funky 氣息，花香明顯並伴隨淡淡果香，入口有酸梅汁與淡雅茶味，雖然尾韻（屁股）稍短，但表現確實迷人、名不虛傳；至於出廠價一兩千台幣被炒到一兩萬是否值得則見仁見智。</li>
+                                <li>鄭重提醒喜愛「全圖鑑破關」的聽眾：清酒頂峰如十四代、新政 Special Lab 走一輪還算平易近人，但紅酒世界千萬別輕易嘗試「頂級名莊全刷一輪」——清酒最貴的酒款在紅酒界連一級園都不到，上面還有特級園與傳奇酒款，若想把頂級 Trophy Wine 全走一遍，花費絕對是千萬台幣起跳（不過最近盤爛，偶爾也會覺得「賠掉不如花掉」）。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">清酒全制霸是親民的快樂，紅酒名莊全制霸則是千萬級的無底洞；量力而行、享受風味體驗比追逐標籤更重要。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 5 -->
+                    <div class="qa-card" data-search="今年 3 月高點才第一次入市，從富得流油到帳面虧損，如何調適新手心態？">
+                        <div class="qa-header-row">
+                            <h3>今年 3 月高點才第一次入市，從富得流油到帳面虧損，如何調適新手心態？</h3>
+                            <span class="qa-num">05</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：聽股癌好幾年，今年 3 月才第一次入場，一路從富得流油到現在只能安慰自己是「未實現損益」與「快樂寶貝參與歷史」，該怎麼辦？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭安慰不用責怪自己：投資有很大一部分取決於「出生在新手村的時間點」——2009 年或 2022 年底入市的人會覺得股票超簡單、只漲不跌；今年 3 月或 7 月頂峰入市的人則一進場就迎來震撼教育。</li>
+                                <li>至少 3 月進場比 7 月最高點進場好得多，在相對高檔區間入市承受回撤非常正常。</li>
+                                <li>把這段經歷當成繳學費練功，維持在自身能力範圍內操作、絕不開高槓桿慢慢打，只要留在場上終究能帶回獲利。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">你無法選擇入市時的市場位階，但可以控制槓桿與部位大小；熬過新手村的逆風局，才是長期存活的關鍵。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 6 -->
+                    <div class="qa-card" data-search="除了看券商報告的財務數字，如何得知市場上的「質性觀點」與傳聞？">
+                        <div class="qa-header-row">
+                            <h3>除了看券商報告的財務數字，如何得知市場上的「質性觀點」與傳聞？</h3>
+                            <span class="qa-num">06</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：市場預估的財務數字可從券商報告得知，但像「市場猜測輝達可能 Buyback」或「算力下修傳聞」這類質性觀點，是從哪裡得知的？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>來源主要分為兩塊：①基於過往歷史經驗與盤面跡象的自主推演；②市場上的 Rumor 與 Hear-say（耳語傳聞），這部分確實需要靠長年累積的產業與法人人脈網路。</li>
+                                <li>例如先前聊到的太空衛星伺服器（Kestrel），孟恭其實很早就聽聞，但為了避免當第一個講的人被誤認成「內線（Insider）」，通常會等到外資券商或研調機構開始撰寫報告後，才在節目上公開分享代號與細節。</li>
+                                <li>股癌節目本身也形成了一個超強的正向互動平台：孟恭在節目上拋出一個觀點（如記憶體降價原因），收聽的各路產業第一線大神若發現與實況不符，會立刻私訊指正補充，讓他能即時修正並拼湊出最貼近真相的全貌。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">質性情報來自長期經驗累積與良性的人脈互動；對一般投資人而言，多看、多驗證、不盲信單一小作文就是最好的基本功。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="report-footer">
+            <p>投資組合終端 · 僅供參考不構成投資建議</p>
+        </footer>
+    </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

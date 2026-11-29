@@ -1,0 +1,32 @@
+# Python generator scripts & notebooks (keep private, do not publish)
+*.py
+*.ipynb
+scratch/
+.agents/
+GEMINI.md
+walkthrough.md
+transcribe_scripts/
+report_reference/
+
+# Virtual environment & Python cache
+.env/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env.local
+.env.*
+cookies.txt
+*.pem
+*.key
+
+# Temporary audio / media & feed cache
+*.mp3
+*.m4a
+*.wav
+gooyai_audio/
+
+# macOS system files
+.DS_Store

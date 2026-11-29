@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP20260527 | 美光暴漲20%，市值還能再翻倍？</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Custom theme styling for Jenny's reports */
+        .sidebar {
+            background: #1e1b4b; /* Dark indigo sidebar for Jenny */
+        }
+        .episode-item.active {
+            background: #8b5cf6; /* Purple active badge */
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+        }
+        .podcast-tag {
+            background-color: #f5f3ff;
+            color: #8b5cf6;
+        }
+        .header-bar {
+            background: linear-gradient(90deg, #8b5cf6, #d8b4fe);
+        }
+        .tab-btn.active {
+            color: #8b5cf6;
+            border-bottom: 2px solid #8b5cf6;
+        }
+        .toast {
+            border-left: 4px solid #8b5cf6;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 珍妮美股終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #4338ca; padding-top: 10px;">
+                    <a href="index.html" style="color: #c084fc; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                                                                                                                                                                                <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='jenny_ep20260611.html'">
+                    <div class="episode-meta">
+                        <span>EP20260611</span>
+                        <span>2026-06-11</span>
+                    </div>
+                    <div class="episode-title-text">通膨沒事黃金暴跌空頭來了？甲骨文盤後暴跌10%的真相</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260610.html'">
+                    <div class="episode-meta">
+                        <span>EP20260610</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">美股還沒跌完嗎？光通訊與美超微暴跌原因，Anthropic推出新模型Fable 5的啟示</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260609.html'">
+                    <div class="episode-meta">
+                        <span>EP20260609</span>
+                        <span>2026-06-09</span>
+                    </div>
+                    <div class="episode-title-text">反彈了該跑嗎？WWDC2026蘋果AI Siri Agent大革新</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260608.html'">
+                    <div class="episode-meta">
+                        <span>EP20260608</span>
+                        <span>2026-06-08</span>
+                    </div>
+                    <div class="episode-title-text">費半崩跌10%與台指夜盤大跌3千點，AI泡沫又要破了嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260604.html'">
+                    <div class="episode-meta">
+                        <span>EP20260604</span>
+                        <span>2026-06-04</span>
+                    </div>
+                    <div class="episode-title-text">SpaceX正式遞表，輝達、博通又要跌了？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260603.html'">
+                    <div class="episode-meta">
+                        <span>EP20260603</span>
+                        <span>2026-06-03</span>
+                    </div>
+                    <div class="episode-title-text">輝達欽點Marvell暴漲，帶飛光通股</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260602.html'">
+                    <div class="episode-meta">
+                        <span>EP20260602</span>
+                        <span>2026-06-02</span>
+                    </div>
+                    <div class="episode-title-text">一天漲6％，輝達還能繼續漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260601.html'">
+                    <div class="episode-meta">
+                        <span>EP20260601</span>
+                        <span>2026-06-01</span>
+                    </div>
+                    <div class="episode-title-text">COMPUTEX出狠招，輝達還能漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260528.html'">
+                    <div class="episode-meta">
+                        <span>EP20260528</span>
+                        <span>2026-05-28</span>
+                    </div>
+                    <div class="episode-title-text">台積電再創高，費半為何跌？</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP20260527')">
+                    <div class="episode-meta">
+                        <span>EP20260527</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">美光暴漲20%，市值還能再翻倍？</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+            <!-- Header Section -->
+            <header class="report-header">
+                <div class="header-meta">
+                    <span class="podcast-tag">🎙️ 財女珍妮 美股投資學</span>
+                    <span class="dot-divider">·</span>
+                    <span class="date-tag">2026-05-27</span>
+                </div>
+                <h1 class="episode-title">EP20260527 | 美光暴漲20%，市值還能再翻倍？</h1>
+                <div class="header-bar"></div>
+            </header>
+
+            <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+            <!-- Interactive Toolbar -->
+            <div class="toolbar">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="search-input" placeholder="搜尋關鍵字（例如：美光、高通、蘋果、SpaceX）...">
+                </div>
+                <button class="print-btn" onclick="window.print()">
+                    <span class="print-icon">🖨️</span> 匯出 PDF 報告
+                </button>
+            </div>
+
+            <!-- Main Content Area -->
+            <main class="report-content">
+                <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+                <section id="tab-intro" class="tab-content active">
+                    <!-- Sponsor / Greeting Card -->
+                    <div class="card intro-card">
+                        <div class="card-header">
+                            <span class="card-icon">🎁</span>
+                            <h2>本集導讀 — 露臉點閱率的奇特現象與訂閱按讚</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>珍妮幽默地分享了自己最近沒露臉的影片點閱率，竟然比露臉時還高，開玩笑地質疑露臉的必要性。她呼籲如果觀眾還是希望她能持續露臉分享，請務必<strong>按讚、訂閱並開啟小鈴鐺</strong>。這不僅是給創作者的實質鼓勵，也能讓更多人看到這個節目，支持他們持續產製高質量的美股與產業分析內容。</p>
+                        </div>
+                    </div>
+
+                    <!-- Macro Economy Card -->
+                    <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                        <div class="card-header">
+                            <span class="card-icon">📝</span>
+                            <h2>美股大盤分析 — 指數創新高與油價地緣政治</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>昨天美股收盤，標普 500 指數收在 7519 點（上漲 0.6%），納斯達克 100 指數上漲 1.8%，兩大指數同步創下歷史新高。這顯示在 AI 與科技板塊強勁撐盤下，多頭市場格局依然穩健。道瓊工業指數雖下跌 2%（主要受價值股與能源股表現不佳拉累），但中小型股指標的羅素 2000 指數上漲 1.8%，表明市場並未交易「經濟衰退」，而是呈現出「經濟穩健、生產力爆棚、多頭情緒高昂」的健康表現。</p>
+                            <p style="margin-top: 10px;">地緣政治方面，川普釋出善意，伊朗提出談判要求，但美軍在 5/25 晚上對伊朗南部飛彈陣地進行了防衛性攻擊，局勢依然撲朔迷離。目前原油價格維持橫盤震盪，這對於未來通膨的降溫和降息預期反而是件好事，市場預期即使過程反覆，最終也會回歸正常，因此不必過度擔心聯準會重啟緊縮。</p>
+                        </div>
+                    </div>
+
+                    <!-- Market View Card -->
+                    <div class="card market-card">
+                        <div class="card-header">
+                            <span class="card-icon">📈</span>
+                            <h2>投資策略觀點 — 價格走在預期之前，居高思危的操作</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>在多頭市場中，<strong>價格往往走在基本面與數據揭露之前</strong>。以美光為例，當前的股價和估值如果以當前業績來看並不合理，這是因為市場的預期已經算到了 2027 年、2028 年甚至 2029 年。當預期拉得太長、股價在高檔累積了龐大獲利時，一有風吹草動就容易引起劇烈波動與下修，此乃「高處不勝寒」的正常現象。</p>
+                            <p style="margin-top: 10px;">因此，在操作上，珍妮建議當股價乖離率過大時應保持克制，不要盲目在高點追高。此時操作應相對保守，並耐心等候大盤拉回或修正時，再以合理價格分批布局具有長期結構性優勢的 AI 基建與硬體龍頭個股。</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 2: 今日新聞整理 -->
+                <section id="tab-news" class="tab-content">
+                    <div class="news-list">
+                        <!-- News 1 -->
+                        <div class="news-card" data-search="美光 記憶體 HBM 瑞銀 目標價 1625 20% 軋空 週期 MU">
+                            <div class="news-header">
+                                <h3>美光暴漲20%！瑞銀狂調目標價至 $1625 揭開 HBM 逆週期估值框架</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 記憶體 / 美股分析</span>
+                                    <span class="source-time">來源 : 全程核心點</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>美光（Micron, MU）單日大漲近 20%，創下自 2011 年以來最大單日漲幅，市值跟隨 Nvidia 的腳步在短短一年內爆發。主要的催化劑是瑞銀（UBS）分析師 Timothy Arcuri 發布報告，將美光目標價由原來的 535 美元，直接調升三倍至 1,625 美元，為市場給予的最樂觀預期。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>瑞銀指出，HBM（高頻寬記憶體）的出現改變了記憶體產業的「大眾商品與景氣循環」特徵。HBM 產能目前已被輝達等巨頭合約鎖定到 2027-2028 年，展現出強烈的「逆週期」能見度。瑞銀預估美光 2027-2029 年的 EPS 將可維持在 $100 以上，以極其溫和的 15 倍本益比計算（過去普通 DRAM 僅 6-8 倍），即可支撐 $1500 以上的股價。不過珍妮也提醒，雖然 HBM 能延遲循環，但記憶體三巨頭（海力士、美光、三星）都在瘋狂擴產，2028 年後產能追上時，依然要留意價格均值回歸的長期風險。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 2 -->
+                        <div class="news-card" data-search="高通 字節跳動 AI晶片 客製化 資料中心 中美禁令 QCOM">
+                            <div class="news-header">
+                                <h3>高通飆漲！攜手字節跳動提供客製化 AI 晶片，消費電子廠華麗轉身</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ AI 晶片 / 產業鏈</span>
+                                    <span class="source-time">來源 : 30-35 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>高通（Qualcomm, QCOM）股價繼前日探底月線支撐後強勁反彈，昨日一度上漲 8% 收盤漲 5%。主因是傳出高通與 TikTok 母公司字節跳動（ByteDance）達成協議，為其資料中心提供客製化的 AI 晶片。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>高通在過去常被市場定性為傳統的手機晶片概念股，估值備受壓抑。但自今年 4 月以來，高通積極展示其切入 AI 算力、資料中心及 AI 代理人的實力。此次與字節跳動合作更是強力佐證。針對中美出口限制風險，目前高通這款客製化晶片在台積電投產，其算力規格嚴格控制在美國出口管制上限之下，短期內屬於合規安全範圍。高通的估值邏輯正從手機等「消費性電子」升級為「AI 資料中心」，長線潛力巨大。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 3 -->
+                        <div class="news-card" data-search="蘋果 蘋果AI WWDC Siri AI代理人 換機潮 AAPL">
+                            <div class="news-header">
+                                <h3>蘋果創歷史新高！WWDC 在即，Agentic AI 與新版 Siri 能否引爆 2030 年換機大潮</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 蘋果 / 軟硬整合</span>
+                                    <span class="source-time">來源 : 20-25 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>蘋果（Apple, AAPL）股價悄悄突破歷史新高觸及 311.5 美元，市場將焦點投向 6 月即將召開的 WWDC 開發者大會。外界預期蘋果將在此大會上發表與生態系高度整合的升級版 AI 助理 Siri。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>在 AI 時代的下半場，運算將從「模型訓練」轉向「推論與應用（推論推廣）」，而最大的價值流向將是掌握使用者意圖、硬體裝置主導權、身份驗證、App 存取權與支付信任的生態平台。蘋果正是這一領域的霸主。分析師預估，具備自動執行複雜任務（如叫車、轉帳、跨 App 操作）的「Agentic Siri（代理人 Siri）」在 2030 年前可為蘋果貢獻高達 650 億美元的營收，徹底拉長 iPhone 升級週期，其護城河優勢不容忽視。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 4 -->
+                        <div class="news-card" data-search="SpaceX IPO 特斯拉 合併 星鏈 太空數據 NEO TSLA">
+                            <div class="news-header">
+                                <h3>SpaceX IPO 傳言四起！馬斯克研議與特斯拉合併，軌道 AI 數據中心本夢比再現</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 太空科技 / 合併傳言</span>
+                                    <span class="source-time">來源 : 22-28 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>市場盛傳 SpaceX 的 Starlink（星鏈）業務作為印鈔機，即將於 6 月進行 IPO 並於 NASA 交易所上市。與此同時，CNBC 爆出馬斯克內部正探討將 SpaceX 與特斯拉（Tesla, TSLA）合併的可能性，帶動特斯拉股價反彈 1.8%。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>若 SpaceX 與特斯拉合併，其業務將從傳統電動車、車用 AI，一舉跨足至「軌道運算與太空資料中心（NEO Cloud）」。太空具有無限的太陽能以及天然的散熱環境，能解決地球上大算力產生的散熱瓶頸。雖然這是極具「本夢比」的長線想像，但馬斯克的變革速度非常快。珍妮建議，對待 IPO 股票短期可尋求蜜月行情的波段機會，但因波動大，也可以在 IPO 前先佈局相關太空板塊概念股，在利多實現時及時獲利了解。</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 3: 主題/標的觀點表 -->
+                <section id="tab-sectors" class="tab-content">
+                    <div class="sector-container">
+                        <!-- Sector 1 -->
+                        <div class="sector-card" data-search="記憶體 HBM 美光 三星 海力士 MU">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>記憶體 / HBM</h3>
+                                    <span class="sector-subtag">美股記憶體龍頭</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag positive">● 看多</span>
+                                    <span class="risk-tag risk-medium">風險：中</span>
+                                    <span class="source-tag">來源 : 瑞銀與市場評估</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>HBM 高頻寬記憶體與輝達 Blackwell 等 GPU 深度綁定，具備高黏性、非通用標準品特徵，合約訂單能見度已達 2027-2028 年。傳統 DRAM 景氣循環特徵正因 HBM 的強烈剛需與定制化而淡化。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">美光 (MU)</td>
+                                        <td>$125.50</td>
+                                        <td class="text-red">78</td>
+                                        <td class="text-red font-medium">+70.0%</td>
+                                        <td>8.4</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Sector 2 -->
+                        <div class="sector-card" data-search="晶片 高通 聯發科 手機晶片 QCOM 2454">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>車用 / AI 晶片</h3>
+                                    <span class="sector-subtag">美股晶片龍頭</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag positive">● 看多</span>
+                                    <span class="risk-tag risk-medium">風險：中</span>
+                                    <span class="source-tag">來源 : 30-35 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>高通在與字節跳動簽署客製化資料中心晶片協議後，成功轉身為 AI 算力概念股。車用晶片與超大規模雲端客戶的專案開發，為其帶來除了傳統手機業務之外的巨大成長引擎。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">高通 (QCOM)</td>
+                                        <td>$205.80</td>
+                                        <td>64</td>
+                                        <td class="text-red font-medium">+15.8%</td>
+                                        <td>21.5</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">聯發科 (2454)</td>
+                                        <td>$1390.00</td>
+                                        <td>61</td>
+                                        <td class="text-red font-medium">+10.2%</td>
+                                        <td>18.4</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Sector 3 -->
+                        <div class="sector-card" data-search="蘋果 手機 生態系 AAPL">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>消費電子 / AI 生態系</h3>
+                                    <span class="sector-subtag">美股科技巨頭</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag positive">● 看多</span>
+                                    <span class="risk-tag risk-low">風險：低</span>
+                                    <span class="source-tag">來源 : 20-25 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>蘋果擁有一流的硬體生態與使用者意圖掌控力。6月 WWDC 開發者大會將是關鍵催化劑，新版 Agentic Siri 有望在未來數年為蘋果帶來高達 650 億美元的營收，激發長期換機潮。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">蘋果 (AAPL)</td>
+                                        <td>$311.50</td>
+                                        <td>62</td>
+                                        <td class="text-red font-medium">+11.4%</td>
+                                        <td>29.2</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 4: Q&A 投資心法詳解 -->
+                <section id="tab-qa" class="tab-content">
+                    <div class="qa-list">
+                        <!-- QA 1 -->
+                        <div class="qa-card" data-search="乖離 追高 月線 防守點 進場時機">
+                            <div class="qa-header-row">
+                                <h3>高乖離強勢股的合理進場時機與操作心法</h3>
+                                <span class="qa-num">01</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：美光（MU）、高通（QCOM）等強勢 AI 概念股在跳空大漲、乖離率極大時，此時該不該進場追高？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>拒絕情緒化追高：</strong>在乖離過大、市場樂觀情緒極度高漲時，下檔的風險回報比（R/R）通常並不划算。</li>
+                                    <li><strong>鎖定月線（20MA）支撐：</strong>多頭上漲趨勢中，強勢股的股價在拉回月線（20MA）附近時，通常是極佳的防守測試與分批佈局點。</li>
+                                    <li><strong>設定合理的虧損空間：</strong>進場前必須明確下檔的防守價位，一旦跌破多頭防線即果斷退出，控制整體部位的波動風險。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">買在合理的回檔防守點，比追在跳空的狂歡頂點，更能讓你在市場中拿得穩持股。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QA 2 -->
+                        <div class="qa-card" data-search="IPO 蜜月期 太空股 SpaceX 操作習慣">
+                            <div class="qa-header-row">
+                                <h3>SpaceX 潛在 IPO 消息與一般投資人的 IPO 操作策略</h3>
+                                <span class="qa-num">02</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：馬斯克的 SpaceX（特別是星鏈 Starlink）傳出即將在 6 月進行 IPO 且可能與特斯拉合併，此時應該如何提前佈局或在上市時操作？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>避免盲目搶購剛上市的股票：</strong>一般散戶在 IPO 首日買進通常容易面臨劇烈波動，且在沒有穩定財報支持下，本夢比過大。</li>
+                                    <li><strong>採取預期中佈局的間接策略：</strong>可以在 IPO 題材炒作的早期（如一兩個月前），先行配置低基期的太空板塊概念股。</li>
+                                    <li><strong>在利多實現時獲利了結：</strong>待 IPO 消息兌現、概念股因題材大漲後，應將部分的持股進行獲利了結，鎖定資本利得。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">利用「在預期中買進，在利多實現時賣出」的心法，可以有效規避 IPO 蜜月期過後的均值修正風險。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QA 3 -->
+                        <div class="qa-card" data-search="數據 創作者 按讚 露臉 訂閱">
+                            <div class="qa-header-row">
+                                <h3>投資人平時的數據習慣與創作者的露臉迷思</h3>
+                                <span class="qa-num">03</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：珍妮分享了「沒露臉點閱率反而比較高」的數據發現，投資人如何從日常生活習慣中培養出看數據的眼光？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>回歸客觀數據：</strong>不要靠直覺或喜好做決策，珍妮自己也是去後台翻查數據，才發現沒露臉的表現竟然比露臉好。</li>
+                                    <li><strong>習慣成自然：</strong>平時就要培養看各項數字與趨勢的習慣。做決策前，用數字檢驗自己的假設。</li>
+                                    <li><strong>創作者與觀眾的連結：</strong>創作者的露臉是一種誠意的表現，但如果大家希望這種高質量的露臉影片持續推出，請一定要以實質的按讚和訂閱數據來支持。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">客觀數據能打破所有主觀迷思，不論是在生活、工作還是投資上，都應以數字說話。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Footer -->
+            <footer class="report-footer">
+                <p>投資組合終端 · 僅供參考不構成投資建議</p>
+            </footer>
+        </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

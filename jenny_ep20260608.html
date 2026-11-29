@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP20260608 | 費半崩跌10%與台指夜盤大跌3千點，AI泡沫又要破了嗎？</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Custom theme styling for Jenny's reports */
+        .sidebar {
+            background: #1e1b4b; /* Dark indigo sidebar for Jenny */
+        }
+        .episode-item.active {
+            background: #8b5cf6; /* Purple active badge */
+            box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+        }
+        .podcast-tag {
+            background-color: #f5f3ff;
+            color: #8b5cf6;
+        }
+        .header-bar {
+            background: linear-gradient(90deg, #8b5cf6, #d8b4fe);
+        }
+        .tab-btn.active {
+            color: #8b5cf6;
+            border-bottom: 2px solid #8b5cf6;
+        }
+        .toast {
+            border-left: 4px solid #8b5cf6;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 珍妮美股終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #4338ca; padding-top: 10px;">
+                    <a href="index.html" style="color: #c084fc; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                    <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='jenny_ep20260611.html'">
+                    <div class="episode-meta">
+                        <span>EP20260611</span>
+                        <span>2026-06-11</span>
+                    </div>
+                    <div class="episode-title-text">通膨沒事黃金暴跌空頭來了？甲骨文盤後暴跌10%的真相</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260610.html'">
+                    <div class="episode-meta">
+                        <span>EP20260610</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">美股還沒跌完嗎？光通訊與美超微暴跌原因，Anthropic推出新模型Fable 5的啟示</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260609.html'">
+                    <div class="episode-meta">
+                        <span>EP20260609</span>
+                        <span>2026-06-09</span>
+                    </div>
+                    <div class="episode-title-text">反彈了該跑嗎？WWDC2026蘋果AI Siri Agent大革新</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP20260608')">
+                    <div class="episode-meta">
+                        <span>EP20260608</span>
+                        <span>2026-06-08</span>
+                    </div>
+                    <div class="episode-title-text">費半崩跌10%與台指夜盤大跌3千點，AI泡沫又要破了嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260604.html'">
+                    <div class="episode-meta">
+                        <span>EP20260604</span>
+                        <span>2026-06-04</span>
+                    </div>
+                    <div class="episode-title-text">SpaceX正式遞表，輝達、博通又要跌了？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260603.html'">
+                    <div class="episode-meta">
+                        <span>EP20260603</span>
+                        <span>2026-06-03</span>
+                    </div>
+                    <div class="episode-title-text">輝達欽點Marvell暴漲，帶飛光通股</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260602.html'">
+                    <div class="episode-meta">
+                        <span>EP20260602</span>
+                        <span>2026-06-02</span>
+                    </div>
+                    <div class="episode-title-text">一天漲6％，輝達還能繼續漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260601.html'">
+                    <div class="episode-meta">
+                        <span>EP20260601</span>
+                        <span>2026-06-01</span>
+                    </div>
+                    <div class="episode-title-text">COMPUTEX出狠招，輝達還能漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260528.html'">
+                    <div class="episode-meta">
+                        <span>EP20260528</span>
+                        <span>2026-05-28</span>
+                    </div>
+                    <div class="episode-title-text">台積電再創高，費半為何跌？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260527.html'">
+                    <div class="episode-meta">
+                        <span>EP20260527</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">美光暴漲20%，市值還能再翻倍？</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+            <!-- Header Section -->
+            <header class="report-header">
+                <div class="header-meta">
+                    <span class="podcast-tag">🎙️ 財女珍妮 美股投資學</span>
+                    <span class="dot-divider">·</span>
+                    <span class="date-tag">2026-06-08</span>
+                </div>
+                <h1 class="episode-title">EP20260608 | 費半崩跌10%與台指夜盤大跌3千點，AI泡沫又要破了嗎？</h1>
+                <div class="header-bar"></div>
+            </header>
+
+            <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+            <!-- Interactive Toolbar -->
+            <div class="toolbar">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="search-input" placeholder="搜尋關鍵字（例如：非農、Meta、SpaceX、Google、黃金、防禦型）...">
+                </div>
+                <button class="print-btn" onclick="window.print()">
+                    <span class="print-icon">🖨️</span> 匯出 PDF 報告
+                </button>
+            </div>
+
+            <!-- Main Content Area -->
+            <main class="report-content">
+                <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+                <section id="tab-intro" class="tab-content active">
+                    <!-- Sponsor / Greeting Card -->
+                    <div class="card intro-card">
+                        <div class="card-header">
+                            <span class="card-icon">🎁</span>
+                            <h2>本集導讀 — 不露臉直播與機器人讀稿質疑</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>珍妮開玩笑說，如果一直不露臉直播，大家可能會懷疑她像老高一樣是用 AI 在做直播。同時回應了上週有聽眾留言批評她開頭念稿太快、像機器人一樣的說法，澄清自己講話本來就快，希望大家多給創作者按讚、訂閱、開啟小鈴鐺支持。另外，想要了解美股財報或是每個禮拜看盤前的盤勢分析，也可以在珍妮的訂閱專欄看更詳細的分析文章，連結都放在資訊欄中。</p>
+                        </div>
+                    </div>
+
+                    <!-- Macro Economy Card -->
+                    <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                        <div class="card-header">
+                            <span class="card-icon">📝</span>
+                            <h2>美股大盤分析 — 費半崩跌10%與程式單連鎖效應</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>上週五美股大跌，標普跌2.6%、道瓊跌1.4%、納指跌4.2%、費半更暴跌達10%，羅素2000跌3.5%。VIX恐慌指數從15.4跳升至21.5。雖然市場將下跌歸咎於爆好的非農就業數據，認為聯準會將因此不急於降息。但這其實表明經濟基本面有撐，並非衰退。在大盤高檔震盪且情緒不穩時，程式交易單觸發賣出信號導致人才人，一次跌破月線。</p>
+                            <p style="margin-top: 10px;">目前大盤在3月底以來已漲太多，回檔修正是均值回歸的健康過程。不建議在情緒最恐慌時盲目殺跌或超底，可稍微綁手等待止跌信號。若大盤向季線靠攏，將是良好的中長線價值與長期配置布局點，切忌在協率過大時FOMO追高投機股。</p>
+                        </div>
+                    </div>
+
+                    <!-- Market View Card -->
+                    <div class="card market-card">
+                        <div class="card-header">
+                            <span class="card-icon">📈</span>
+                            <h2>投資策略觀點 — 大型股避風港與汰弱留強</h2>
+                        </div>
+                        <div class="card-body">
+                            <p>當市場高檔巨震時，資金短線撤往醫療保健、必需消費等防禦型板塊（如WMT、COST、LLY）。此時若需要減碼以彈性調整部位，投資人應克服「落袋為安」賣掉最強賺錢股的直覺，而是要<strong>優先賣出持股中最爛、最弱、虧損最多</strong>的股票，以增加現金部位。如果放任虧損股不管而賣掉強勢股，最後將面臨不可控的風險與資金腳麻困境。</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 2: 今日新聞整理 -->
+                <section id="tab-news" class="tab-content">
+                    <div class="news-list">
+                        <!-- News 1 -->
+                        <div class="news-card" data-search="非農就業 失業率 聯準會 降息 升息 川普 VIX">
+                            <div class="news-header">
+                                <h3>五月非農就業數據超預期兩倍，Fed 降息時間表再遭推延</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 總經數據 / 利率預期</span>
+                                    <span class="source-time">來源 : 05-12 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>美國 5 月非農就業數據實際新增 17.2 萬人，遠高於市場預期的 8 萬人。失業率維持在 4.3%，每小時薪資月增 0.3%、年增 3.4% 符合預期。就業市場極具韌性，令 Fed Watch 預期今年可能不降息，甚至 2027 年升息機率走高。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>這是一份供給側驅動的健康數據，代表生產力擴張而非需求過熱，聯準會並無升息必要。市場大跌是因為情緒過度解讀與程式單多米諾效應。中長線看，只要基本面無虞，大盤高檔震盪反倒提供逢低佈局的機會，應著眼於估值合理的大型權值股。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 2 -->
+                        <div class="news-card" data-search="地緣政治 伊朗 以色列 霍爾木茲海峽 原油價格 通膨 CPI">
+                            <div class="news-header">
+                                <h3>美伊停火談判破裂衝突加劇，原油大漲衝擊市場通膨預期</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 地緣政治 / 原油供應</span>
+                                    <span class="source-time">來源 : 12-18 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>伊朗因以色列在黎巴嫩的軍事行動，向以色列發動多輪飛彈襲擊（多被攔截）。同時，美軍在上週也擊退伊朗無人機、轟炸其雷達站，地緣緊張達到停火以來最高。原油因霍爾木茲海峽潛在風險反彈至 97.5 美元/桶。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>川普一直希望談判解決衝突、拉低油價，但談判進度陷入泥淖。能源價格反彈是不可預測的通膨干擾源，直接影響航空、旅遊與快遞成本。這使得本週三（6月10日）即將公佈的 5 月 CPI（市場預期整體 CPI 月增 0.52%、年增 4.2%，核心 CPI 年增 2.8%）成為牽動降息的關鍵指標。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 3 -->
+                        <div class="news-card" data-search="Meta 股票發行 稀釋股權 AI資本支出 晶片股 自由現金流">
+                            <div class="news-header">
+                                <h3>Meta 傳為籌資 AI 資本支出考慮發行新股，引發晶片板塊全面拉回</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 科技巨頭 / 融資策略</span>
+                                    <span class="source-time">來源 : 18-25 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>據金融時報報導，Meta 正在考慮進行大規模股票增發來籌集 AI 資本支出。由於股權增發會稀釋現有股東權益，Meta 週五股價重挫 5.5%，引發 NVIDIA、AVGO、MU、AMD、Intel 等晶片大廠集體大跌 6-10%，Marvell 更是拉回 11%。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>AI 資料中心基建花費巨大，科技巨頭自由現金流吃緊，融資策略被迫從低息發債轉向股權增發，造成短線權益稀釋利空。但 AI 算力剛需的長線邏輯未改，這只是多頭格局中的估值修正與泡沫疑慮測試，修正後反而使高昂的估值重回合理區間。</p>
+                            </div>
+                        </div>
+
+                        <!-- News 4 -->
+                        <div class="news-card" data-search="Google SpaceX 算力租用 輝達GPU 特斯拉 Starlink">
+                            <div class="news-header">
+                                <h3>Google 每年百億租用 SpaceX 資料中心，馬斯克精力分流引發 TSLA 疑慮</h3>
+                                <div class="news-meta">
+                                    <span class="badge category-badge">★ 雲端運算 / 太空科技</span>
+                                    <span class="source-time">來源 : 25-30 分鐘</span>
+                                </div>
+                            </div>
+                            <div class="news-body">
+                                <p><strong><span class="label">事件：</span></strong>華爾街日報披露 Google 已與 SpaceX 達成協議，同意於 2026 年 10 月至 2029 年 6 月，每月支付 9.2 億美元租用 SpaceX 的資料中心算力合約，總計將動用至少 11 萬顆 NVIDIA GPU。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>儘管 Google 自研 TPU，但在算力極度短缺時仍須向外擴增產能。這證明 SpaceX 除了火箭與 Starlink 之外，利用資料中心賣算力已成為巨大的金雞母，其本夢比甚至比特斯拉（TSLA）更大，這也引發特斯拉股東擔心馬斯克精力與資金被 SpaceX 挪用抽血的憂慮。</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 3: 主題/標的觀點表 -->
+                <section id="tab-sectors" class="tab-content">
+                    <div class="sector-container">
+                        <!-- Sector 1 -->
+                        <div class="sector-card" data-search="輝達 美光 博通 NVDA MU AVGO">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>AI 晶片與儲存半導體</h3>
+                                    <span class="sector-subtag">先進製程與算力基建</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag positive">● 看多</span>
+                                    <span class="risk-tag risk-medium">風險：中</span>
+                                    <span class="source-tag">來源 : 巨頭 AI 資本支出未減</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>雖然巨頭股權發行引發了短期資金抽血與權益稀釋的恐慌，但 AI 基建的硬體剛需沒有實質改變。NVIDIA、美光、博通等晶片龍頭基本面與獲利能見度依然極高。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">輝達 (NVDA)</td>
+                                        <td>$200.40</td>
+                                        <td>45</td>
+                                        <td class="text-gray">-3.7%</td>
+                                        <td>38.5</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">美光科技 (MU)</td>
+                                        <td>$125.50</td>
+                                        <td>48</td>
+                                        <td class="text-gray">-8.2%</td>
+                                        <td>22.1</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">博通 (AVGO)</td>
+                                        <td>$1,450.00</td>
+                                        <td>50</td>
+                                        <td class="text-gray">-6.5%</td>
+                                        <td>28.2</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Sector 2 -->
+                        <div class="sector-card" data-search="沃爾瑪 好市多 禮來 WMT COST LLY">
+                            <div class="sector-header">
+                                <div class="sector-title-group">
+                                    <h3>防禦型消費與醫療保健</h3>
+                                    <span class="sector-subtag">資金避險與防禦板塊</span>
+                                </div>
+                                <div class="sector-meta">
+                                    <span class="status-tag positive">● 中立看多</span>
+                                    <span class="risk-tag risk-low">風險：低</span>
+                                    <span class="source-tag">來源 : 資金輪動避險</span>
+                                </div>
+                            </div>
+                            <div class="sector-desc">
+                                <p>在大盤與高估值科技股拉回時，防禦型零售（如沃爾瑪、好市多）與具實質減肥藥剛需的禮來（LLY）逆勢上揚，展現出良好的資產配置防守屬性。</p>
+                            </div>
+                            <table class="stock-table">
+                                <thead>
+                                    <tr>
+                                        <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                        <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                        <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                        <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                        <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="stock-name">沃爾瑪 (WMT)</td>
+                                        <td>$68.50</td>
+                                        <td>62</td>
+                                        <td class="text-red font-medium">+1.8%</td>
+                                        <td>25.5</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">好市多 (COST)</td>
+                                        <td>$845.00</td>
+                                        <td>64</td>
+                                        <td class="text-red font-medium">+2.1%</td>
+                                        <td>48.2</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">禮來 (LLY)</td>
+                                        <td>$910.00</td>
+                                        <td>68</td>
+                                        <td class="text-red font-medium">+3.2%</td>
+                                        <td>85.4</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 4: Q&A 投資心法詳解 -->
+                <section id="tab-qa" class="tab-content">
+                    <div class="qa-list">
+                        <!-- QA 1 -->
+                        <div class="qa-card" data-search="持股 減碼 汰弱留強 現金">
+                            <div class="qa-header-row">
+                                <h3>持股彈性調整時，如何選擇賣出的標的？</h3>
+                                <span class="qa-num">01</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：當大盤面臨長黑或大跌，想要拉高現金水位時，應該如何選擇賣出的標的？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>避開落袋為安的直覺：</strong>不要因為想把獲利放口袋，而優先賣出賺一兩倍的最強持股。強勢股反彈時的動能通常最強。</li>
+                                    <li><strong>優先清除弱勢股：</strong>先賣出自己手上目前表現最爛、最弱、虧損最多的股票，來為投資組合換取防守性的現金。</li>
+                                    <li><strong>避免失控風險：</strong>保留強勢股、踢掉弱勢股，才能防止虧損擴大。若放任虧損30%的股票不管，最後容易演變成完全無法控制的「腳麻」局面。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">汰弱留強是控制投資組合風險的最高法則，在波動中保留最強的基本面股，才能在反彈中收復失地。</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QA 2 -->
+                        <div class="qa-card" data-search="台指期 夜盤 暴跌 阿呆谷 震盪">
+                            <div class="qa-header-row">
+                                <h3>台指期夜盤暴跌 3,000 點，現貨開盤該如何操作？</h3>
+                                <span class="qa-num">02</span>
+                            </div>
+                            <div class="qa-question-box">
+                                <p><strong>Q：看到台指期夜盤大跌 7%，現貨開盤是否應該恐慌性跟著賣出？</strong></p>
+                            </div>
+                            <div class="qa-answer-box">
+                                <ol class="qa-steps">
+                                    <li><strong>理解夜盤流動性限制：</strong>夜盤流動性低，美股急跌會放大避險與停損單的恐慌，並不代表早盤現貨一定會跌這麼深。</li>
+                                    <li><strong>避免賣在阿呆谷：</strong>開盤往往是情緒消化最大、恐慌最甚的時刻，盲目跟隨城市單賣出容易砍在最低點，隨後常有反彈震盪。</li>
+                                    <li><strong>冷靜綁手觀察：</strong>不需要在開盤情緒最激昂時做動作，給自己一兩天冷靜時間，待市場冷靜重回均線或指跌後再重新配置。</li>
+                                </ol>
+                                <div class="tip-box">
+                                    <span class="tip-icon">💡</span>
+                                    <p class="tip-text">市場大波動時，稍微停看聽，給自己一點空間喘息，反而能避開情緒化操作的慘重代價。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Footer -->
+            <footer class="report-footer">
+                <p>投資組合終端 · 僅供參考不構成投資建議</p>
+            </footer>
+        </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

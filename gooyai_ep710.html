@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP710 | 🍒 萬聖節的壓力指數與詭譎盤面</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 報告終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #374151; padding-top: 10px;">
+                    <a href="index.html" style="color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                                                                                <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='gooyai_ep717.html'">
+                    <div class="episode-meta">
+                        <span>EP717</span>
+                        <span>2026-11-25</span>
+                    </div>
+                    <div class="episode-title-text">🦪 GTA 都不敢編的黃仁勳復職劇本與長短料濾網</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep714.html'">
+                    <div class="episode-meta">
+                        <span>EP714</span>
+                        <span>2026-11-14</span>
+                    </div>
+                    <div class="episode-title-text">🥏 紅酒壓力測試與老黃辭職後的 AI 供應鏈新變數</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep711.html'">
+                    <div class="episode-meta">
+                        <span>EP711</span>
+                        <span>2026-11-04</span>
+                    </div>
+                    <div class="episode-title-text">🕊️ 完賽 10K 與 Palantir 開啟的 SI × 邊緣 AI 新賽道</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP710')">
+                    <div class="episode-meta">
+                        <span>EP710</span>
+                        <span>2026-10-31</span>
+                    </div>
+                    <div class="episode-title-text">🍒 萬聖節的壓力指數與詭譎盤面</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep694.html'">
+                    <div class="episode-meta">
+                        <span>EP694</span>
+                        <span>2026-09-05</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-09-05)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep686.html'">
+                    <div class="episode-meta">
+                        <span>EP686</span>
+                        <span>2026-08-09</span>
+                    </div>
+                    <div class="episode-title-text">🕸 資金輪動新風向與 800V AI 電源需求爆發</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep682.html'">
+                    <div class="episode-meta">
+                        <span>EP682</span>
+                        <span>2026-07-25</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-25)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep675.html'">
+                    <div class="episode-meta">
+                        <span>EP675</span>
+                        <span>2026-07-01</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-01)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep672.html'">
+                    <div class="episode-meta">
+                        <span>EP672</span>
+                        <span>2026-06-21</span>
+                    </div>
+                    <div class="episode-title-text">資金輪動的新風向與 MOSFET/IDM 的長前置時間 Bottleneck</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep670.html'">
+                    <div class="episode-meta">
+                        <span>EP670</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">說明書的代價與 SpaceX 的夢</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep669.html'">
+                    <div class="episode-meta">
+                        <span>EP669</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">這片汪洋，還要考驗我們到什麼時候</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep668.html'">
+                    <div class="episode-meta">
+                        <span>EP668</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">Computex 的出圈與地端 AI PC 的實用主義</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep667.html'">
+                    <div class="episode-meta">
+                        <span>EP667</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">頂級品酒的語言學與 AI PC 的第二次挑戰</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep666.html'">
+                    <div class="episode-meta">
+                        <span>EP666</span>
+                        <span>2026-05-30</span>
+                    </div>
+                    <div class="episode-title-text">誰敢說他們老</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep665.html'">
+                    <div class="episode-meta">
+                        <span>EP665</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">整組做壞掉了</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep664.html'">
+                    <div class="episode-meta">
+                        <span>EP664</span>
+                        <span>2026-05-23</span>
+                    </div>
+                    <div class="episode-title-text">🐟</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+        <!-- Header Section -->
+        <header class="report-header">
+            <div class="header-meta">
+                <span class="podcast-tag">🎙️ GOOYAI Podcast</span>
+                <span class="dot-divider">·</span>
+                <span class="date-tag">2026-10-31</span>
+            </div>
+            <h1 class="episode-title">EP710 | 🍒 萬聖節的壓力指數與詭譎盤面</h1>
+            <div class="header-bar"></div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+        <!-- Interactive Toolbar -->
+        <div class="toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="搜尋關鍵字...">
+            </div>
+            <button class="print-btn" onclick="window.print()">
+                <span class="print-icon">🖨️</span> 匯出 PDF 報告
+            </button>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="report-content">
+            
+            <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+            <section id="tab-intro" class="tab-content active">
+                <!-- Sponsor Card -->
+                <div class="card intro-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎁</span>
+                        <h2>居家浴室隱形防滑劑 — 雙 11 MOMO 限時優惠</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>本集贊助為浴室、廚房等磁磚地面使用的隱形防滑劑。孟恭以「家裡有小孩才知道浴室是最危險的地方，就像股市突然出現大利空」比喻居家風險：風險不是事情發生才處理，能先做的就要先做好。產品附 DIY 滾輪，清潔、塗抹、沖洗三步驟約 15 分鐘完成（大約兩三場手遊的時間），不影響磁磚外觀，可提升約兩倍止滑力，一瓶約可施作 1.5 間浴室，並通過 SGS 安全檢測與專利認證，特別適合家中有小孩或長輩的家庭。雙 11 期間於 MOMO 下單贈送萬用去漬粉，買兩瓶再加碼回饋 5% MO 幣。</p>
+                    </div>
+                </div>
+
+                <!-- Reflections Card -->
+                <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                    <div class="card-header">
+                        <span class="card-icon">📝</span>
+                        <h2>萬聖節 Cosplay 與手錶抓到的「壓力指數」</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>孟恭分享全家參加兒子學校萬聖節 Cosplay 活動：因為同班家長每年都超認真扮裝（Joker、Michael Jackson 等），今年決定認真一點，結果買的小翅膀 Crop Top 標示 L 卻小到穿不下，追加到 2X 才勉強套上，再搭配假髮。然而活動當天心情極差——台股週五開始崩、週一再崩，他在上週判斷出現「勇氣反彈」後進場過多，形成一筆「明明不必扛」的損失，週四週五又砍掉，節奏被打亂。智慧手錶顯示他從早上 8 點到中午 12 點半一直處於高壓狀態，直到回家調整完部位壓力指數才明顯下降。林口富爸還打趣說：以後參加萬聖節活動前，部位要先往下壓。孟恭也反思：相較過去高槓桿、甚至被拍到在活動中盯盤，如今槓桿極低、「遇到金融海嘯也死不了」，風控放在第一位，心情雖差但已能笑著與聽眾合照。他認為節日能成為記憶的「錨點」，用來檢驗這一年是否成為更好的人；也提醒大家：七月大底時以為今年沒了，台股卻在一兩個月後再創新高——只要活著就有希望。</p>
+                    </div>
+                </div>
+
+                <!-- Market Card -->
+                <div class="card market-card">
+                    <div class="card-header">
+                        <span class="card-icon">📈</span>
+                        <h2>盤面進入「詭譎」狀態：利多不漲、融資卡在正 2</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>孟恭認為盤面已從「偏難做」轉向「慢慢進入崩壞的劇本」。原先期待勇氣反彈延續，但隨即再度破底。他持續追蹤台股融資：這波融資並未明顯下降，而且有相當大一部分卡在各家「正 2」槓桿 ETF 中，要洗出這些融資，大盤勢必要跌很深，較難用以往的單一個股融資斷頭邏輯解讀。目前融資維持率排行已降至約 130% 附近，最早在七月起漲的光通訊族群距離斷頭約僅 5–10%，下一段若無起色就會出現斷頭賣壓；往好處想，「一波下去」把融資清掉，比卡在中間盤跌更健康。另一方面，雲端巨頭財報與指引全面亮眼卻仍大跌，市場開始審視自由現金流與財務穩健度，資金變貴、NeoCloud 陸續出事，過去「只要投資 AI 就給獎勵」的敘事正在改變。在「利空不跌就要漲、利多不漲就要跌」的詭譎格局中，他選擇 stick to the fundamentals、回到投資 101，部位比之前更加保守，看不懂就休息，不在反彈中情緒化加碼。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: 今日新聞整理 -->
+            <section id="tab-news" class="tab-content">
+                <div class="news-list">
+                    
+                    <!-- News 1 -->
+                    <div class="news-card" data-search="雲端 Azure Google Cloud AWS Meta 自由現金流 Apple Microsoft 財報">
+                        <div class="news-header">
+                            <h3>雲端四巨頭財報全面亮眼，股價卻集體重挫</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 美股科技巨頭</span>
+                                <span class="source-time">來源 : 14-20 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>本季雲端巨頭數字普遍強勁：微軟 Azure 成長約 48% 且加速、Google Cloud 表現極強、AWS 約四成成長、Meta 廣告成長約三成，沒有任何一家表示需求轉弱，均認為需求大於供給，但市場仍出現大爆炸。相對抗跌的微軟，其單季自由現金流仍為正值；Meta 等公司的自由現金流則已轉負。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>若硬要找理由，市場正從「只要投資 AI 就獎勵」轉向檢視自由現金流與財務穩健度，結合近期 NeoCloud 頻頻出事，資金變貴的影響開始浮現。最諷刺的是，近期表現最好的竟是被認為與 AI 脫節的 Apple，以及被視為「老牛拖車」的 Microsoft；Google 推出被看好的新模型，股價卻照跌一成多，提醒投資人市場往往超出想像，必須保持謙卑。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 2 -->
+                    <div class="news-card" data-search="Intel Server CPU Agentic AI SanDisk LTA EMIB Granite Rapids AMD Arm PC 記憶體">
+                        <div class="news-header">
+                            <h3>Intel 資料中心強勁卻遭重罰：PC 疲弱與產能瓶頸</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 半導體 / Server CPU</span>
+                                <span class="source-time">來源 : 22-28 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>Intel 第三季法說指出資料中心業務成長強勁，許多客戶希望簽訂長約（LTA），Agentic AI 帶動 Server CPU 需求，SanDisk 財報也提到 Agentic 應用所需的 CPU 與記憶體用量是新一波成長曲線。然而 Intel 股價依舊重挫，報導聚焦 PC 端因記憶體漲價而疲弱。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>PC 疲弱早已是眾所皆知的舊聞，卻被當成頭條，反映市場情緒放大檢視利空。Intel 自身也有挑戰：x86 未必是 Server CPU 最大受惠者（AMD 持續搶市、Arm 架構滲透）；Intel 3（Granite Rapids 主力製程）在愛爾蘭擴產，俄亥俄廠需至 2027 下半年才投產；EMIB 先進封裝的載板良率據傳低於五成，影響出貨放量。過去這些「供不應求」問題不會打擊股價，現在卻被拿出來檢討。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 3 -->
+                    <div class="news-card" data-search="NeoCloud 融資 庫存 2022 長短料 估值 整併 AI 供應鏈">
+                        <div class="news-header">
+                            <h3>NeoCloud 融資壓力與 2022 庫存 PTSD</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ AI 供應鏈風險</span>
+                                <span class="source-time">來源 : 28-33 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>孟恭以 2021 年底長短料問題為例：當時市場認為庫存越多、未來出貨越多，後來遇上升息與戰爭，需求卡住後轉為痛苦的去化庫存年。如今 AI 供應鏈估值已交易到三年後、約 30 倍，不能有任何一季財報 Miss。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>從產業層面看，除非大型資料中心因法規或資金突然喊停，否則需求仍在；較可能的劇本是 NeoCloud 因融資利率過高而爆炸，手上的半成品與採購設備被釋出，即使總量仍不足，也足以在情緒上造成打擊，並引發整併潮。在真正發生前只能點出潛在風險，但要預先規劃：一旦劇本成真，估值最高者通常跌最兇，但若故事為真也修復最快。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 4 -->
+                    <div class="news-card" data-search="避險基金 Pod 空單回補 非AI半導體 資金輪動 外資 Hedge Fund">
+                        <div class="news-header">
+                            <h3>非 AI 半導體走強的陷阱：避險基金 Pod 去槓桿回補空單</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 籌碼與資金流</span>
+                                <span class="source-time">來源 : 33-38 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>近期部分非 AI 相關的半導體製造與設計公司（台美皆有大型股）股價表現強勢，部分外資與券商持續大量買進。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>這並非資金「輪動」到消費性或車用，而是多空配置的量化/避險基金 Pod 在波動放大、被要求降風險時，同步減少多單並回補空單，而這些非 AI 半導體正是過去的空單標的。投資人若想在弱盤中改買「還在強勢的股票」，必須先剔除這個回補因素。此外台股不像美股有足夠的避風港族群，Gaming 等次要族群也無法撐起盤面。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 5 -->
+                    <div class="news-card" data-search="Marvell Lumentum 收購 光通訊 Broadcom NVIDIA 併購">
+                        <div class="news-header">
+                            <h3>Marvell 擬收購 Lumentum，收購方股價先挫</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 光通訊 / 併購</span>
+                                <span class="source-time">來源 : 40-43 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>聽眾提及 Marvell 宣布收購光通訊元件大廠 Lumentum 的消息後，Marvell 股價隨即重挫。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>收購方股價先跌是常見現象（股東擔心買貴），但孟恭認為這個嘗試是好的：可強化整合光通訊元件、提升與 Broadcom 的競爭力，背後也可能有 NVIDIA 在供應鏈卡位光通元件的影子（繼記憶體之後鎖住光元件產能）。被收購方是利多，收購方長期看也算利多，甚至不排除後續有人出面攔胡。</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 3: 主題/標的觀點表 -->
+            <section id="tab-sectors" class="tab-content">
+                <div class="sector-container">
+                    
+                    <!-- Sector 1 -->
+                    <div class="sector-card" data-search="美股科技巨頭">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>美股科技巨頭</h3>
+                                <span class="sector-subtag">自由現金流成為新焦點</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag neutral">● 中立</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 14-20 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>AI 營收與 CapEx 成長不再是加分保證，市場改為獎勵財務穩健、現金流為正的公司。過去被嫌棄的 Apple 與 Microsoft 反成相對強勢股，大舉投資導致自由現金流轉負者承壓。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Microsoft (MSFT)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Apple (AAPL)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Alphabet (GOOGL)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Meta (META)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 2 -->
+                    <div class="sector-card" data-search="Server CPU">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>Server CPU</h3>
+                                <span class="sector-subtag">Agentic AI 帶動 CPU 需求</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 中立看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 22-28 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>產業鏈中 Server CPU 需求強勁、客戶尋求長約，Agentic AI 帶動 CPU 與記憶體用量成長；但個別公司受 PC 疲弱、製程擴產進度與先進封裝載板良率牽制。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Intel (INTC)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">AMD (AMD)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">SanDisk (SNDK)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 3 -->
+                    <div class="sector-card" data-search="光通訊 / FAU">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>光通訊 / FAU</h3>
+                                <span class="sector-subtag">融資斷頭風險最前線</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag warning">● 警告</span>
+                                <span class="risk-tag risk-high">風險：高</span>
+                                <span class="source-tag">來源 : 16-18、40-48 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>七月最早起漲的光通訊族群，融資維持率距離斷頭僅約 5–10%，短線波動將放大；長線產業趨勢仍在（Marvell 收購 Lumentum、FAU 進入量產），但部分標的本益比已極高，需留意估值風險。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">上詮 (3363)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Marvell (MRVL)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Lumentum (LITE)</td>
+                                    <td>N/A</td>
+                                    <td class="text-red">N/A</td>
+                                    <td class="text-gray font-medium">N/A</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 4 -->
+                    <div class="sector-card" data-search="非 AI 半導體">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>非 AI 半導體</h3>
+                                <span class="sector-subtag">空單回補非真實輪動</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag warning">● 警告</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 33-38 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>近期強勢主要來自避險基金 Pod 去槓桿時的空單回補，而非資金看好基本面的輪動，追價前應剔除此因素。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 4: Q&A 投資心法詳解 -->
+            <section id="tab-qa" class="tab-content">
+                <div class="qa-list">
+                    
+                    <!-- QA 1 -->
+                    <div class="qa-card" data-search="41 歲醫師回後山服務：財富的比較有意義嗎？">
+                        <div class="qa-header-row">
+                            <h3>41 歲醫師回後山服務：財富的比較有意義嗎？</h3>
+                            <span class="qa-num">01</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：從 LIFE MKK 時期就收聽、從住院醫師一路聽到主治的聽眾，不婚不生、勉強財務自由後回到後山服務，向孟恭致謝。</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭回顧 LIFE MKK：當年架設攝影棚想做訪談節目，兩三個月就發現剪輯、配樂、分鏡太麻煩，才轉向摩擦力最低、不用腳本的 Podcast，這也是股癌能持續至今的原因。</li>
+                                <li>不必比較 AUM：醫師已是台灣頂尖族群，有錢人的生活其實和一般人差不多，「有錢只是多一個選擇」，隨心所欲而已。</li>
+                                <li>家庭價值是不分貧富都能體驗的東西；整天比孩子讀哪間私校是比不完的，重點是把自己的生活過好。</li>
+                                <li>願意投身偏鄉、領相對低的報酬但心裡踏實，就是人生的贏家（孟恭母親是花蓮人，也特別感謝）。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">財富的終點不是比較，而是擁有選擇；真正無價的是家庭與內心的踏實。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 2 -->
+                    <div class="qa-card" data-search="什麼時候才會「吹號角」？">
+                        <div class="qa-header-row">
+                            <h3>什麼時候才會「吹號角」？</h3>
+                            <span class="qa-num">02</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：能幫多軍吹起號角嗎？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>吹號角是 2022 年空頭時發明的苦中作樂花招，用來度過難熬的情緒。</li>
+                                <li>孟恭認為現在「還不夠苦」，還不到吹號角的時候。</li>
+                                <li>上一次吹號角是 2022 年，吹完之後底部才真正被打出來。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">情緒指標也是指標：連自嘲的力氣都沒有時，往往才接近真正的底部。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 3 -->
+                    <div class="qa-card" data-search="想要與得到之間最快樂：學會愛上推石頭">
+                        <div class="qa-header-row">
+                            <h3>想要與得到之間最快樂：學會愛上推石頭</h3>
+                            <span class="qa-num">03</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：聽眾分享「凡事都是在想要跟得到之間最美」的人生道理（附帶奇怪問題）。</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>不因人廢言：這個道理與孟恭近年的體會一致。</li>
+                                <li>起心動念到真正得到之間的追夢過程最快樂；一旦得到，就會開始尋找下一個挑戰。</li>
+                                <li>人生就像推石頭的希臘神話薛西弗斯，最終要學會的是喜歡上推石頭這個過程。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">把快樂放在過程而非終點，才能在漫長的市場與人生中持續前進。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 4 -->
+                    <div class="qa-card" data-search="Marvell 宣布收購後重挫，持有者該怎麼看？">
+                        <div class="qa-header-row">
+                            <h3>Marvell 宣布收購後重挫，持有者該怎麼看？</h3>
+                            <span class="qa-num">04</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：身為 Marvell 長期支持者，看到併購消息很興奮，市場卻毫不留情，該如何解讀？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>收購方先跌很常見，股東通常會擔心「買貴了」。</li>
+                                <li>若不看股價，這項收購方向正確，有助於整合光通訊元件、與 Broadcom 競爭，也可能是 NVIDIA 在供應鏈卡位的一環。</li>
+                                <li>整體而言被買方與買方都屬利多，但近期市場是「什麼沒跌就多補一刀」，短線股價與長線邏輯可能脫鉤。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">區分「策略是否正確」與「短線股價反應」，才不會被市場情緒帶著走。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 5 -->
+                    <div class="qa-card" data-search="交友軟體上的情敵是孟恭？表白沒有意義">
+                        <div class="qa-header-row">
+                            <h3>交友軟體上的情敵是孟恭？表白沒有意義</h3>
+                            <span class="qa-num">05</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：在交友軟體遇到喜歡的對象，想釐清感情狀態時，對方竟說已婚、老公是孟恭，該如何處置？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭認為表白是沒有意義的行為：需要確認關係，往往代表關係其實不夠好。</li>
+                                <li>會在一起的人，從第一次約會就知道會成；窮追猛打得來的，可能只是對方習慣你的存在或沒有其他選項。</li>
+                                <li>愛是有點盲目、說不出原因的；會盤算對方賺多少錢的，通常不是真愛。</li>
+                                <li>但不確認不等於可以越界，尊重對方界線是基本。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">用你本來想相處的方式持續下去，水到渠成的關係不需要儀式性的確認。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 6 -->
+                    <div class="qa-card" data-search="陪孩子入睡：把自己想像成穿越回來的未來人">
+                        <div class="qa-header-row">
+                            <h3>陪孩子入睡：把自己想像成穿越回來的未來人</h3>
+                            <span class="qa-num">06</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：聽眾分享陪兒子睡覺時，會把自己想像成穿越回過去的未來人，珍惜不知何時會是最後一次的幸福。</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭也有類似想像：若生命走到盡頭能選擇回到某個時刻，一定會選孩子還很小的時候，再陪他們玩一次。</li>
+                                <li>三歲、一歲的孩子永遠不會回來，現在認識的五歲、七歲的他，已經不是當初那個小 baby。</li>
+                                <li>如果知道遊戲幾天後就要關機，就該立刻去做真正重要的事，不要等「打拼成功之後」。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">想像自己已經體驗過未來、回到此刻——那些你會想做的事，現在就去做。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 7 -->
+                    <div class="qa-card" data-search="FAU 雙雄怎麼選？上詮 vs 新進資本玩家">
+                        <div class="qa-header-row">
+                            <h3>FAU 雙雄怎麼選？上詮 vs 新進資本玩家</h3>
+                            <span class="qa-num">07</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：FAU 領域一家有大客戶、布局多年近期才有量產數字（上詮 3363）；另一家是資本雄厚的新進者，積極買地、客戶稱品質最好，誰會脫穎而出？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>不要期待股票永遠在高點，像 MTK 從一千多漲到四千多，回檔一下也很正常。</li>
+                                <li>上詮爭議較大：早期就常被說有大單，但一直不容易驗證，近期才有人說看到具體進展，孟恭自認一直沒有完全看懂。</li>
+                                <li>新進玩家精密加工與對位能力強、資本雄厚，是新加入者中最被看好的，但以目前估值計算本益比極高（節目提及達數百倍），公司也偏保守、不會配合市場喊單。</li>
+                                <li>高本益比本身不是問題，若業績高速成長仍可能有肉，但要清楚自己承擔的估值風險。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">討論個股請用正式名稱或代號；選股前先問自己是否真的看懂訂單來源與估值。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="report-footer">
+            <p>投資組合終端 · 僅供參考不構成投資建議</p>
+        </footer>
+    </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
