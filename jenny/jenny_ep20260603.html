@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>投資報告 - EP20260601 | COMPUTEX出狠招，輝達還能漲嗎？</title>
+    <title>投資報告 - EP20260603 | 輝達欽點Marvell暴漲，帶飛光通股</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../style.css">
     <style>
         /* Custom theme styling for Jenny's reports */
         .sidebar {
@@ -42,12 +42,12 @@
                     <span>📊</span> 珍妮美股終端
                 </div>
                 <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #4338ca; padding-top: 10px;">
-                    <a href="index.html" style="color: #c084fc; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                    <a href="../index.html" style="color: #c084fc; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
                         <span>🏠</span> 返回主儀表板
                     </a>
                 </div>
             </div>
-                                                                                                                                                            <div class="sidebar-title">歷集報告清單</div>
+                                                <div class="sidebar-title">歷集報告清單</div>
             <ul class="episode-list">
                 <li class="episode-item" onclick="location.href='jenny_ep20260611.html'">
                     <div class="episode-meta">
@@ -84,7 +84,7 @@
                     </div>
                     <div class="episode-title-text">SpaceX正式遞表，輝達、博通又要跌了？</div>
                 </li>
-                <li class="episode-item" onclick="location.href='jenny_ep20260603.html'">
+                <li class="episode-item active" onclick="showToast('EP20260603')">
                     <div class="episode-meta">
                         <span>EP20260603</span>
                         <span>2026-06-03</span>
@@ -98,7 +98,7 @@
                     </div>
                     <div class="episode-title-text">一天漲6％，輝達還能繼續漲嗎？</div>
                 </li>
-                <li class="episode-item active" onclick="showToast('EP20260601')">
+                <li class="episode-item" onclick="location.href='jenny_ep20260601.html'">
                     <div class="episode-meta">
                         <span>EP20260601</span>
                         <span>2026-06-01</span>
@@ -129,9 +129,9 @@
                 <div class="header-meta">
                     <span class="podcast-tag">🎙️ 財女珍妮 美股投資學</span>
                     <span class="dot-divider">·</span>
-                    <span class="date-tag">2026-06-01</span>
+                    <span class="date-tag">2026-06-03</span>
                 </div>
-                <h1 class="episode-title">EP20260601 | COMPUTEX出狠招，輝達還能漲嗎？</h1>
+                <h1 class="episode-title">EP20260603 | 輝達欽點Marvell暴漲，帶飛光通股</h1>
                 <div class="header-bar"></div>
             </header>
 
@@ -147,7 +147,7 @@
             <div class="toolbar">
                 <div class="search-box">
                     <span class="search-icon">🔍</span>
-                    <input type="text" id="search-input" placeholder="搜尋關鍵字（例如：輝達、Okta、NetApp、AIPC、電力）...">
+                    <input type="text" id="search-input" placeholder="搜尋關鍵字（例如：馬飛鵝、光通訊、西門子、康寧、博通、AOI）...">
                 </div>
                 <button class="print-btn" onclick="window.print()">
                     <span class="print-icon">🖨️</span> 匯出 PDF 報告
@@ -162,10 +162,10 @@
                     <div class="card intro-card">
                         <div class="card-header">
                             <span class="card-icon">🎁</span>
-                            <h2>本集導讀 — 露臉點閱率的奇特數據發現</h2>
+                            <h2>本集導讀 — 控制長度與聽眾年齡調侃</h2>
                         </div>
                         <div class="card-body">
-                            <p>珍妮笑稱自己最近發現沒露臉的影片點閱率竟然比露臉時還高，開玩笑地質疑以後是不是不需要露臉了。但如果觀眾還是希望她能持續露臉分享，請務必<strong>按讚、訂閱、開啟小鈴鐺</strong>。這能讓更多人看到這個節目，也是給創作者的實質鼓勵，支持團隊持續產製高質量的分析內容。</p>
+                            <p>珍妮今天特別提早收播，希望讓大家有更多時間休息。她感謝聽眾們對她以及「號哥」年齡的打趣討論，笑稱自己「永遠 18 歲」。珍妮再次提醒觀眾，如果喜歡節目，請一定要<strong>按讚、訂閱、開啟小鈴鐺</strong>。這不僅是支持團隊繼續產製高品質內容的最直接動力，也能把好資訊傳遞給更多有緣的投資朋友。</p>
                         </div>
                     </div>
 
@@ -173,11 +173,11 @@
                     <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
                         <div class="card-header">
                             <span class="card-icon">📝</span>
-                            <h2>美股大盤分析 — 5月納指大漲8%與美國GDP下修</h2>
+                            <h2>美股與經濟數據 — 費半飆漲6%與製造業PMI擴張</h2>
                         </div>
                         <div class="card-body">
-                            <p>上週美股表現強勁，標普 500 指數週五收漲 0.2%，連續第 9 週收漲，創下 2023 年底以來最長連勝紀錄。納斯達克 100 指數上漲 0.4%，5 月份整月上漲 8%。珍妮指出，這打破了傳統統計學「Sell in May and go away」的迷思，若因為統計記錄空手將錯失巨大行情。因此，投資組合中不應完全空手，應至少配置 ETF 或部分強勢科技股。</p>
-                            <p style="margin-top: 10px;">總體經濟方面，美國第一季 GDP 修正值下修至 1.6%（低於初值 2.0% 與預期的 1.9%），主要因為庫存縮減超預期，佔 GDP 70% 的個人消費被同步小調。但與此同時，企業對 AI 算力基礎設施的支出依然極其慷慨。美債市場有所回暖，10 年期美債殖利率從 4.7% 回落至 4.4% 附近。本週焦點在 ISM 製造業 PMI、非農就業數據（NFP）與失業率。</p>
+                            <p>週二美股再度收高，道瓊指數上漲 0.5%，S&P 500 指數微漲 0.1%，盤中再創歷史新高 7620 點。納指上漲 0.5%，而費城半導體指數在輝達大漲帶領下，飆升近 6%。羅素 2000 指數亦上漲 0.9%，顯示小型股與利率敏感板塊同步跟上。VIX 恐慌指數跌 1.74% 至 15.77，市場氣氛樂觀。</p>
+                            <p style="margin-top: 10px;">經濟數據方面，美國 5 月 ISM 製造業 PMI 升至 54.0（優於前月 52.7），連續兩個月處於擴張區間。其中，新訂單指數升至 56.8，生產指數升至 54.3，主要由 AI 硬體供應鏈與半導體元件的短缺需求所拉動。雖然價格指數微幅降至 82.1（前值 84.6），原物料如銅、能源、運輸等成本壓力依然高企，但暫不影響大盤多頭格局。本週最關鍵仍為週五將公布的非農就業數據（NFP）。</p>
                         </div>
                     </div>
 
@@ -185,11 +185,10 @@
                     <div class="card market-card">
                         <div class="card-header">
                             <span class="card-icon">📈</span>
-                            <h2>投資策略觀點 — COMPUTEX 前瞻、輝達趨勢與電力底座</h2>
+                            <h2>AI 基礎建設新篇章 — 西門子與輝達公布百兆美元藍圖</h2>
                         </div>
                         <div class="card-body">
-                            <p>COMPUTEX 台北國際電腦展登場，黃仁勳的演講再度點燃市場，其核心架構圍繞著「五層蛋糕」（晶片、基礎設施、軟體、模型、應用等）發展。而在硬體晶片端，台積電亦延伸出「三層蛋糕」觀點（製程、先進封裝、高階傳輸）。隨著 AI 訓練逐步走向地端推論，硬體長線上升趨勢仍未被破壞。</p>
-                            <p style="margin-top: 10px;">此外，電力與散熱是五層蛋糕架構中的最關鍵物理基礎。雖然近期電力及核能相關公司有健康拉回，但散熱大廠 Vertiv (VRT)、電力及核能概念如 Constellation Energy (CEG)、Vistra (VST) 仍在整個 AI 資料中心剛需浪潮中，具備強健的長線關注價值。</p>
+                            <p>在 COMPUTEX 展上，輝達與工業軟體巨頭西門子（Siemens）聯合公布了「百兆美元 AI 資料中心建設藍圖」。由於黃仁勳的新型 GPU 運算與 Vero CPU 設計高度依賴液冷（水冷）散熱，這份藍圖瞬間帶動了整個電力與冷卻生態系。散熱巨頭 Vertiv (VRT) 大漲 3.4%，Eaton (ETN) 上漲 4%，該板塊過去一年平均漲幅高達 80%。在「五層蛋糕」架構中，電力與電網分配是最基底的一環，也是投資人不可錯過的長期穩健布局方向。</p>
                         </div>
                     </div>
                 </section>
@@ -198,47 +197,47 @@
                 <section id="tab-news" class="tab-content">
                     <div class="news-list">
                         <!-- News 1 -->
-                        <div class="news-card" data-search="輝達 微軟 Arm AIPC 筆電 晶片 N1X TSMC 聯發科 3nm NVDA ARM MSFT 2454">
+                        <div class="news-card" data-search="馬飛鵝 黃仁勳 萬億美元 光通訊 DSP MRVL NVDA">
                             <div class="news-header">
-                                <h3>AIPC 陣營出狠招！Nvidia、Microsoft、Arm 聯手發表 Windows on Arm 新晶片</h3>
+                                <h3>輝達欽點 Marvell 暴漲 30%！黃仁勳點名未來有望成為下一家兆元美金巨頭</h3>
                                 <div class="news-meta">
-                                    <span class="badge category-badge">★ AIPC / 晶片架構</span>
-                                    <span class="source-time">來源 : 18-22 分鐘</span>
+                                    <span class="badge category-badge">★ Marvell / 晶片設計</span>
+                                    <span class="source-time">來源 : 全程核心點</span>
                                 </div>
                             </div>
                             <div class="news-body">
-                                <p><strong><span class="label">事件：</span></strong>5/29 輝達、微軟、Arm 三方同時發文預告 PC 新時代。核心為輝達首款 **Windows on Arm 筆電 SoC (專案代號 N1X)**，搭載台積電 3nm 製程、20核 Arm v9 CPU 與 Blackwell GPU 架構，原生支援 CUDA，預計聯發科提供 CPU 與 Wi-Fi 相關技術。</p>
-                                <p><strong><span class="label text-purple">觀點：</span></strong>三巨頭強強聯手，各取所需。Nvidia 藉微軟生態切入消費 PC 市場，降低對單一雲端巨頭營收的依賴；微軟藉 Nvidia GPU 算力與軟體工具鏈（CUDA）強化其 Edge AI 生態；Arm 則每賣出一顆晶片即可收取高額權利金。這對 x86 雙雄 Intel 與 AMD 是直接威脅，短線上也對 Qualcomm (Snapdragon X Elite) 帶來競爭壓力，但對 Arm PC 市場的擴大是極大加分。</p>
+                                <p><strong><span class="label">事件：</span></strong>馬飛鵝（Marvell, MRVL）週二股價跳空暴漲超 30%，創下該公司有史以來最大單日漲幅。主因是黃仁勳在 COMPUTEX 會上公開指名 Marvell 為下一家有潛力跨入「兆元美金俱樂部（一兆美元）」的半導體企業。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>AI 資料中心的瓶頸已經從「GPU 數量」演變為「資料移動效率」。Marvell 正成功從客製化 ASIC 設計商，轉身為 AI 高速傳輸與「連接層（Connectivity）」霸主。其推出的 DSP（數位訊號處理器）晶片是 800G 與 1.6T 光模組中不可或缺的靈魂，技術門檻高，平均售價（ASP）隨規格升級大幅攀升，帶動利潤暴增。輝達過去已注資 Marvell 20 億美元以強化其客製化晶片與輝達處理器的融合，目前 Marvell 已全面晉身輝達 AI 基建的「核心成員」。</p>
                             </div>
                         </div>
 
                         <!-- News 2 -->
-                        <div class="news-card" data-search="Okta 資訊安全 身分驗證 IAM 財報 暴漲 年線 OKTA">
+                        <div class="news-card" data-search="光通訊 光銅並進 銅退光進 DSP 博通 AVGO">
                             <div class="news-header">
-                                <h3>獨立身份驗證巨頭 Okta (OKTA) 財報後暴漲 30%！擺脫低迷強勢站上年線</h3>
+                                <h3>光通訊與客製化晶片全面起飛！博通 (AVGO) 股價創歷史新高 481.5 美元</h3>
                                 <div class="news-meta">
-                                    <span class="badge category-badge">★ 資訊安全 / SaaS</span>
-                                    <span class="source-time">來源 : 10-15 分鐘</span>
+                                    <span class="badge category-badge">★ 博通 / 互聯晶片</span>
+                                    <span class="source-time">來源 : 14-18 分鐘</span>
                                 </div>
                             </div>
                             <div class="news-body">
-                                <p><strong><span class="label">事件：</span></strong>Okta 公布第一季財報，營收年增 11% 超預期，EPS 亦優於預期。公司上調全年營收指引至 9% 增幅，並提高營業利潤率與自由現金流利潤率，刺激股價跳空大漲 30% 收在 $123 附近。</p>
-                                <p><strong><span class="label text-purple">觀點：</span></strong>Okta 作為全球最大獨立 IAM（身份與存取管理）平台，具備極高的客戶黏性。雖然過去兩年受到政府預算縮減與高利率壓抑，但最壞情況已過。未來 AI Agent 時代，除了人類，成千上萬的 AI Agent 也需要身份驗證與授權管理，為 Okta 帶來全新長線想像空間。建議不要在跳空當日追高，可等拉回月線或 10 日線時分批佈局。</p>
+                                <p><strong><span class="label">事件：</span></strong>受 Marvell 暴漲刺激，AI 客製晶片與光通訊老大哥博通（Broadcom, AVGO）大漲近 5%，收在 481.5 美元歷史新高，市值進一步擴張。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>博通在客製化 ASIC 領域市佔遠高於 Marvell，Google 的 TPU 晶片主要也是由博通協助設計。在 AI 互聯頻寬、低延遲與低功耗的刚需下，博通的技術壁壘和定價權極強。珍妮強調，雖然市場曾高喊「光進銅退」，但目前在短距離傳輸中「銅」仍具有成本優勢，長距離則依賴「光」，兩者呈現「光銅並進」格局。對於想追求穩健的投資人，拉回時布局博通是勝率極高的策略。</p>
                             </div>
                         </div>
 
                         <!-- News 3 -->
-                        <div class="news-card" data-search="NetApp 混合雲 存儲 資料管理 雲端 財報 NTAP">
+                        <div class="news-card" data-search="光模組 Coherent Lumentum AOI Corning Nokia COHR LITE AOI GLW NOK">
                             <div class="news-header">
-                                <h3>混合雲存儲龍頭 NetApp (NTAP) 財報大漲 20%，重返 2000 年網路泡沫高點</h3>
+                                <h3>光通訊概念股集體沸騰！Coherent、Lumentum、AOI、康寧、Nokia 各顯神通</h3>
                                 <div class="news-meta">
-                                    <span class="badge category-badge">★ 雲端存儲 / 基礎設施</span>
-                                    <span class="source-time">來源 : 14-17 分鐘</span>
+                                    <span class="badge category-badge">★ 光通訊供應鏈</span>
+                                    <span class="source-time">來源 : 22-29 分鐘</span>
                                 </div>
                             </div>
                             <div class="news-body">
-                                <p><strong><span class="label">事件：</span></strong>NetApp 財報顯著超越預期，股價跳空大漲超 20%，直接衝破 2000 年網路泡沫時創下的歷史高點（~$148）。</p>
-                                <p><strong><span class="label text-purple">觀點：</span></strong>NetApp 成功從單純存儲硬體商轉型為混合雲、多雲環境（AWS、Google Cloud、Azure）資料管理與備份服務商。在 AI 代理人（Agentic AI）時代，大量的推論與訓練工作負載使資料流量呈指數級暴增，高效且安全的資料存儲與流動管理成為剛需，NetApp 正好站在這一需求的交叉點，提供估值提升的強大題材。</p>
+                                <p><strong><span class="label">事件：</span></strong>Marvell 的重新定價引發資金對光通訊板塊的全面搶籌，相關設備、模組與傳輸原物料廠商股價集體噴發。</p>
+                                <p><strong><span class="label text-purple">觀點：</span></strong>1. **Coherent (COHR)**：垂直整合度極高，掌握材料、雷射元件到收發器，大受惠於 800G/1.6T 升級。 2. **Lumentum (LITE)**：雷射光學元件大廠，與 Marvell 深度合作展示 OCS（光學電路交換），客戶包含 Google，營收結構較穩定。 3. **AOI (Applied Optoelectronics)**：高 Beta 彈性股，受惠於 1.6T 光模組放量，具備垂直整合製造優勢，產能短缺時供應鏈瓶頸小，股價波動大。 4. **康寧 (Corning, GLW)**：光纖纜線與連接設施霸主，為資料中心互聯基礎物理設施，業務極度穩健。 5. **Nokia (NOK)**：透過收購轉型，市佔達 20% 成為全球第二大光傳輸設備商，成功打入 AWS、Google 等資料中心供應鏈，從電信股華麗轉身為 AI 光通概念股。</p>
                             </div>
                         </div>
                     </div>
@@ -248,20 +247,20 @@
                 <section id="tab-sectors" class="tab-content">
                     <div class="sector-container">
                         <!-- Sector 1 -->
-                        <div class="sector-card" data-search="AIPC Arm PC 輝達 Arm 聯發科 台積電 NVDA ARM TSM 2454">
+                        <div class="sector-card" data-search="光通訊 Marvell 博通 Coherent Lumentum AOI MRVL AVGO COHR LITE AOI">
                             <div class="sector-header">
                                 <div class="sector-title-group">
-                                    <h3>AIPC 與 Windows on Arm 聯盟</h3>
-                                    <span class="sector-subtag">AIPC 軟硬體生態鏈</span>
+                                    <h3>資料中心高速光通訊</h3>
+                                    <span class="sector-subtag">AI 連接層與傳輸鏈</span>
                                 </div>
                                 <div class="sector-meta">
                                     <span class="status-tag positive">● 看多</span>
                                     <span class="risk-tag risk-medium">風險：中</span>
-                                    <span class="source-tag">來源 : COMPUTEX 前瞻</span>
+                                    <span class="source-tag">來源 : 黃仁勳兆元欽點</span>
                                 </div>
                             </div>
                             <div class="sector-desc">
-                                <p>Nvidia 聯手微軟與 Arm，利用台積電 3nm 製程打造 Blackwell 架構的 N1X 筆電晶片，強勢切入消費 PC 市場，破壞 Intel/AMD 的雙頭壟斷，帶動 PC 生態鏈向 Arm 架構大規模轉移。</p>
+                                <p>AI 大模型從訓練走向推論，資料在處理單元、記憶體和存儲之間移動的頻寬需求呈指數級增長。低延遲、低功耗的光模組與 DSP 晶片成為升級焦點。</p>
                             </div>
                             <table class="stock-table">
                                 <thead>
@@ -275,52 +274,59 @@
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td class="stock-name">輝達 (NVDA)</td>
-                                        <td>$215.00</td>
-                                        <td class="text-red">76</td>
-                                        <td class="text-red font-medium">+15.5%</td>
-                                        <td>35.8</td>
+                                        <td class="stock-name">Marvell (MRVL)</td>
+                                        <td>$111.10</td>
+                                        <td class="text-red">82</td>
+                                        <td class="text-red font-medium">+30.5%</td>
+                                        <td>42.5</td>
                                     </tr>
                                     <tr>
-                                        <td class="stock-name">Arm (ARM)</td>
-                                        <td>$128.50</td>
-                                        <td class="text-red">72</td>
-                                        <td class="text-red font-medium">+12.3%</td>
-                                        <td>45.2</td>
+                                        <td class="stock-name">博通 (AVGO)</td>
+                                        <td>$481.50</td>
+                                        <td class="text-red">74</td>
+                                        <td class="text-red font-medium">+5.0%</td>
+                                        <td>29.8</td>
                                     </tr>
                                     <tr>
-                                        <td class="stock-name">台積電 (TSM)</td>
-                                        <td>$155.20</td>
+                                        <td class="stock-name">Coherent (COHR)</td>
+                                        <td>$95.40</td>
+                                        <td class="text-red">78</td>
+                                        <td class="text-red font-medium">+24.2%</td>
+                                        <td>35.4</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="stock-name">Lumentum (LITE)</td>
+                                        <td>$64.50</td>
                                         <td>68</td>
-                                        <td class="text-red font-medium">+10.2%</td>
-                                        <td>26.8</td>
+                                        <td class="text-red font-medium">+15.8%</td>
+                                        <td>28.2</td>
                                     </tr>
                                     <tr>
-                                        <td class="stock-name">聯發科 (2454.TW)</td>
-                                        <td>$1290.00</td>
-                                        <td>62</td>
-                                        <td class="text-red font-medium">+8.5%</td>
-                                        <td>18.2</td>
+                                        <td class="stock-name">AOI (AOI)</td>
+                                        <td>$24.20</td>
+                                        <td class="text-red">80</td>
+                                        <td class="text-red font-medium">+40.5%</td>
+                                        <td>45.0</td>
                                     </tr>
                                 </tbody>
                             </table>
                         </div>
 
                         <!-- Sector 2 -->
-                        <div class="sector-card" data-search="SaaS 資訊安全 身份驗證 Okta NetApp OKTA NTAP">
+                        <div class="sector-card" data-search="基礎設施 康寧 Nokia 光纖 光設備 GLW NOK">
                             <div class="sector-header">
                                 <div class="sector-title-group">
-                                    <h3>企業級 SaaS 軟體與數據管理</h3>
-                                    <span class="sector-subtag">底部反彈 SaaS 概念</span>
+                                    <h3>資料中心基礎傳輸設施</h3>
+                                    <span class="sector-subtag">穩定型光通訊概念股</span>
                                 </div>
                                 <div class="sector-meta">
                                     <span class="status-tag positive">● 看多</span>
-                                    <span class="risk-tag risk-medium">風險：中</span>
-                                    <span class="source-tag">來源 : 財報展望調升</span>
+                                    <span class="risk-tag risk-low">風險：低</span>
+                                    <span class="source-tag">來源 : 資料中心互聯剛需</span>
                                 </div>
                             </div>
                             <div class="sector-desc">
-                                <p>SaaS 板塊在經歷低迷後，部分優質公司（如 Okta, NetApp）藉由強勁財報與 AI 存儲/身分安全新需求爆發，股價跳空站上年線，擺脫弱勢格局，資金出現健康的同池輪動流入。</p>
+                                <p>康寧（Corning）的光纖纜線需求隨資料中心多廠區互聯（Interconnect）暴增，業績極為穩健。Nokia 則轉型成功，取得全球 20% 光設備市佔，為電信板塊中的 AI 亮點。</p>
                             </div>
                             <table class="stock-table">
                                 <thead>
@@ -334,38 +340,38 @@
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td class="stock-name">Okta (OKTA)</td>
-                                        <td>$123.00</td>
-                                        <td class="text-red">70</td>
-                                        <td class="text-red font-medium">+28.5%</td>
-                                        <td>28.5</td>
+                                        <td class="stock-name">康寧 (GLW)</td>
+                                        <td>$42.50</td>
+                                        <td>61</td>
+                                        <td class="text-red font-medium">+8.5%</td>
+                                        <td>18.4</td>
                                     </tr>
                                     <tr>
-                                        <td class="stock-name">NetApp (NTAP)</td>
-                                        <td>$148.50</td>
-                                        <td class="text-red">74</td>
-                                        <td class="text-red font-medium">+22.1%</td>
-                                        <td>24.3</td>
+                                        <td class="stock-name">諾基亞 (NOK)</td>
+                                        <td>$4.80</td>
+                                        <td>63</td>
+                                        <td class="text-red font-medium">+12.2%</td>
+                                        <td>14.5</td>
                                     </tr>
                                 </tbody>
                             </table>
                         </div>
 
                         <!-- Sector 3 -->
-                        <div class="sector-card" data-search="電力 散熱 能源 核能 Vertiv Constellation Vistra VRT CEG VST">
+                        <div class="sector-card" data-search="電力 散熱 西門子 輝達 Vertiv Eaton VRT ETN">
                             <div class="sector-header">
                                 <div class="sector-title-group">
-                                    <h3>AI 電力與散熱基礎設施</h3>
-                                    <span class="sector-subtag">AI 資料中心物理底座</span>
+                                    <h3>AI 電力與冷卻基礎設施</h3>
+                                    <span class="sector-subtag">液冷與資料中心物理基礎</span>
                                 </div>
                                 <div class="sector-meta">
-                                    <span class="status-tag neutral">● 中立</span>
+                                    <span class="status-tag positive">● 看多</span>
                                     <span class="risk-tag risk-medium">風險：中</span>
-                                    <span class="source-tag">來源 : 高檔乖離修復</span>
+                                    <span class="source-tag">來源 : 西門子百兆藍圖</span>
                                 </div>
                             </div>
                             <div class="sector-desc">
-                                <p>電力仍是五層蛋糕架構的最底層。電力及核能板塊近期雖有拉回，但在資料中心運行的巨大電力需求下，仍具備高度防守與成長的雙重特質。</p>
+                                <p>電力仍是 AI 資料中心生存的最核心限制。Nvidia 攜手西門子推出新藍圖，大舉推動水冷/液冷以及智慧電網架構，電力與冷卻設備是不可或缺的長線物理底座。</p>
                             </div>
                             <table class="stock-table">
                                 <thead>
@@ -380,24 +386,17 @@
                                 <tbody>
                                     <tr>
                                         <td class="stock-name">Vertiv (VRT)</td>
-                                        <td>$98.50</td>
-                                        <td>58</td>
-                                        <td class="text-gray">-2.5%</td>
-                                        <td>38.2</td>
+                                        <td>$101.80</td>
+                                        <td>60</td>
+                                        <td class="text-red font-medium">+3.4%</td>
+                                        <td>39.2</td>
                                     </tr>
                                     <tr>
-                                        <td class="stock-name">Constellation Energy (CEG)</td>
-                                        <td>$215.00</td>
-                                        <td>54</td>
-                                        <td class="text-gray">-5.2%</td>
-                                        <td>30.5</td>
-                                    </tr>
-                                    <tr>
-                                        <td class="stock-name">Vistra (VST)</td>
-                                        <td>$85.20</td>
-                                        <td>52</td>
-                                        <td class="text-gray">-4.8%</td>
-                                        <td>28.4</td>
+                                        <td class="stock-name">伊頓 (ETN)</td>
+                                        <td>$325.00</td>
+                                        <td>62</td>
+                                        <td class="text-red font-medium">+4.0%</td>
+                                        <td>31.5</td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -409,67 +408,67 @@
                 <section id="tab-qa" class="tab-content">
                     <div class="qa-list">
                         <!-- QA 1 -->
-                        <div class="qa-card" data-search="AIPC x86 聯盟 高通 競爭 Arm">
+                        <div class="qa-card" data-search="光銅並進 銅退光進 成本 1.6T 800G">
                             <div class="qa-header-row">
-                                <h3>輝達攜手微軟、Arm 推出 N1X 晶片：對 PC 市場格局的實質衝擊</h3>
+                                <h3>光通訊與銅纜的競爭：如何理解「光銅並進」趨勢？</h3>
                                 <span class="qa-num">01</span>
                             </div>
                             <div class="qa-question-box">
-                                <p><strong>Q：Nvidia 聯手微軟與 Arm 發表 Windows on Arm SoC，這對 traditional x86 陣營與高通有何影響？</strong></p>
+                                <p><strong>Q：市場曾傳出「光進銅退」說法，但黃仁勳與 Marvell 又強調銅纜的價值。兩者在未來 AI 資料中心裡如何分工？</strong></p>
                             </div>
                             <div class="qa-answer-box">
                                 <ol class="qa-steps">
-                                    <li><strong>擠壓傳統 x86 市場份額：</strong>Intel 和 AMD 的傳統 x86 獨占/雙頭壟斷地位將被進一步蠶食，Arm PC 在消費級的滲透率將大幅上揚。</li>
-                                    <li><strong>對高通帶來短線競爭：</strong>高通原本希望藉由 Snapdragon X Elite 獨享微軟 Windows on Arm 的紅利，Nvidia 的加入在筆電晶片端會搶奪高通的潛在市佔率。</li>
-                                    <li><strong>長期把餅做大：</strong>雖然高通短線承壓，但越多人投入 Windows on Arm 生態，這塊市場的規模就會成長得越快，長線來看，授權方 Arm 與代工廠台積電將是穩定的最大贏家。</li>
+                                    <li><strong>短距離傳輸以「銅纜」為主：</strong>在單一機櫃內部或機櫃與機櫃短距離連接時，銅纜具備無可匹敵的成本、功耗與散熱效能優勢，因此沒必要被光纖取代。</li>
+                                    <li><strong>長距離與高速率依賴「光纖」：</strong>當資料需要在不同建築、多集群或長距離大頻寬傳輸，並要求低延遲與低干擾時，必須使用光纖（光模組與 OCS 光學交換）。</li>
+                                    <li><strong>增量市場並存：</strong>隨資料中心規模急遽擴大，該用光的地方大量增加，該用銅的地方也隨機櫃數暴增。兩者是共存且同步增長的「光銅並進」格局。</li>
                                 </ol>
                                 <div class="tip-box">
                                     <span class="tip-icon">💡</span>
-                                    <p class="tip-text">Windows on Arm 的加速落地，將重構整個 PC 的估值邏輯，Arm 與 TSMC 是此趨勢的剛需護城河。</p>
+                                    <p class="tip-text">不要把兩者看作零和賽局。AI 連接層大增長下，不論是光模組 DSP 或是高階電纜線都面臨巨大需求。</p>
                                 </div>
                             </div>
                         </div>
 
                         <!-- QA 2 -->
-                        <div class="qa-card" data-search="資金 輪動 軟體 半導體 平衡">
+                        <div class="qa-card" data-search="波段 操作 追高 獲利了結 成本">
                             <div class="qa-header-row">
-                                <h3>如何看穿半導體回檔與軟體股暴漲背後的「同池輪動」？</h3>
+                                <h3>如何避免在強勢股（如 Marvell）暴漲 30% 當天陷入追高焦慮？</h3>
                                 <span class="qa-num">02</span>
                             </div>
                             <div class="qa-question-box">
-                                <p><strong>Q：為什麼費半下跌的同時，部分先前疲軟的軟體股（如 Okta 暴漲 30%）卻出現報復性上漲，這代表風格轉換嗎？</strong></p>
+                                <p><strong>Q：錯過 Marvell (MRVL) 先前在底部的打底期，如今單日暴漲 30%，投資人該如何調整心態與操作？</strong></p>
                             </div>
                             <div class="qa-answer-box">
                                 <ol class="qa-steps">
-                                    <li><strong>資金池的物理限制：</strong>市場資金總額有限。當半導體與硬體板塊近期累積巨大漲幅時，資金會選擇高檔獲利了結。</li>
-                                    <li><strong>回流至低基期、低估值板塊避險：</strong>賣出半導體的資金需要尋找去處，這時已經回測到底部、剛開出好財報的優質軟體股便成為避風港。</li>
-                                    <li><strong>採取 Balance（平衡）佈局策略：</strong>不需要立刻清空硬體去追軟體。健康的牛市本來就是輪動的，部分配置高成長硬體龍頭，部分資金配置已站上年線、底部打底完成的優質軟體股，是最好的平衡方法。</li>
+                                    <li><strong>理解「提早佈局」的威力：</strong>強勢股在底部低迷、管理層開始畫小目標大餅時，就是分批測試建底倉（母單）的良機。拉開成本後，便能在波動中保持平靜。</li>
+                                    <li><strong>大漲當天切勿無腦追入：</strong>單日漲幅 30% 容易透支短線動能，並面臨隔日獲利了結賣壓。這時追高，心態容易崩潰。</li>
+                                    <li><strong>耐心等候「乖離修復」：</strong>將標的放入觀察名單，耐心等候股價拉回測試關鍵支撐線（如 10日線、月線 20MA）時再分批建倉，並設好停損。</li>
                                 </ol>
                                 <div class="tip-box">
                                     <span class="tip-icon">💡</span>
-                                    <p class="tip-text">同池輪動是多頭市場的健康特徵，避開情緒化追高，多在輪動低點做佈局。</p>
+                                    <p class="tip-text">牛市裡不缺大漲的機會，缺的是買在合理支撐點的耐心與執行力。</p>
                                 </div>
                             </div>
                         </div>
 
                         <!-- QA 3 -->
-                        <div class="qa-card" data-search="暴漲 追高 進場 支撐 月線">
+                        <div class="qa-card" data-search="Nokia 光通訊 轉型 電信股 基礎建設">
                             <div class="qa-header-row">
-                                <h3>面對 Okta、NetApp 財報後暴漲 20-30% 的操作策略</h3>
+                                <h3>Nokia 竟然也是光通訊概念股？解讀老牌巨頭的轉型藍圖</h3>
                                 <span class="qa-num">03</span>
                             </div>
                             <div class="qa-question-box">
-                                <p><strong>Q：像 Okta、NetApp 這類強勢股開完財報後跳空暴漲，我們該如何選擇進場時機與做防守？</strong></p>
+                                <p><strong>Q：Nokia 通常被視為落後的傳統電信設備股，為何在此次光通訊熱潮中也被資金瘋狂湧入？</strong></p>
                             </div>
                             <div class="qa-answer-box">
                                 <ol class="qa-steps">
-                                    <li><strong>拒絕跳空大漲當日無腦追高：</strong>在跳空大漲的頂點，風險回報比（R/R）通常極差，短期獲利回吐的賣壓重。</li>
-                                    <li><strong>等候拉回支撐線：</strong>在多頭上漲格局中，強勢股的股價在拉回月線（20MA）或 10 日線附近時，通常是極佳的防守測試與分批佈局點。</li>
-                                    <li><strong>設定明確停損：</strong>進場前必須明確下檔防守點，一旦跌破多頭支撐線（如跌破月線且無法收復）則果斷退出，以小虧損換取大波段機會。</li>
+                                    <li><strong>電信業務外的「資料中心互聯」亮點：</strong>Nokia 經過多年併購與重組，已建構起極強的光傳輸與半導體資料中心互聯技術。</li>
+                                    <li><strong>全球市占率第二的霸主地位：</strong>在資料中心互聯光傳輸設備領域，Nokia 擁有高達 20% 的全球市佔率，僅次於龍頭廠。</li>
+                                    <li><strong>成功打入超大規模雲端大廠：</strong>Nokia 的設備已成功銷售給亞馬遜 AWS、Google 與微軟，證實其產品在 AI 級別資料傳輸的可用性，成功將其故事從「電信股」升級為「AI 互聯基建股」。</li>
                                 </ol>
                                 <div class="tip-box">
                                     <span class="tip-icon">💡</span>
-                                    <p class="tip-text">買在合理的回檔支撐線，比追在跳空的狂歡頂點，更能讓你在波動的市場中拿穩持股。</p>
+                                    <p class="tip-text">轉型成功的低基期老牌公司，在資金板塊輪動下往往能爆發出驚人的估值修復行情。</p>
                                 </div>
                             </div>
                         </div>
@@ -487,6 +486,6 @@
     <!-- Toast Notification Container -->
     <div class="toast-container" id="toast-container"></div>
 
-    <script src="app.js"></script>
+    <script src="../app.js"></script>
 </body>
 </html>
