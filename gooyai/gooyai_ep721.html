@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP721 | 🌵 爸，我看看就好：AI 奇點的爆倉警訊、ODM 金流壓力測試與資安 IPC 轉機</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 報告終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #374151; padding-top: 10px;">
+                    <a href="../index.html" style="color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                        <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item active" onclick="showToast('EP721')">
+                    <div class="episode-meta">
+                        <span>EP721</span>
+                        <span>2026-12-09</span>
+                    </div>
+                    <div class="episode-title-text">🌵 爸，我看看就好：AI 奇點的爆倉警訊、ODM 金流壓力測試與資安 IPC 轉機</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep720.html'">
+                    <div class="episode-meta">
+                        <span>EP720</span>
+                        <span>2026-12-05</span>
+                    </div>
+                    <div class="episode-title-text">🌰 我認得這些渣男：軟體與資安股的「戴維斯雙殺」警訊、G8 電玩展與現金水位防守</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep719.html'">
+                    <div class="episode-meta">
+                        <span>EP719</span>
+                        <span>2026-12-02</span>
+                    </div>
+                    <div class="episode-title-text">🏃 Garmin Run 21K 完賽、悼念巴菲特與反彈「人道走廊」的減碼紀律</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep718.html'">
+                    <div class="episode-meta">
+                        <span>EP718</span>
+                        <span>2026-11-28</span>
+                    </div>
+                    <div class="episode-title-text">🦝 初半馬前夕的靜止心率與 AI 信用利差／CDS 灰犀牛</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep717.html'">
+                    <div class="episode-meta">
+                        <span>EP717</span>
+                        <span>2026-11-25</span>
+                    </div>
+                    <div class="episode-title-text">🦪 GTA 都不敢編的黃仁勳復職劇本與長短料濾網</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep714.html'">
+                    <div class="episode-meta">
+                        <span>EP714</span>
+                        <span>2026-11-14</span>
+                    </div>
+                    <div class="episode-title-text">🥏 紅酒壓力測試與老黃辭職後的 AI 供應鏈新變數</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep711.html'">
+                    <div class="episode-meta">
+                        <span>EP711</span>
+                        <span>2026-11-04</span>
+                    </div>
+                    <div class="episode-title-text">🕊️ 完賽 10K 與 Palantir 開啟的 SI × 邊緣 AI 新賽道</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep710.html'">
+                    <div class="episode-meta">
+                        <span>EP710</span>
+                        <span>2026-10-31</span>
+                    </div>
+                    <div class="episode-title-text">🍒 萬聖節的壓力指數與詭譎盤面</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep694.html'">
+                    <div class="episode-meta">
+                        <span>EP694</span>
+                        <span>2026-09-05</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-09-05)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep686.html'">
+                    <div class="episode-meta">
+                        <span>EP686</span>
+                        <span>2026-08-09</span>
+                    </div>
+                    <div class="episode-title-text">🕸 資金輪動新風向與 800V AI 電源需求爆發</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep682.html'">
+                    <div class="episode-meta">
+                        <span>EP682</span>
+                        <span>2026-07-25</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-25)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep675.html'">
+                    <div class="episode-meta">
+                        <span>EP675</span>
+                        <span>2026-07-01</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-01)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep672.html'">
+                    <div class="episode-meta">
+                        <span>EP672</span>
+                        <span>2026-06-21</span>
+                    </div>
+                    <div class="episode-title-text">資金輪動的新風向與 MOSFET/IDM 的長前置時間 Bottleneck</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep670.html'">
+                    <div class="episode-meta">
+                        <span>EP670</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">說明書的代價與 SpaceX 的夢</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep669.html'">
+                    <div class="episode-meta">
+                        <span>EP669</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">這片汪洋，還要考驗我們到什麼時候</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep668.html'">
+                    <div class="episode-meta">
+                        <span>EP668</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">Computex 的出圈與地端 AI PC 的實用主義</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep667.html'">
+                    <div class="episode-meta">
+                        <span>EP667</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">頂級品酒的語言學與 AI PC 的第二次挑戰</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep666.html'">
+                    <div class="episode-meta">
+                        <span>EP666</span>
+                        <span>2026-05-30</span>
+                    </div>
+                    <div class="episode-title-text">誰敢說他們老</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep665.html'">
+                    <div class="episode-meta">
+                        <span>EP665</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">整組做壞掉了</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep664.html'">
+                    <div class="episode-meta">
+                        <span>EP664</span>
+                        <span>2026-05-23</span>
+                    </div>
+                    <div class="episode-title-text">🐟</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+        <!-- Header Section -->
+        <header class="report-header">
+            <div class="header-meta">
+                <span class="podcast-tag">🎙️ GOOYAI Podcast</span>
+                <span class="dot-divider">·</span>
+                <span class="date-tag">2026-12-09</span>
+            </div>
+            <h1 class="episode-title">EP721 | 🌵 爸，我看看就好：AI 奇點的爆倉警訊、ODM 金流壓力測試與資安 IPC 轉機</h1>
+            <div class="header-bar"></div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+        <!-- Interactive Toolbar -->
+        <div class="toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="搜尋關鍵字...">
+            </div>
+            <button class="print-btn" onclick="window.print()">
+                <span class="print-icon">🖨️</span> 匯出 PDF 報告
+            </button>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="report-content">
+            
+            <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+            <section id="tab-intro" class="tab-content active">
+                <!-- Sponsor Card -->
+                <div class="card intro-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎁</span>
+                        <h2>Travel Blue 英國藍旅 豪華頸枕套組 — 孟恭專屬價 $1,290（前 500 名贈斜背包，至 12/23）</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>股市有漲有跌，但睡眠品質不能跟著跌！本集由全球機場銷售第一、連續三年榮獲最佳旅行配件獎的【Travel Blue 英國藍旅】贊助，介紹孟恭回娘家隨身必備的「豪華頸枕套組」：採用高級慢回彈記憶棉搭配天鵝絨表布，支撐力足、睡起來穩，經濟艙一秒升級頭等艙，落地精神差超多；三步驟即可捲起收進專屬收納盒完全不占行李空間，享全球 36 個月保固。原價 $3,190，透過孟恭專屬賣場（https://reurl.cc/omO3xM）只要 $1,290，前 500 名加贈親膚烤漆斜背包，無論出國或聖誕交換禮物都超適合，優惠只到 12/23。</p>
+                    </div>
+                </div>
+
+                <!-- Reflections Card -->
+                <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                    <div class="card-header">
+                        <span class="card-icon">📝</span>
+                        <h2>精裝球卡遭兒禮貌婉拒「爸，我看看就好」、西西弗斯的快樂與 AI 奇點（Singularity）的活下來哲學</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>剛完成 Garmin 21K（實際成績 2 小時 06 分多，後半段飆出 5 分速，目標明年一月破兩小時）並恢復 7–8K 日常課表的孟恭，分享一則讓為人父瞬間遭受精神傷害的趣事：去東京打球後主辦方貼心替大家製作精裝球卡（含限量亮卡），他興沖沖拿給熱愛開卡包與亮卡的兒子，兒子先問「這誰？」認出爸爸後竟禮貌卻冷靜地回了一句「爸，我看看就好」，讓他哭笑不得。談到生活節奏，他引用哲學名言「我們必須相信西西弗斯是快樂的」——人生與股市皆周而復始，從日常拍花、電玩展遇到受肖楠資本感召而跨足遊戲配音與地下樂團投資的聽眾，都能在重複中找到樂趣。話鋒轉回 Sam Altman 與馬斯克異口同聲強調人類正處於「AI 奇點（Singularity）」大轉折，孟恭提出最發人深省的警世畫面：就算 AI 是真的、十幾二十年後指數飆到 10–20 萬點，若你在回檔中因槓桿開太大而爆倉抬出場，未來兒子問你「當年奇點你在幹嘛？」，你只能回答「我太相信 AI、壓太大爆倉了」。兩個人眼光一樣好，最終勝負全在「資金調節」與「活下來」。</p>
+                    </div>
+                </div>
+
+                <!-- Market Card -->
+                <div class="card market-card">
+                    <div class="card-header">
+                        <span class="card-icon">📈</span>
+                        <h2>少題材震盪盤的小作文陷阱：不向下攤平套牢硬體、鎖定短期開成績標的與預判「老 AI 復甦換手」</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>盤面持續處於震盪整理期（等待聯準會升息決議與明年是否重啟降息、黃仁勳事件後續效應等灰犀牛）。因市場上能講的故事極少，資金一湧進太空衛星或資安便立刻催生「恨天高」的誇張小作文（如明年前後 Starship 發射頻率仍有限卻亂喊天文 GW 數；台美資安／憑證／IPC 也因「進廟拜拜先套再說」心態急拉），導致一旦修正回檔極易殺人。孟恭大膽預判後續輪動：等到「老 AI」開始反彈復甦之際，目前領漲最強的避險與題材股反而可能急跌休息（如同 7 月與 10 月修正的節奏）。在操作紀律上：①前提仍相信 AI 是真的、現在只是錯配帶來甜甜價，但避開靠 FOMO 漲價推升的標的，改挑未來 1–2 季就能立刻開出營收獲利的確定性公司；②個人少量被套的 AI 硬體堅持「不向下攤平」（寧願等局勢明朗買高一點，避免灌溉雜草、砍掉鮮花），資金暫泊在較不受 AI 調查衝擊的衛星、資安與民間消費等題材，並認同 Michael Burry 近期轉而放空被炒過高非 AI 標的的 Long/Short 配對思路。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: 今日新聞整理 -->
+            <section id="tab-news" class="tab-content">
+                <div class="news-list">
+                    
+                    <!-- News 1 -->
+                    <div class="news-card" data-search="ODM Buy-and-Sell Consignment Working Capital 廣達 技嘉 NeoCloud KYC 美國調查 壓力測試">
+                        <div class="news-header">
+                            <h3>美國調查外溢台灣供應鏈？深度拆解 ODM「Buy-and-Sell vs. Consignment」金流壓力測試</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 台灣 AI 供應鏈 / 營運資金</span>
+                                <span class="source-time">來源 : 21-33 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>彭博記者從中國流出的 AI 伺服器序號追溯指向技嘉（未必是台廠故意出貨，可能經客戶轉手），引發買方擔憂美國政府若對台灣供應鏈展開跨國 KYC／DD 調查並要求暫停出貨，將把過去的零組件瓶頸（Bottleneck）轉變為「台灣出貨卡關」壓力測試。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>孟恭重溫兩種 ODM 商業模式：①Buy-and-Sell（買進再賣）：組裝廠自行採購昂貴 GPU 與零組件再賣整機，營收暴衝但毛利率低，吃掉龐大營運資金（Working Capital），一旦暫停出貨現金流壓力最大；②Consignment（客供料組裝）：客戶買料、組裝廠收加工費（MVA），毛利率較高且資金壓力較小。更關鍵的是「背後客戶是誰」：若客戶是現金猛獸科技巨頭（如 Google、Microsoft）或組裝廠本身現金流雄厚（如廣達），暫停兩個月反可能是老天送買點；但若背後是「借新還舊、靠準時交貨融資活命」的小型 NeoCloud，卡關即面臨爆雷風險——這與股市一樣，本質都是一場「槓桿開太大的檢驗時刻」。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 2 -->
+                    <div class="news-card" data-search="海外買方 Long-only 本益比 估值重定價 國安基金 台積電 供應鏈">
+                        <div class="news-header">
+                            <h3>海外買方殘酷視角曝光：為何台廠本益比「十幾倍、高成長」老外還不買？國安基金扛盤護台積</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 外資估值 / 台股籌碼</span>
+                                <span class="source-time">來源 : 32-36 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>許多台灣投資人納悶為何一堆高成長 AI 供應鏈本益比跌到十幾倍仍乏人問津，長線外資（Long-only Funds）遲遲不願大舉進場，盤面近期反靠國安基金力扛台積電撐住大盤。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>孟恭轉述海外買方朋友的直白觀點：當美國終端品牌與晶片巨頭（如 NVIDIA 等）本益比都已壓縮到十多倍時，在老外眼中居供應鏈中下游的台灣零組件廠「怎麼配同樣享有十幾倍本益比」？這正是外資觀望收手的主因之一；不過只要台廠老闆並未惡意授意轉賣違禁市場，一旦調查釐清、不確定性消退，恐慌錯殺仍會帶來修復契機。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 3 -->
+                    <div class="news-card" data-search="中華資安 零壹 瑞祺電通 新漢 立端 其陽 防火牆 IPC 工業電腦 CPU缺貨 毛利率反轉">
+                        <div class="news-header">
+                            <h3>台灣資安軟體與防火牆／IPC 網安硬體同步啟動：受惠「恐慌加碼＋上游 CPU／零組件轉鬆」雙重轉機</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 資安 / 工業電腦 IPC</span>
+                                <span class="source-time">來源 : 17-20 分鐘 & 52-55 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>隨著美股資安股走高，台股資安軟體（中華資安、零壹等）、憑證簽證與防火牆網安 IPC 硬體（新漢、瑞祺電通、立端、其陽等）全面轉強。聽眾提問 IPC 近期上漲究竟是跟風資安，還是反映上游零組件漲價趨勢反轉？</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>孟恭大讚聽眾一語點醒關鍵產業邏輯：網安硬體目前固然帶有「病急亂投醫先開預算」的題材想像，但更重要的是，IPC 產業因少量多樣（SKU 多、議價力不如大廠），原本就是 CPU 缺貨與零組件漲價下的「最大受害者」；一旦 AI 硬體需求降溫讓上游料件報價由極緊轉鬆甚至下跌，IPC 族群的拿料順暢度與毛利率將迎來實質反轉契機。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 4 -->
+                    <div class="news-card" data-search="Costco Apple 避風港 Michael Burry 放空 Long Short 配對交易 非AI股">
+                        <div class="news-header">
+                            <h3>美國資金瘋搶 Costco 與 Apple 避險！孟恭難得肯定 Michael Burry 放空高估值非 AI 股的對沖思路</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 避險資金 / 多空配對</span>
+                                <span class="source-time">來源 : 36-39 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>在 AI 調查陰影下，美股資金極度恐慌，不惜在高本益比下狂買 Costco、Apple 等穩定現金流巨頭當避風港；同時昔日屢遭孟恭吐槽的 Michael Burry 近期轉向放空被市場炒到極度昂貴的非 AI／高估值股票。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>孟恭坦言美國投資人比台灣更害怕 AI 監管風險，因此甘願付高價把錢暫泊在不會因調查爆雷的標的；也因此他難得認可 Burry 這步棋——在少題材盤面下，放空被資金盲目吹高估值的標的並搭配多方倉位（Long/Short Pair），是一套相當合理的風險對沖策略。</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 3: 主題/標的觀點表 -->
+            <section id="tab-sectors" class="tab-content">
+                <div class="sector-container">
+                    
+                    <!-- Sector 1 -->
+                    <div class="sector-card" data-search="台灣 AI 伺服器 ODM 與權值護盤組 (金流模式與 DD 壓力測試)">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>台灣 AI 伺服器 ODM 與權值護盤組 (金流模式與 DD 壓力測試)</h3>
+                                <span class="sector-subtag">區分 Buy-and-Sell 與 Consignment 資金壓力，廣達等高現金流大廠具抗震優勢</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag neutral">● 中立</span>
+                                <span class="risk-tag risk-high">風險：高</span>
+                                <span class="source-tag">來源 : 21-36 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>若美國跨國 KYC／DD 調查要求暫停出貨，高營運資金且綁定小型 NeoCloud 的供應鏈風險最大；相對而言現金充沛、直供科技巨頭的廣達、鴻海、緯穎及獲國安基金力挺的台積電抗壓性較佳。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">廣達 (2382)</td>
+                                    <td>NT$261.50</td>
+                                    <td class="text-red">37</td>
+                                    <td class="text-gray font-medium">-6.1%</td>
+                                    <td>10.58</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">技嘉 (2376)</td>
+                                    <td>NT$226.00</td>
+                                    <td class="text-red">25</td>
+                                    <td class="text-gray font-medium">-21.9%</td>
+                                    <td>7.10</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">鴻海 (2317)</td>
+                                    <td>NT$206.00</td>
+                                    <td class="text-red">37</td>
+                                    <td class="text-gray font-medium">-14.2%</td>
+                                    <td>12.55</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">緯穎 (6669)</td>
+                                    <td>NT$1,400.00</td>
+                                    <td class="text-red">45</td>
+                                    <td class="text-gray font-medium">-10.8%</td>
+                                    <td>12.50</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">台積電 (2330)</td>
+                                    <td>NT$2,010.00</td>
+                                    <td class="text-red">30</td>
+                                    <td class="text-gray font-medium">-14.1%</td>
+                                    <td>20.46</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 2 -->
+                    <div class="sector-card" data-search="台灣資安軟體與網安 IPC 工業電腦 (題材＋成本反轉雙轉機)">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>台灣資安軟體與網安 IPC 工業電腦 (題材＋成本反轉雙轉機)</h3>
+                                <span class="sector-subtag">除資安預算想像外，上游 CPU 與零組件報價轉鬆成 IPC 實質利多</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 中立看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 17-20 分鐘 & 52-55 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>受資安意識飆升與上游缺料緩解預期帶動，網安防火牆設備廠（瑞祺電通）、工業電腦大廠（研華、樺漢）與台灣資安整合廠（零壹、精誠、凌群）成為資金避風輪動焦點。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">瑞祺電通 (6416)</td>
+                                    <td>NT$121.00</td>
+                                    <td class="text-red">58</td>
+                                    <td class="text-red font-medium">+17.5%</td>
+                                    <td>17.85</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">研華 (2395)</td>
+                                    <td>NT$649.00</td>
+                                    <td class="text-red">62</td>
+                                    <td class="text-red font-medium">+7.6%</td>
+                                    <td>33.05</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">樺漢 (6414)</td>
+                                    <td>NT$297.00</td>
+                                    <td class="text-red">41</td>
+                                    <td class="text-gray font-medium">-9.5%</td>
+                                    <td>11.91</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">零壹 (3029)</td>
+                                    <td>NT$145.00</td>
+                                    <td class="text-red">72</td>
+                                    <td class="text-red font-medium">+10.7%</td>
+                                    <td>19.54</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">精誠 (6214)</td>
+                                    <td>NT$176.00</td>
+                                    <td class="text-red">50</td>
+                                    <td class="text-gray font-medium">-7.1%</td>
+                                    <td>17.87</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">凌群 (2453)</td>
+                                    <td>NT$60.50</td>
+                                    <td class="text-red">55</td>
+                                    <td class="text-red font-medium">+2.9%</td>
+                                    <td>18.28</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 3 -->
+                    <div class="sector-card" data-search="美股避風港龍頭 vs. 資安高估值配對觀察 (COST / AAPL vs. CRWD / PANW)">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>美股避風港龍頭 vs. 資安高估值配對觀察 (COST / AAPL vs. CRWD / PANW)</h3>
+                                <span class="sector-subtag">美資恐慌躲進高價穩健龍頭，Burry 放空過熱標的具 Long/Short 參考性</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag neutral">● 中立</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 36-39 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>美國資金為避開 AI 監管不確定性大舉湧入 Costco（P/E 逾 50 倍）與 Apple；同時美股資安股短線已處偏貴區間，可觀察多空配對與後續「老 AI 復甦」時的資金換手節奏。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Costco (COST)</td>
+                                    <td>$1,048.88</td>
+                                    <td class="text-red">31</td>
+                                    <td class="text-gray font-medium">-3.6%</td>
+                                    <td>50.53</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Apple (AAPL)</td>
+                                    <td>$338.65</td>
+                                    <td class="text-red">39</td>
+                                    <td class="text-gray font-medium">-4.8%</td>
+                                    <td>37.72</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">CrowdStrike (CRWD)</td>
+                                    <td>$231.40</td>
+                                    <td class="text-red">58</td>
+                                    <td class="text-red font-medium">+1.0%</td>
+                                    <td>2,022.73</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Palo Alto Networks (PANW)</td>
+                                    <td>$439.82</td>
+                                    <td class="text-red">73</td>
+                                    <td class="text-red font-medium">+31.5%</td>
+                                    <td>717.23</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 4 -->
+                    <div class="sector-card" data-search="槓桿正二 vs. 原型市值 ETF 實戰對照 (QA 退出正二教啟示)">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>槓桿正二 vs. 原型市值 ETF 實戰對照 (QA 退出正二教啟示)</h3>
+                                <span class="sector-subtag">信貸滿倉正二心態崩潰換回原型指數，驗證「活下來比跑得快更重要」</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 中立看多</span>
+                                <span class="risk-tag risk-low">風險：低</span>
+                                <span class="source-tag">來源 : 49-52 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>震盪劇烈期槓桿型 ETF（如 00631L 近一月重挫逾 30%）極易擊潰投資人心態；孟恭肯定聽眾果斷換回原型指數（0050）回歸正常生活，提醒拉長週期往往原型產品反而勝出。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">元大台灣50正2 (00631L)</td>
+                                    <td>NT$21.60</td>
+                                    <td class="text-red">35</td>
+                                    <td class="text-gray font-medium">-30.3%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">元大台灣50 (0050)</td>
+                                    <td>NT$86.15</td>
+                                    <td class="text-red">34</td>
+                                    <td class="text-gray font-medium">-14.7%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 4: Q&A 投資心法詳解 -->
+            <section id="tab-qa" class="tab-content">
+                <div class="qa-list">
+                    
+                    <!-- QA 1 -->
+                    <div class="qa-card" data-search="信貸滿倉正二（生命週期投資法）心態炸裂、一鍵換回原型指數，怎麼看「退出正二教」？">
+                        <div class="qa-header-row">
+                            <h3>信貸滿倉正二（生命週期投資法）心態炸裂、一鍵換回原型指數，怎麼看「退出正二教」？</h3>
+                            <span class="qa-num">01</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：原本看論文以為自己撐得住生命週期投資法，夫妻一起信貸開滿正二，結果震盪嚴重影響生活只好清倉換回原型指數，這樣算失敗嗎？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭高度肯定這位聽眾是「好牌咖」：自己承擔下單責任、不怪別人吹捧，且勇於認清自身風險承受度並果斷調整。</li>
+                                <li>論文寫的理想模型就像「每天重訓吃雞胸肉就能變壯」一樣道理簡單，但股市押的是畢生積蓄，情緒波動會被放大一百倍——連孟恭自己去開滿正二也會覺得撐不住。</li>
+                                <li>投資像馬拉松比的是誰走得遠：拉長看許多原型產品（如 0050）反而打敗槓桿產品；能在投資早期體會波動並學會風控是「千金難買少年窮」，遠比一路太順最後在資金最大時爆倉好得多。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">人生不是 Excel 表格也不是學術論文；找到能讓你晚上睡得著、生活不失衡的槓桿與工具，活得久才能笑到最後。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 2 -->
+                    <div class="qa-card" data-search="台灣防火牆硬體與 IPC 工業電腦最近起漲，是炒資安題材還是反映上游零組件報價反轉？">
+                        <div class="qa-header-row">
+                            <h3>台灣防火牆硬體與 IPC 工業電腦最近起漲，是炒資安題材還是反映上游零組件報價反轉？</h3>
+                            <span class="qa-num">02</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：中華資安以及新漢、瑞祺電通、立端、其陽等防火牆硬體與 IPC 族群近期走強，除了資安題材外，是否也和零組件漲價趨勢反轉有關？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>資安面向確有題材催化：企業在資安威脅升溫下抱持「先升級再說」的預算心態，帶動軟體（中華資安、零壹）與網安硬體（瑞祺電通、新漢、立端、其陽等）拉抬，但現階段仍偏想像空間。</li>
+                                <li>孟恭特別稱讚聽眾點出關鍵基本面轉折：IPC 工業電腦因少量多樣（SKU 多、採購量小），過去是 CPU 缺貨與零組件漲價潮下的最大受害者。</li>
+                                <li>若上游供應鏈報價出現反轉下跌、供貨從極度緊俏轉向寬鬆，IPC 廠的出貨順暢度與毛利率將實質受惠，這是值得深入追蹤的第二層產業邏輯。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">看族群輪動要追到第二層：當上游 AI 缺料紅利退潮時，原本被高料價壓迫的下游 IPC 反而迎來成本改善轉機。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 3 -->
+                    <div class="qa-card" data-search="手動定期定額投資 ETF 該如何計算真實報酬率？個股股東贈品會被 ETF 公司拿走嗎？">
+                        <div class="qa-header-row">
+                            <h3>手動定期定額投資 ETF 該如何計算真實報酬率？個股股東贈品會被 ETF 公司拿走嗎？</h3>
+                            <span class="qa-num">03</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：計劃手動定期定額買 ETF，請問怎麼計算收益率最準？另外 ETF 持有的成分股股東會紀念品，會被投信拿走嗎？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>報酬率計算最推薦「土炮淨值計算法」：把整個股票帳戶內的總資產（含買入持股與待交割／帳上預留現金）一起記錄在記帳 App（如先前推薦的簡單記帳軟體或 Excel），每天直接追蹤帳戶總淨值變化，簡單暴力又不會自欺欺人。</li>
+                                <li>至於 ETF 成分股的股東會紀念品，理論上投信發行商應該不會特別去領取（若自己組自製 ETF 買零股則可領），屬於實務冷知識。</li>
+                                <li>專注追蹤總資產淨值曲線，有助於在定期定額過程中客觀掌握長期複利進度。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">衡量投資績效別只算帳面已實現損益，統一用「含現金總淨值」追蹤才最誠實。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 4 -->
+                    <div class="qa-card" data-search="指數存股族遇到大盤回調越來越難扛怎麼辦？順聊《勝利女神：妮姬》休閒心態">
+                        <div class="qa-header-row">
+                            <h3>指數存股族遇到大盤回調越來越難扛怎麼辦？順聊《勝利女神：妮姬》休閒心態</h3>
+                            <span class="qa-num">04</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：身為指數投資人遇到回檔只能捏緊扛住，但一次比一次難扛，只好靠玩妮姬（NIKKE）活動小遊戲轉移注意力，孟恭平常怎麼調適？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>遇到難熬的回檔期，把注意力從跳動的 K 線移回生活與遊戲是非常健康的做法；孟恭自己每天早上也把解《妮姬》每日任務當作輕鬆儀式感（約花十分鐘、活動小遊戲最高打到十萬分左右）。</li>
+                                <li>但提醒玩遊戲要保持「不捲的休閒心態」：遊戲本質是用來調劑身心，若為了衝榜每天耗費數小時反而本末倒置（笑稱天賺法師這類硬核玩家太拚）。</li>
+                                <li>投資與生活都要保留餘裕，接受市場有好有壞的循環，才能抱過震盪期。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">市場低迷時「少看盤、多過生活」本身就是極佳的風控——保護好心態，才不會在黎明前被震出場。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 5 -->
+                    <div class="qa-card" data-search="阿嬤失智認不得人、因距離越來越少回去探望而內疚，該怎麼面對親情與無奈？">
+                        <div class="qa-header-row">
+                            <h3>阿嬤失智認不得人、因距離越來越少回去探望而內疚，該怎麼面對親情與無奈？</h3>
+                            <span class="qa-num">05</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：阿嬤失智惡化到不認得任何人，因為南北分隔與忙碌今年只回去一次，心裡常覺得不孝又內疚，該怎麼調適？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭深有同感，坦言自己也很久沒回花蓮探望阿公（自小兒子出生後因距離與照顧家庭更難抽身），理解那種「擔心下次回去就是生大病或往生」的愧疚感。</li>
+                                <li>但必須誠實面對現實：每個人的時間與注意力都是有限的，成年成家後光顧好自己的伴侶、孩子與父母就已耗盡心力，距離與生活分工是人生無法避免的無奈。</li>
+                                <li>與其不斷用「孝不孝順」自我懲罰，不如學會放過自己，把當下能照顧好的人與自己的日子過好。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">接受人類注意力的有限性，對無法兼顧的距離與無奈學會溫柔放過自己。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 6 -->
+                    <div class="qa-card" data-search="曖昧對象很勢利、愛炫耀又像宅男，好感度只剩 15% 還值得當朋友嗎？">
+                        <div class="qa-header-row">
+                            <h3>曖昧對象很勢利、愛炫耀又像宅男，好感度只剩 15% 還值得當朋友嗎？</h3>
+                            <span class="qa-num">06</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：原本覺得曖昧男條件不錯，相處後發現他交友太勢利、愛看韓團又只會丟迷因梗，好感度剩 15%，該不該連朋友都別當？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>如果已經能條列出落落長一串嫌棄罪狀，實務上就是不適合當伴侶，也不必勉強耗費生命硬處。</li>
+                                <li>不過孟恭也從另一面解讀：對方毫不掩飾自己的勢利與宅味，至少是個不演戲的「真小人」，遠勝裝大公無私卻在婚後才露餡的偽君子；若他真的很懂股票，只純粹交流股票也未嘗不可。</li>
+                                <li>最後一針見血提醒發問者：能把對方每個小細節記得這麼清楚，搞不好「暈車的是你自己」、好感度根本不只 15%，千萬別三個月後不小心上船才後悔。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">認清「真小人」至少好抓距離；感情裡最怕嘴上嫌棄卻身體誠實暈車，看清楚就果斷止損。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="report-footer">
+            <p>投資組合終端 · 僅供參考不構成投資建議</p>
+        </footer>
+    </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="../app.js"></script>
+</body>
+</html>
