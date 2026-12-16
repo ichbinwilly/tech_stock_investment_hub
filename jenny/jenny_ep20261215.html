@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP20261215 | Fed 重啟購債 RMP 為何美股還在跌？拆解 RMP≠QE 真相、甲骨文（ORCL）財報與自由現金流警訊</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 報告終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #374151; padding-top: 10px;">
+                    <a href="../index.html" style="color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                    <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='jenny_ep20261216.html'">
+                    <div class="episode-meta">
+                        <span>EP20261216</span>
+                        <span>2026-12-16</span>
+                    </div>
+                    <div class="episode-title-text">該看空了嗎？輝達變「AI 央行」給亞馬遜一年帳期、川普喊損美經濟，與 Cloudflare（NET）簽 86 億 CPU 大單飆 10%</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP20261215')">
+                    <div class="episode-meta">
+                        <span>EP20261215</span>
+                        <span>2026-12-15</span>
+                    </div>
+                    <div class="episode-title-text">Fed 重啟購債 RMP 為何美股還在跌？拆解 RMP≠QE 真相、甲骨文（ORCL）財報與自由現金流警訊</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261214.html'">
+                    <div class="episode-meta">
+                        <span>EP20261214</span>
+                        <span>2026-12-14</span>
+                    </div>
+                    <div class="episode-title-text">年底還有反彈嗎？解析 NVIDIA 區域雲端「只租不賣」四道把關、新雲端抵押融資斷鏈與台廠大者恆大</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261211.html'">
+                    <div class="episode-meta">
+                        <span>EP20261211</span>
+                        <span>2026-12-11</span>
+                    </div>
+                    <div class="episode-title-text">道瓊重挫 1,500 點！AI 缺錢引爆 Nscale 資料中心喊停、彭博下修 5 年資本支出與 Adobe 價值陷阱解析</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261210.html'">
+                    <div class="episode-meta">
+                        <span>EP20261210</span>
+                        <span>2026-12-10</span>
+                    </div>
+                    <div class="episode-title-text">聯準會鷹派升息一碼＋2027 再升兩碼！NVIDIA 壓線交 10-Q、博通 AI 營收暴增 245% 與美光飆 11%</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261209.html'">
+                    <div class="episode-meta">
+                        <span>EP20261209</span>
+                        <span>2026-12-09</span>
+                    </div>
+                    <div class="episode-title-text">大賣空 Michael Burry 放空 PANW 與 CRWD！摩根大通遭駭閃崩、微軟飆 4% 與資安股高估值檢驗</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261208.html'">
+                    <div class="episode-meta">
+                        <span>EP20261208</span>
+                        <span>2026-12-08</span>
+                    </div>
+                    <div class="episode-title-text">特斯拉與 SpaceX 合併破局重挫 10%！解析四大告吹關鍵、Meta 推 Muse 飆漲與美光遭降評</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261207.html'">
+                    <div class="episode-meta">
+                        <span>EP20261207</span>
+                        <span>2026-12-07</span>
+                    </div>
+                    <div class="episode-title-text">OpenAI 營收停滯募資縮水＋NVIDIA 首度延遲 10-Q！費半暴跌 6.4% 與台廠 AI 鏈合規衝擊</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261204.html'">
+                    <div class="episode-meta">
+                        <span>EP20261204</span>
+                        <span>2026-12-04</span>
+                    </div>
+                    <div class="episode-title-text">AI 敲響後量子加密警鐘！比特幣重挫破 5.1 萬、資安股飆漲逾 10% 與軟體股大分化</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261203.html'">
+                    <div class="episode-meta">
+                        <span>EP20261203</span>
+                        <span>2026-12-03</span>
+                    </div>
+                    <div class="episode-title-text">黃仁勳國會聽證出包＋司法部傳票、NAND 報價轉弱警訊與 Marvell (MRVL) 財報深度拆解</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261202.html'">
+                    <div class="episode-meta">
+                        <span>EP20261202</span>
+                        <span>2026-12-02</span>
+                    </div>
+                    <div class="episode-title-text">費半連三漲反彈扛得住？輝達太空伺服器 Kyber Galaxy、Bloom Energy 飆漲 40% 與悼念股神巴菲特</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261126.html'">
+                    <div class="episode-meta">
+                        <span>EP20261126</span>
+                        <span>2026-11-26</span>
+                    </div>
+                    <div class="episode-title-text">感恩節前美股開低走高落底訊號出現了嗎？標普將輝達列入負面信用觀察與 CoreWeave CDS 狂飆</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261125.html'">
+                    <div class="episode-meta">
+                        <span>EP20261125</span>
+                        <span>2026-11-25</span>
+                    </div>
+                    <div class="episode-title-text">輝達暴漲後回檔 6% 還能抄底嗎？川普 200% 晶片關稅威脅與 Tesla × SpaceX 3.5 兆美元世紀合併案</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261124.html'">
+                    <div class="episode-meta">
+                        <span>EP20261124</span>
+                        <span>2026-11-24</span>
+                    </div>
+                    <div class="episode-title-text">黃仁勳回任輝達單日暴漲 32% 市值增近一兆美元！台股融資大清洗與 CrowdStrike 收購 Zscaler</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261123.html'">
+                    <div class="episode-meta">
+                        <span>EP20261123</span>
+                        <span>2026-11-23</span>
+                    </div>
+                    <div class="episode-title-text">聯準會金融穩定報告戳破 AI 泡沫？財長貝森特大轉彎與黃金回檔真相</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261119.html'">
+                    <div class="episode-meta">
+                        <span>EP20261119</span>
+                        <span>2026-11-19</span>
+                    </div>
+                    <div class="episode-title-text">不甩輝達挑戰 SpaceX 紀錄，Anthropic IPO 誰是最大贏家？與 Palo Alto 財報大捷</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260611.html'">
+                    <div class="episode-meta">
+                        <span>EP20260611</span>
+                        <span>2026-06-11</span>
+                    </div>
+                    <div class="episode-title-text">通膨沒事黃金暴跌空頭來了？甲骨文盤後暴跌10%的真相</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260610.html'">
+                    <div class="episode-meta">
+                        <span>EP20260610</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">美股還沒跌完嗎？光通訊與美超微暴跌原因，Anthropic推出新模型Fable 5的啟示</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260609.html'">
+                    <div class="episode-meta">
+                        <span>EP20260609</span>
+                        <span>2026-06-09</span>
+                    </div>
+                    <div class="episode-title-text">反彈了該跑嗎？WWDC2026蘋果AI Siri Agent大革新</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260608.html'">
+                    <div class="episode-meta">
+                        <span>EP20260608</span>
+                        <span>2026-06-08</span>
+                    </div>
+                    <div class="episode-title-text">費半崩跌10%與台指夜盤大跌3千點，AI泡沫又要破了嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260604.html'">
+                    <div class="episode-meta">
+                        <span>EP20260604</span>
+                        <span>2026-06-04</span>
+                    </div>
+                    <div class="episode-title-text">SpaceX正式遞表，輝達、博通又要跌了？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260603.html'">
+                    <div class="episode-meta">
+                        <span>EP20260603</span>
+                        <span>2026-06-03</span>
+                    </div>
+                    <div class="episode-title-text">輝達欽點Marvell暴漲，帶飛光通股</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260602.html'">
+                    <div class="episode-meta">
+                        <span>EP20260602</span>
+                        <span>2026-06-02</span>
+                    </div>
+                    <div class="episode-title-text">一天漲6％，輝達還能繼續漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260601.html'">
+                    <div class="episode-meta">
+                        <span>EP20260601</span>
+                        <span>2026-06-01</span>
+                    </div>
+                    <div class="episode-title-text">COMPUTEX出狠招，輝達還能漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260528.html'">
+                    <div class="episode-meta">
+                        <span>EP20260528</span>
+                        <span>2026-05-28</span>
+                    </div>
+                    <div class="episode-title-text">台積電再創高，費半為何跌？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260527.html'">
+                    <div class="episode-meta">
+                        <span>EP20260527</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">美光暴漲20%，市值還能再翻倍？</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+        <!-- Header Section -->
+        <header class="report-header">
+            <div class="header-meta">
+                <span class="podcast-tag">🎙️ JENNY Podcast</span>
+                <span class="dot-divider">·</span>
+                <span class="date-tag">2026-12-15</span>
+            </div>
+            <h1 class="episode-title">EP20261215 | Fed 重啟購債 RMP 為何美股還在跌？拆解 RMP≠QE 真相、甲骨文（ORCL）財報與自由現金流警訊</h1>
+            <div class="header-bar"></div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+        <!-- Interactive Toolbar -->
+        <div class="toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="搜尋關鍵字...">
+            </div>
+            <button class="print-btn" onclick="window.print()">
+                <span class="print-icon">🖨️</span> 匯出 PDF 報告
+            </button>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="report-content">
+            
+            <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+            <section id="tab-intro" class="tab-content active">
+                <!-- Sponsor Card -->
+                <div class="card intro-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎁</span>
+                        <h2>Growin AI 財報分析與投資研究工具 — 台股功能升級，週年慶至 12/31（碼 JENNYSP 首年 85 折）</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>本集由 Growin 贊助，近期全面升級「台股研究功能」：包含台股 AI 財報摘要精簡版、台股投資主題、台股交易室資金研究員，以及 Discord 台股討論群，幫助投資人同步掌握美台股基本面與籌碼動態。2026 年底週年慶至 12/31 止，新用戶年訂輸入折扣碼 JENNYSP 首年享 85 折（持續續訂永久保留優惠價）：入門 US$49.30／年、基本 US$132.60／年、進階 US$191.25／年，並加碼抽頭獎 iPhone 18 Pro。</p>
+                    </div>
+                </div>
+
+                <!-- Reflections Card -->
+                <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                    <div class="card-header">
+                        <span class="card-icon">📝</span>
+                        <h2>高利率期盯緊「資產負債表與現金流」、估值學會主動打折，以及 2027 年至少 60/40 的股債防禦思維</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>面對美股開高殺低與市場充斥各種衰退預測，珍妮分享四項實用投資心法：①「不要執著猜衰退或精準反轉點」——沒有專家能年年預測正確，只要優質大盤或「又大又穩又賺錢」龍頭價格合理，且自己願意抱 3–5 年，分批買進即可；②「高利率與信用緊縮時期，千萬別只看損益表」——營收與毛利率亮眼不等於安全，必須嚴格檢視資產負債表與現金流量表（負債比、利息保障倍數、自由現金流倍數）；③「援引巴菲特體重計名言，把共識預估打折做壓力測試」——不需要精準到小數點也知道便宜或昂貴，例如將分析師預估 NVIDIA 明年 EPS 16 美元主動打八折、本益比保守抓 15–18 倍，才能得出安心的買點區間；④「2027 年最保守的股債配置建議至少 60/40」——60% 配置股票型 ETF（如 VOO／SPY／VT／QQQ）負責長期成長，40% 配置中短天期公債穩住淨值與現金流，避免全押債券錯失長期複利。</p>
+                    </div>
+                </div>
+
+                <!-- Market Card -->
+                <div class="card market-card">
+                    <div class="card-header">
+                        <span class="card-icon">📈</span>
+                        <h2>美股開高殺低全收最低、費半重挫 3.1%！Fed 鷹派喊「仍需升息」壓抑風險資產，避險反推低長債殖利率</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>美股週一呈現典型的「開高走低、全數收在當日最低點」弱勢盤：那斯達克盤中一度反彈逾 1%，尾盤卻全數回吐翻黑；終場道瓊下跌 1.0%、S&P 500 下跌 1.2%、那斯達克 100 下跌 1.4%、費城半導體指數重挫 3.1%（吐回前一日 +4.2% 反彈的大半漲幅）、羅素 2000 下跌 1.0%。總經催化劑方面，聖路易聯準銀行總裁 Musalem 再放鷹派言論，強調通膨壓力尚未完全解除、「仍需進一步升息」，更直言股市下跌與金融條件收緊本就是貨幣政策傳導的一環，澆熄市場幻想 Fed 會因股市回檔而急轉寬鬆的期待；不過避險買盤湧入債市反而壓低長債殖利率（10 年期公債殖利率回落至 4.85%–4.86%）並推升美元。個股走勢開高殺低最為明顯：博通（AVGO）開盤一度大漲 3%–4% 終場反跌近 1%、Marvell（MRVL）開盤曾漲 5%–6% 亦回落、NVIDIA（NVDA）收跌 3%、美光（MU）跌 2.3%、Apple（AAPL）則受延後 AI 功能影響收跌近 2%。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: 今日新聞整理 -->
+            <section id="tab-news" class="tab-content">
+                <div class="news-list">
+                    
+                    <!-- News 1 -->
+                    <div class="news-card" data-search="Fed 聯準會 RMP 儲備管理購債 QE 量化寬鬆 短債 升息 Kevin Warsh Musalem 流動性">
+                        <div class="news-header">
+                            <h3>Fed 重啟購債 RMP（合計 224 億美元短債）為何股市還跌？拆解 RMP ≠ QE：「提高水價但穩住水壓」</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 聯準會政策 / 流動性</span>
+                                <span class="source-time">來源 : 03-11 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>紐約聯儲宣布於 2026/12/14 至 2027/1/14 執行儲備管理購債（RMP），計畫額外買入 100 億美元加上到期本金再投資 124 億美元，合計 224 億美元短期國庫券。市場一度誤以為聯準會剛升完息又要「大放水救股市」，結果週一美股反而重挫。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>珍妮一針見血釐清 RMP 與 QE 的本質差異：RMP 只買短期國庫券，目的是補充年底銀行體系準備金、維持貨幣市場結算順暢（避免系統管線爆裂），因此可與升息並行（12/9 剛將基準利率升至 4%–4.25%），好比「提高水價壓抑通膨，但確保水管水壓穩定」；反觀 QE 是 2008／2020 危機期大規模收購長債以壓低長端利率並刺激經濟。她更提醒，Kevin Warsh 為了樹立聯準會公信力與抗通膨威信，絕不可能在短時間內急轉彎大放水，投資人切勿把 RMP 誤當救市強心針。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 2 -->
+                    <div class="news-card" data-search="甲骨文 ORCL 財報 OCI RPO 自由現金流 FCF CapEx OpenAI CDS 神達 3706 鴻海 廣達">
+                        <div class="news-header">
+                            <h3>甲骨文（ORCL）財報深度拆解：雲端基建暴增 146% 卻藏三大警訊——RPO 季減 4%、FCF -244 億美元與 OpenAI 風險</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 雲端財報 / 信用與現金流</span>
+                                <span class="source-time">來源 : 11-20 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>甲骨文公布最新財報，整體營收年增 38% 與獲利皆優於預期，雲端業務年增 80%，其中雲端基礎設施（OCI）營收衝上 100 億美元、年增高達 146%（受惠德州 Abilene 資料中心提早貢獻），盤後股價一度漲逾 4% 後收斂至約 1%。然而市場細看三大隱憂：①剩餘履約義務（RPO）季減 4% 低於預期（管理層解釋係配合美國商務部新規移除部分合約，且稱已重新簽回，但未上調財測指引）；②自由現金流仍為驚人的 -244 億美元（維持全年資本支出 900–950 億美元，重申 FY2028 下半年 FCF 轉正且不需額外融資）；③客戶高度綁定 OpenAI（佔營收約一半，12 月初才因信用疑慮拖累股價創三年低點、CDS 飆新高）。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>珍妮指出，甲骨文 Forward P/E 雖僅約 12 倍看來極低，但在高利率環境下，市場最擔憂其龐大資本支出與負自由現金流能否順利撐到 2028 年兌現，且與 OpenAI 命運高度綑綁帶來單一客戶集中風險。若連動至台灣供應鏈，與甲骨文綁定最深、須留意短線波動的個股為神達（3706）；而鴻海（2317）、廣達（2382）因客戶群廣泛涵蓋美系大型 CSP，受單一客戶影響相對有限。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 3 -->
+                    <div class="news-card" data-search="NVIDIA NVDA 美銀 目標價 180 10-Q NeoCloud EPS 估值 安全邊際 壓力測試">
+                        <div class="news-header">
+                            <h3>美銀大砍 NVIDIA 目標價（280 → 180 美元）下修營收 12%：別迷信目標價，學會幫估值打折做壓力測試</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ AI 晶片 / 華爾街評等</span>
+                                <span class="source-time">來源 : 20-23 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>繼 NVIDIA 公布最新 10-Q 財報細節後，美國銀行（BofA）將輝達目標價由 280 美元大幅下調至 180 美元，並下修營收預估 12%，主要反映新型雲端業者（NeoCloud）擴張受阻與融資風險。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>珍妮認為外資目標價往往隨股價追漲殺跌、數字本身不必過度神化，但這份報告提醒投資人極為關鍵的功課：面對不確定性升溫，與其照單全收樂觀共識，不如自己做保守情境壓力測試（例如把市場預期明年 EPS 16 美元打八折，並給予保守的 15–18 倍本益比），只要算出的安全邊際符合期待，下跌反而是分批佈局的測試契機。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 4 -->
+                    <div class="news-card" data-search="Apple AAPL Apple Watch AI音訊 隱私 AI Agent Grok ChatGPT Meta Muse Claude Google Gemini">
+                        <div class="news-header">
+                            <h3>Apple 無限期延後 Apple Watch 兩項 AI 音訊功能收跌近 2%，與五大巨頭 AI Agent 生態混戰</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 消費電子 / AI Agent</span>
+                                <span class="source-time">來源 : 23-27 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>蘋果傳出因隱私疑慮與早期內部測試評價不佳，決定無限期延後 Apple Watch 兩項 AI 音訊新功能，消息拖累 Apple 股價週一收跌近 2%。與此同時，市場上的個人 AI 代理進入白熱化混戰（包含 Grok Bot、ChatGPT Dot、Meta Muse、Claude Agent 與 Google Gemini 代理）。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>珍妮表示，蘋果延後推出符合其一貫「寧慢勿錯、重視隱私與使用者體驗」的產品文化，短線雖讓市場失望，但不必過度解讀為失敗。至於百花齊放的 AI Agent 賽道，隨著各家基礎功能日益同質化，最終勝負關鍵將取決於「隱私信任度」、「既有生態系黏著度」與「長期商業變現能力」；在眾多玩家之中，珍妮相對看好擁有完整跨裝置與雲端工作流生態的 Google（GOOGL）有機會後來居上。</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 3: 主題/標的觀點表 -->
+            <section id="tab-sectors" class="tab-content">
+                <div class="sector-container">
+                    
+                    <!-- Sector 1 -->
+                    <div class="sector-card" data-search="甲骨文（ORCL）財報解析與台灣伺服器供應鏈連動">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>甲骨文（ORCL）財報解析與台灣伺服器供應鏈連動</h3>
+                                <span class="sector-subtag">OCI 年增 146% 但 FCF -244 億且 RPO 季減 4%；台廠神達連動最深、鴻海廣達較分散</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag neutral">● 中立</span>
+                                <span class="risk-tag risk-high">風險：高</span>
+                                <span class="source-tag">來源 : 11-20 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>甲骨文雲端基礎設施成長強勁但自由現金流壓力龐大且高度依賴 OpenAI，須追蹤 FY2028 FCF 轉正承諾與合約認列；台廠中神達與甲骨文連動最直接，鴻海與廣達因美系 CSP 客戶分散受衝擊較小。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Oracle (ORCL)</td>
+                                    <td>$108.32</td>
+                                    <td class="text-red">55</td>
+                                    <td class="text-gray font-medium">-9.0%</td>
+                                    <td>18.50</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">神達 (3706)</td>
+                                    <td>NT$60.80</td>
+                                    <td class="text-red">55</td>
+                                    <td class="text-gray font-medium">-3.3%</td>
+                                    <td>12.26</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">鴻海 (2317)</td>
+                                    <td>NT$212.00</td>
+                                    <td class="text-red">44</td>
+                                    <td class="text-gray font-medium">-3.0%</td>
+                                    <td>12.91</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">廣達 (2382)</td>
+                                    <td>NT$264.00</td>
+                                    <td class="text-red">37</td>
+                                    <td class="text-gray font-medium">-0.2%</td>
+                                    <td>10.69</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 2 -->
+                    <div class="sector-card" data-search="AI 晶片開高殺低震盪區與 AI Agent 生態大戰">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>AI 晶片開高殺低震盪區與 AI Agent 生態大戰</h3>
+                                <span class="sector-subtag">美銀砍 NVDA 目標價至 $180；Apple 延後 AI 功能；AI Agent 混戰看好 Google 生態</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 中立看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 20-27 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>費半重挫 3.1% 呈現開高走低格局，NVDA、AVGO、MU、MRVL 同步承壓；消費端 Apple 延後 AI 音訊功能收跌近 2%，AI Agent 同質化競爭下看好具備生態黏著度與變現優勢的 Google。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">NVIDIA (NVDA)</td>
+                                    <td>$119.22</td>
+                                    <td class="text-red">20</td>
+                                    <td class="text-gray font-medium">-23.6%</td>
+                                    <td>12.81</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Broadcom (AVGO)</td>
+                                    <td>$349.95</td>
+                                    <td class="text-red">70</td>
+                                    <td class="text-red font-medium">+5.0%</td>
+                                    <td>37.58</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Micron (MU)</td>
+                                    <td>$743.26</td>
+                                    <td class="text-red">66</td>
+                                    <td class="text-red font-medium">+3.4%</td>
+                                    <td>10.00</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Marvell (MRVL)</td>
+                                    <td>$149.16</td>
+                                    <td class="text-red">63</td>
+                                    <td class="text-red font-medium">+2.6%</td>
+                                    <td>94.39</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Apple (AAPL)</td>
+                                    <td>$327.68</td>
+                                    <td class="text-red">22</td>
+                                    <td class="text-gray font-medium">-7.1%</td>
+                                    <td>36.49</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Alphabet (GOOGL)</td>
+                                    <td>$262.57</td>
+                                    <td class="text-red">42</td>
+                                    <td class="text-gray font-medium">-7.5%</td>
+                                    <td>13.71</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Meta Platforms (META)</td>
+                                    <td>$657.72</td>
+                                    <td class="text-red">64</td>
+                                    <td class="text-red font-medium">+5.0%</td>
+                                    <td>22.42</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 3 -->
+                    <div class="sector-card" data-search="2027 年 60/40 股債防禦配置與長債避險對照">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>2027 年 60/40 股債防禦配置與長債避險對照</h3>
+                                <span class="sector-subtag">鷹派升息壓股市但避險壓低 10Y 殖利率至 4.85%；保守配置建議至少 60% 股票 ETF＋40% 中短債</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-low">風險：低</span>
+                                <span class="source-tag">來源 : 03-11 & 27-30 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>面對高利率延續與政策不確定性，珍妮建議 2027 年最保守仍應維持 60/40 股債比：以大盤／科技 ETF 承接長期複利成長，搭配中短期公債 ETF 提供穩定殖利率與波動緩衝。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Vanguard S&P 500 ETF (VOO)</td>
+                                    <td>$633.02</td>
+                                    <td class="text-red">33</td>
+                                    <td class="text-gray font-medium">-6.9%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Invesco QQQ Trust (QQQ)</td>
+                                    <td>$626.53</td>
+                                    <td class="text-red">47</td>
+                                    <td class="text-gray font-medium">-5.3%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">iShares 7-10 Year Treasury Bond ETF (IEF)</td>
+                                    <td>$92.17</td>
+                                    <td class="text-red">52</td>
+                                    <td class="text-red font-medium">+2.1%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">iShares 1-3 Year Treasury Bond ETF (SHY)</td>
+                                    <td>$81.50</td>
+                                    <td class="text-red">47</td>
+                                    <td class="text-red font-medium">+0.3%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 4: Q&A 投資心法詳解 -->
+            <section id="tab-qa" class="tab-content">
+                <div class="qa-list">
+                    
+                    <!-- QA 1 -->
+                    <div class="qa-card" data-search="Fed 啟動 224 億美元儲備管理購債（RMP），這代表聯準會重新開始印鈔救市（QE）嗎？">
+                        <div class="qa-header-row">
+                            <h3>Fed 啟動 224 億美元儲備管理購債（RMP），這代表聯準會重新開始印鈔救市（QE）嗎？</h3>
+                            <span class="qa-num">01</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：新聞說聯準會要重啟購債買進 224 億美元國庫券，不是放水了嗎？為什麼美股反而開高走低大跌？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>RMP（儲備管理購債）絕不等於 QE（量化寬鬆）：RMP 只買進短期國庫券，目的是在年底資金緊俏期維持銀行體系準備金與結算系統運作順暢，屬於技術性流動性管理，完全可以與「升息抗通膨」同時執行。</li>
+                                <li>QE 則是 2008 年或 2020 年危機時期透過大規模購買長期債券來壓低長端利率、刻意刺激經濟與資產價格。</li>
+                                <li>搭配聖路易聯準銀行總裁 Musalem 釋出「仍需進一步升息、股市回檔屬政策傳導一部分」的鷹派說法，以及 Kevin Warsh 需建立抗通膨威信，市場認清 RMP 不是救市放水，才會出現開高殺低。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">區分「維持水管水壓（RMP）」與「開閘門灌水（QE）」，在 Fed 鷹派升息週期切忌把技術性購債誤解為政策轉向。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 2 -->
+                    <div class="qa-card" data-search="甲骨文（ORCL）雲端基建暴增 146%、本益比才 12 倍，現在適合逢低撿便宜嗎？">
+                        <div class="qa-header-row">
+                            <h3>甲骨文（ORCL）雲端基建暴增 146%、本益比才 12 倍，現在適合逢低撿便宜嗎？</h3>
+                            <span class="qa-num">02</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：甲骨文這季 OCI 成長 146%、營收年增 38%，Forward P/E 又不到 13 倍，為什麼市場還是這麼猶豫？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>在高利率環境下不能只看損益表的亮眼成長，必須檢視現金流與負債結構：甲骨文最新自由現金流仍為 -244 億美元，全年資本支出高達 900–950 億美元，要等到 FY2028 下半年 FCF 才有望轉正。</li>
+                                <li>本季剩餘履約義務（RPO）季減 4% 低於市場預期，且管理層未進一步上調指引，加上約一半營收高度綁定 OpenAI，單一客戶信用與融資風險仍壓抑估值倍數。</li>
+                                <li>若從台灣供應鏈角度觀察，與甲骨文連動最直接的是神達（3706），而鴻海（2317）、廣達（2382）因美系 CSP 客戶多元分散，受甲骨文單一變數影響較小。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">低本益比背後若伴隨巨額負自由現金流與單一客戶集中風險，應先檢視資產負債表防禦力再決定是否介入。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 3 -->
+                    <div class="qa-card" data-search="美銀將 NVIDIA 目標價從 280 美元砍到 180 美元，一般投資人該怎麼評估買點？">
+                        <div class="qa-header-row">
+                            <h3>美銀將 NVIDIA 目標價從 280 美元砍到 180 美元，一般投資人該怎麼評估買點？</h3>
+                            <span class="qa-num">03</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：華爾街分析師一下調高、一下大砍目標價，面對輝達這種劇烈修正該如何判斷合理價格？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>不要被單一券商目標價牽著走，目標價多半具落後性且易受市場情緒影響。</li>
+                                <li>善用巴菲特「不用站上體重計也知道過胖還是過瘦」的原則，自行幫分析師共識打折做保守試算：例如將明年預估 EPS 16 美元打八折（約 12.8 美元），再套用保守的 15–18 倍本益比，測算出自己買了能安心抱 3–5 年的價格帶。</li>
+                                <li>當龍頭股跌入保守估值區間時，不需執著抓到精準最低點，採取分批佈局即可有效降低心理壓力。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">自己建立「打折後 EPS × 保守本益比」的安全邊際框架，遠比追逐外資目標價更可靠。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 4 -->
+                    <div class="qa-card" data-search="如果擔心 2027 年高利率與經濟放緩，可以把資產全部轉進債券避險嗎？">
+                        <div class="qa-header-row">
+                            <h3>如果擔心 2027 年高利率與經濟放緩，可以把資產全部轉進債券避險嗎？</h3>
+                            <span class="qa-num">04</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：明年不確定性這麼高，債券殖利率又快 5%，是不是把股票賣光改買債券比較安全？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>珍妮並不建議因短期恐慌而全倉轉進債券：債券的功能是提供穩定票息、降低整體資產波動與作為加碼子彈，但長期資本增值與對抗通膨仍須依靠優質股票。</li>
+                                <li>即便是最保守的投資人，2027 年也建議至少維持「60/40 股債配置」：60% 配置大盤或優質科技 ETF（如 VOO、QQQ、VT），40% 配置中短天期公債（如 IEF、SHY）。</li>
+                                <li>透過紀律性的資產配置，在股市修正時能穩住心態，不至於在低檔恐慌殺出或錯失後續反彈。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">債券負責「守成穩淨值」，股票負責「長期創造複利」——再保守也建議保留至少 60% 股票敞口。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="report-footer">
+            <p>投資組合終端 · 僅供參考不構成投資建議</p>
+        </footer>
+    </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="../app.js"></script>
+</body>
+</html>
