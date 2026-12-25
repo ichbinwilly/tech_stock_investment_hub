@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP20261223 | 費半再崩！標普調降輝達信評至 AA-、OpenAI 發表 GPT-ADA 挑戰 CUDA 護城河，EDA 雙雄重挫逾 10%</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 報告終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #374151; padding-top: 10px;">
+                    <a href="../index.html" style="color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                    <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='jenny_ep20261224.html'">
+                    <div class="episode-meta">
+                        <span>EP20261224</span>
+                        <span>2026-12-24</span>
+                    </div>
+                    <div class="episode-title-text">中美貿易休戰延長 6 個月！SpaceX（SPCX）爆 2,500 億美元大單力挺輝達（NVDA）、稀土股跳水與 PCE 創三年新高</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP20261223')">
+                    <div class="episode-meta">
+                        <span>EP20261223</span>
+                        <span>2026-12-23</span>
+                    </div>
+                    <div class="episode-title-text">費半再崩！標普調降輝達信評至 AA-、OpenAI 發表 GPT-ADA 挑戰 CUDA 護城河，EDA 雙雄重挫逾 10%</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261222.html'">
+                    <div class="episode-meta">
+                        <span>EP20261222</span>
+                        <span>2026-12-22</span>
+                    </div>
+                    <div class="episode-title-text">美國會高票通過 AI 晶片出口法案！設備股重挫與半導體分歧、Google 新模型成本僅對手 1/3、Vistra 聯手亞馬遜核電大單</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261221.html'">
+                    <div class="episode-meta">
+                        <span>EP20261221</span>
+                        <span>2026-12-21</span>
+                    </div>
+                    <div class="episode-title-text">科技股大反彈！Anthropic（ANT）突破 2 兆美元創新高還能追嗎？後量子資安升級與思科（CSCO）15 年最強成長</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261218.html'">
+                    <div class="episode-meta">
+                        <span>EP20261218</span>
+                        <span>2026-12-18</span>
+                    </div>
+                    <div class="episode-title-text">盧特尼克力挺黃仁勳引爆費半狂飆近 9%！NVIDIA 算力分潤新制細節曝光、美光（MU）暴衝營收卻盤後吐回漲幅與 Wolfspeed（WOLF）飆 40%</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261217.html'">
+                    <div class="episode-meta">
+                        <span>EP20261217</span>
+                        <span>2026-12-17</span>
+                    </div>
+                    <div class="episode-title-text">美光簽蘋果 85 億大單大漲、意法半導體（STM）奪 AWS 雷射光通訂單飆 10%、台股大奇蹟日 V 轉 2,000 點，反彈是假的嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261216.html'">
+                    <div class="episode-meta">
+                        <span>EP20261216</span>
+                        <span>2026-12-16</span>
+                    </div>
+                    <div class="episode-title-text">該看空了嗎？輝達變「AI 央行」給亞馬遜一年帳期、川普喊損美經濟，與 Cloudflare（NET）簽 86 億 CPU 大單飆 10%</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261215.html'">
+                    <div class="episode-meta">
+                        <span>EP20261215</span>
+                        <span>2026-12-15</span>
+                    </div>
+                    <div class="episode-title-text">Fed 重啟購債 RMP 為何美股還在跌？拆解 RMP≠QE 真相、甲骨文（ORCL）財報與自由現金流警訊</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261214.html'">
+                    <div class="episode-meta">
+                        <span>EP20261214</span>
+                        <span>2026-12-14</span>
+                    </div>
+                    <div class="episode-title-text">年底還有反彈嗎？解析 NVIDIA 區域雲端「只租不賣」四道把關、新雲端抵押融資斷鏈與台廠大者恆大</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261211.html'">
+                    <div class="episode-meta">
+                        <span>EP20261211</span>
+                        <span>2026-12-11</span>
+                    </div>
+                    <div class="episode-title-text">道瓊重挫 1,500 點！AI 缺錢引爆 Nscale 資料中心喊停、彭博下修 5 年資本支出與 Adobe 價值陷阱解析</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261210.html'">
+                    <div class="episode-meta">
+                        <span>EP20261210</span>
+                        <span>2026-12-10</span>
+                    </div>
+                    <div class="episode-title-text">聯準會鷹派升息一碼＋2027 再升兩碼！NVIDIA 壓線交 10-Q、博通 AI 營收暴增 245% 與美光飆 11%</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261209.html'">
+                    <div class="episode-meta">
+                        <span>EP20261209</span>
+                        <span>2026-12-09</span>
+                    </div>
+                    <div class="episode-title-text">大賣空 Michael Burry 放空 PANW 與 CRWD！摩根大通遭駭閃崩、微軟飆 4% 與資安股高估值檢驗</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261208.html'">
+                    <div class="episode-meta">
+                        <span>EP20261208</span>
+                        <span>2026-12-08</span>
+                    </div>
+                    <div class="episode-title-text">特斯拉與 SpaceX 合併破局重挫 10%！解析四大告吹關鍵、Meta 推 Muse 飆漲與美光遭降評</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261207.html'">
+                    <div class="episode-meta">
+                        <span>EP20261207</span>
+                        <span>2026-12-07</span>
+                    </div>
+                    <div class="episode-title-text">OpenAI 營收停滯募資縮水＋NVIDIA 首度延遲 10-Q！費半暴跌 6.4% 與台廠 AI 鏈合規衝擊</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261204.html'">
+                    <div class="episode-meta">
+                        <span>EP20261204</span>
+                        <span>2026-12-04</span>
+                    </div>
+                    <div class="episode-title-text">AI 敲響後量子加密警鐘！比特幣重挫破 5.1 萬、資安股飆漲逾 10% 與軟體股大分化</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261203.html'">
+                    <div class="episode-meta">
+                        <span>EP20261203</span>
+                        <span>2026-12-03</span>
+                    </div>
+                    <div class="episode-title-text">黃仁勳國會聽證出包＋司法部傳票、NAND 報價轉弱警訊與 Marvell (MRVL) 財報深度拆解</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261202.html'">
+                    <div class="episode-meta">
+                        <span>EP20261202</span>
+                        <span>2026-12-02</span>
+                    </div>
+                    <div class="episode-title-text">費半連三漲反彈扛得住？輝達太空伺服器 Kyber Galaxy、Bloom Energy 飆漲 40% 與悼念股神巴菲特</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261126.html'">
+                    <div class="episode-meta">
+                        <span>EP20261126</span>
+                        <span>2026-11-26</span>
+                    </div>
+                    <div class="episode-title-text">感恩節前美股開低走高落底訊號出現了嗎？標普將輝達列入負面信用觀察與 CoreWeave CDS 狂飆</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261125.html'">
+                    <div class="episode-meta">
+                        <span>EP20261125</span>
+                        <span>2026-11-25</span>
+                    </div>
+                    <div class="episode-title-text">輝達暴漲後回檔 6% 還能抄底嗎？川普 200% 晶片關稅威脅與 Tesla × SpaceX 3.5 兆美元世紀合併案</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261124.html'">
+                    <div class="episode-meta">
+                        <span>EP20261124</span>
+                        <span>2026-11-24</span>
+                    </div>
+                    <div class="episode-title-text">黃仁勳回任輝達單日暴漲 32% 市值增近一兆美元！台股融資大清洗與 CrowdStrike 收購 Zscaler</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261123.html'">
+                    <div class="episode-meta">
+                        <span>EP20261123</span>
+                        <span>2026-11-23</span>
+                    </div>
+                    <div class="episode-title-text">聯準會金融穩定報告戳破 AI 泡沫？財長貝森特大轉彎與黃金回檔真相</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261119.html'">
+                    <div class="episode-meta">
+                        <span>EP20261119</span>
+                        <span>2026-11-19</span>
+                    </div>
+                    <div class="episode-title-text">不甩輝達挑戰 SpaceX 紀錄，Anthropic IPO 誰是最大贏家？與 Palo Alto 財報大捷</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260611.html'">
+                    <div class="episode-meta">
+                        <span>EP20260611</span>
+                        <span>2026-06-11</span>
+                    </div>
+                    <div class="episode-title-text">通膨沒事黃金暴跌空頭來了？甲骨文盤後暴跌10%的真相</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260610.html'">
+                    <div class="episode-meta">
+                        <span>EP20260610</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">美股還沒跌完嗎？光通訊與美超微暴跌原因，Anthropic推出新模型Fable 5的啟示</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260609.html'">
+                    <div class="episode-meta">
+                        <span>EP20260609</span>
+                        <span>2026-06-09</span>
+                    </div>
+                    <div class="episode-title-text">反彈了該跑嗎？WWDC2026蘋果AI Siri Agent大革新</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260608.html'">
+                    <div class="episode-meta">
+                        <span>EP20260608</span>
+                        <span>2026-06-08</span>
+                    </div>
+                    <div class="episode-title-text">費半崩跌10%與台指夜盤大跌3千點，AI泡沫又要破了嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260604.html'">
+                    <div class="episode-meta">
+                        <span>EP20260604</span>
+                        <span>2026-06-04</span>
+                    </div>
+                    <div class="episode-title-text">SpaceX正式遞表，輝達、博通又要跌了？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260603.html'">
+                    <div class="episode-meta">
+                        <span>EP20260603</span>
+                        <span>2026-06-03</span>
+                    </div>
+                    <div class="episode-title-text">輝達欽點Marvell暴漲，帶飛光通股</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260602.html'">
+                    <div class="episode-meta">
+                        <span>EP20260602</span>
+                        <span>2026-06-02</span>
+                    </div>
+                    <div class="episode-title-text">一天漲6％，輝達還能繼續漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260601.html'">
+                    <div class="episode-meta">
+                        <span>EP20260601</span>
+                        <span>2026-06-01</span>
+                    </div>
+                    <div class="episode-title-text">COMPUTEX出狠招，輝達還能漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260528.html'">
+                    <div class="episode-meta">
+                        <span>EP20260528</span>
+                        <span>2026-05-28</span>
+                    </div>
+                    <div class="episode-title-text">台積電再創高，費半為何跌？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260527.html'">
+                    <div class="episode-meta">
+                        <span>EP20260527</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">美光暴漲20%，市值還能再翻倍？</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+        <!-- Header Section -->
+        <header class="report-header">
+            <div class="header-meta">
+                <span class="podcast-tag">🎙️ JENNY Podcast</span>
+                <span class="dot-divider">·</span>
+                <span class="date-tag">2026-12-23</span>
+            </div>
+            <h1 class="episode-title">EP20261223 | 費半再崩！標普調降輝達信評至 AA-、OpenAI 發表 GPT-ADA 挑戰 CUDA 護城河，EDA 雙雄重挫逾 10%</h1>
+            <div class="header-bar"></div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+        <!-- Interactive Toolbar -->
+        <div class="toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="搜尋關鍵字...">
+            </div>
+            <button class="print-btn" onclick="window.print()">
+                <span class="print-icon">🖨️</span> 匯出 PDF 報告
+            </button>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="report-content">
+            
+            <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+            <section id="tab-intro" class="tab-content active">
+                <!-- Sponsor Card -->
+                <div class="card intro-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎁</span>
+                        <h2>Growin AI 財報分析與投資研究工具 — 週年慶倒數至 12/31（碼 JENNYSP 首年 85 折＋抽 iPhone 18 Pro）</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>本集由 Growin 贊助，平台整合台美股 AI 財報與台股三大研究員（週報／資金／情緒研究員），在年末高波動洗盤期提供客觀數據佐證，協助投資人判斷該抱牢好公司還是果斷斷捨離。2026 年底週年慶優惠至 12/31 倒數，新用戶年訂輸入折扣碼 JENNYSP 享首年 85 折（持續續訂永久保留優惠價），再贈 1–3 張抽獎券抽頭獎 iPhone 18 Pro。</p>
+                    </div>
+                </div>
+
+                <!-- Reflections Card -->
+                <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                    <div class="card-header">
+                        <span class="card-icon">📝</span>
+                        <h2>年末量縮別被 3%–4% 震盪洗掉信心：用客觀數據做「斷捨離」與「2027 持股檢視」</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>聖誕假期前成交量萎縮，半導體指數動輒單日上下 3%–4% 震得投資人七上八下。珍妮分享三項穩定心態的方法：①「低量盤急需耐心」——聖誕前缺乏大資金進場，難有連續大行情，此時最適合靜下心檢視 2027 年投資組合；②「用客觀數據佐證主觀看法」——如果發現公司基本面真的走壞或護城河受侵蝕就果斷斷捨離，若仍是好公司就做好配置控管抱過去；③「好公司≠超額報酬」——例如 EDA 雙雄（Cadence、Synopsys）雖具備穩定剛需與驗證門檻，但因缺乏 15%–20% 以上的高成長爆發想像空間，長期往往跑輸整個產業指數，選股不如直接買大盤或產業 ETF。</p>
+                    </div>
+                </div>
+
+                <!-- Market Card -->
+                <div class="card market-card">
+                    <div class="card-header">
+                        <span class="card-icon">📈</span>
+                        <h2>S&P 500 內部「九大類股收漲」但半導體重災區拖累指數！費半再崩、EDA 雙雄與設備股領跌</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>美股週二（12/22）結束連四漲，盤面呈現極端撕裂的「兩個世界」：道瓊近乎平盤（-0.04%）、S&P 500 下跌 0.4%、羅素 2000 下跌 0.7%、那斯達克 100 下跌 1.3%，費城半導體指數再度成為重災區重挫領跌！然而觀察 S&P 500 內部廣度卻並不差——**11 大類股中有 9 個收漲、超過 300 家成分股收紅**，資金明顯由半導體、AI 硬體、電力散熱（GE Vernova、Vertiv 跌逾 3%）、光通訊與 EDA 軟體（Cadence、Synopsys 狂瀉逾 10%）撤出，轉入受油價推升的能源股與防禦板塊。半導體設備三雄（LRCX、AMAT、KLAC）繼前日跌 3% 後再重挫逾 5%，ASML 下跌 4%；NVIDIA 受標普降評至 AA- 與 GPT-ADA 挑戰 CUDA 夾擊重挫約 4.6%。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: 今日新聞整理 -->
+            <section id="tab-news" class="tab-content">
+                <div class="news-list">
+                    
+                    <!-- News 1 -->
+                    <div class="news-card" data-search="標普 S&P NVIDIA AA- 負向展望 信用評等 AI閉環 擔保 CDS Intel 中國採購 200萬顆">
+                        <div class="news-header">
+                            <h3>標普調降 NVIDIA 信評（AA → AA-、負向展望）收跌 4.6%！真正衝擊在「AI 閉環擔保鏈」外溢風險</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 信用評等 / AI 閉環風險</span>
+                                <span class="source-time">來源 : 14-18 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>標普全球評級（S&P Global）正式將 NVIDIA 長期信用評等由 **AA 調降一級至 AA-**，展望維持「負向」，主因管理層監督、內部控制與出口合規調查風險；消息拖累 NVDA 單日重挫約 4.6%。同日路透另傳字節跳動、阿里、騰訊趁輝達合規審查暫停 RTX PRO 5500 之際，向 Intel 提出逾 200 萬顆 AI 晶片採購承諾（潛在價值 160–220 億美元、2027 Q2 量產）。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>珍妮提醒區分重點：AA- 依舊是非常高的投資等級，並不代表輝達體質崩壞或借不到錢；**真正的殺傷力在於「AI 閉環擔保外溢效應」**——眾多評級較差的合作夥伴與新雲端之所以借得到錢，靠的正是輝達當靠山提供擔保，一旦靠山信評出現負向展望，周邊被擔保公司的違約保險（CDS）與發債成本勢必飆高，並促使大客戶分散供應商。至於 Intel 的中國採購承諾尚未成為正式訂單、量產遠在 2027 Q2，短期衝擊微乎其微，惟中長期仍須防範客戶轉單流失。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 2 -->
+                    <div class="news-card" data-search="OpenAI GPT-ADA SemiAnalysis CUDA 護城河 AMD MI355X GB300 Vera Rubin 3.1倍 1億變2800萬 換機週期">
+                        <div class="news-header">
+                            <h3>OpenAI 發表底層程式碼模型「GPT-ADA」震撼半導體！SemiAnalysis 實測：繞過 CUDA 護城河，但輝達 GB300 反而大增 3.1 倍？</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ AI 晶片 / CUDA 護城河攻防</span>
+                                <span class="source-time">來源 : 17-24 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>OpenAI 發表專寫 GPU 底層程式碼的新模型 **GPT-ADA**，透過 AI Agent 自主反覆實驗重寫底層運算軟體。SemiAnalysis 實測發現：AMD MI355X 換上 GPT-ADA 程式後，每塊錢算力竟然比公開調校最佳的 NVIDIA GB300 高出 2 倍以上；OpenAI 更估計原本需花 1 億美元硬體才能撐起的流量，靠軟體優化竟可縮減至 **2,800 萬美元**！然而同一份報告也揭露驚人反轉：若同時替 NVIDIA GB300 套用 GPT-ADA，其效率更一口氣暴增 **3.1 倍**（遠勝 AMD 的 1.7 倍），甚至讓上一代 GB300 性價比反超新一代 Vera Rubin！</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>珍妮精闢總結這把雙面刃對輝達的真正威脅不在「硬體打輸 AMD」，而在於兩大定價權鬆動：①**轉換成本下降**——若 AI 未來能自動重寫底層軟體，客戶搬家到 AMD 或自研晶片的門檻將大幅降低，侵蝕輝達 30 倍高估值賴以維繫的 CUDA 鎖定效應；②**換機週期拉長**——既然舊卡 GB300 靠軟體優化就贏過新卡 Vera Rubin，客戶恐不急著採購最貴新晶片，壓抑長期毛利率溢價。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 3 -->
+                    <div class="news-card" data-search="EDA Cadence CDNS Synopsys SNPS GPT-ADA 64位元CPU 驗證軟體 AI顛覆">
+                        <div class="news-header">
+                            <h3>EDA 雙雄 Cadence、Synopsys 狂瀉逾 10%！GPT-ADA 從零設計 64 位元 CPU 核心引爆軟體顛覆恐慌</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 晶片設計軟體 / EDA</span>
+                                <span class="source-time">來源 : 11-12 & 24-27 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>OpenAI 展示 GPT-ADA 僅憑文字規格即從零設計出可順利運行的複雜 64 位元 CPU 核心，嚇壞市場引發拋售，EDA 雙雄 Cadence（CDNS）與 Synopsys（SNPS）雙雙重挫逾 10%，淪為當日 S&P 500 最慘半導體股。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>珍妮冷靜剖析：OpenAI 自己也承認最終設計仍須靠專業 EDA 工具進行「驗證與效能評估」，晶片越複雜越離不開驗證。EDA 是好公司、也有剛性需求，之所以長年在年線下表現疲弱，主因在於被歸類為穩健軟體股卻缺乏 15%–20% 以上的爆發成長想像空間，一旦碰上 AI 顛覆題材與中國風險就遭優先砍倉；若想穩健吃 AI 趨勢，買整體產業 ETF 往往勝過這類缺乏爆發力的標的。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 4 -->
+                    <div class="news-card" data-search="2026出口管制現代化法案 川普 否決 中國半導體協會 ASML DUV 科林研發 應用材料 科磊">
+                        <div class="news-header">
+                            <h3>出口管制法案餘震未平！設備三雄再跌逾 5%、ASML 滅火無效跌 4%，川普罕見砲轟法案打擊美企</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 政策與地緣衝突 / 半導體設備</span>
+                                <span class="source-time">來源 : 03-11 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>美國會通過《2026 出口管制現代化法案》後市場憂心中國反制（中國半導體協會曾發布強硬聲明後撤下）。川普接受訪問時公開砲轟該法案導致科技股重挫、損害美國晶片製造與吸引台積電赴美投資成果（惟即便川普否決，國會仍可能於明年 1 月推翻）。設備股連兩日慘跌：科林研發、應材、科磊再跌逾 5%；ASML 跌 4%（雖強調 2027 DUV 產能可增 30%、無立即衝擊仍難止血）。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>珍妮指出「中國市場風險與美中 AI 對立」無法短期根治，將反覆製造恐慌波動；市場要見真正止跌，須等待政策出現明確轉折或設備廠證明非中國需求足以填補 2027–2028 年缺口。</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 3: 主題/標的觀點表 -->
+            <section id="tab-sectors" class="tab-content">
+                <div class="sector-container">
+                    
+                    <!-- Sector 1 -->
+                    <div class="sector-card" data-search="CUDA 護城河與信評檢驗組：GPU／CPU 晶片雙雄與 AI 設計軟體">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>CUDA 護城河與信評檢驗組：GPU／CPU 晶片雙雄與 AI 設計軟體</h3>
+                                <span class="sector-subtag">NVDA 遭標普降評至 AA- 跌 4.6%；Intel 傳搶下中國 200 萬顆 AI 晶片承諾；CDNS／SNPS 狂跌逾 10%</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag warning">● 警告</span>
+                                <span class="risk-tag risk-high">風險：高</span>
+                                <span class="source-tag">來源 : 11-27 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>GPT-ADA 雖未打敗輝達硬體效能（GB300 反而暴增 3.1 倍），但降低跨平台轉換成本並引發舊卡延壽不急換機疑慮；EDA 雙雄重挫逾 10% 反映軟體顛覆擔憂與缺乏爆發催化。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">NVIDIA (NVDA)</td>
+                                    <td>$134.93</td>
+                                    <td class="text-red">38</td>
+                                    <td class="text-gray font-medium">-7.6%</td>
+                                    <td>14.50</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">AMD (AMD)</td>
+                                    <td>$475.64</td>
+                                    <td class="text-red">53</td>
+                                    <td class="text-gray font-medium">-2.8%</td>
+                                    <td>101.94</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Intel (INTC)</td>
+                                    <td>$56.87</td>
+                                    <td class="text-red">44</td>
+                                    <td class="text-red font-medium">+2.1%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Cadence Design Systems (CDNS)</td>
+                                    <td>$277.71</td>
+                                    <td class="text-red">39</td>
+                                    <td class="text-gray font-medium">-8.9%</td>
+                                    <td>55.21</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Synopsys (SNPS)</td>
+                                    <td>$422.10</td>
+                                    <td class="text-red">49</td>
+                                    <td class="text-gray font-medium">-2.0%</td>
+                                    <td>102.73</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 2 -->
+                    <div class="sector-card" data-search="出口管制法案連兩日重災區：半導體設備四雄">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>出口管制法案連兩日重災區：半導體設備四雄</h3>
+                                <span class="sector-subtag">LRCX、AMAT、KLAC 再瀉逾 5%，ASML 滅火無效跌 4%；中國反制風險未解</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag warning">● 警告</span>
+                                <span class="risk-tag risk-high">風險：高</span>
+                                <span class="source-tag">來源 : 08-11 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>設備維修與軟體更新納管直接衝擊 2027–2028 年營收動能，川普雖表態不滿法案但國會 1 月仍可能推翻否決，須等明確止穩訊號或非中國訂單填補。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Lam Research (LRCX)</td>
+                                    <td>$180.08</td>
+                                    <td class="text-red">42</td>
+                                    <td class="text-gray font-medium">-11.6%</td>
+                                    <td>26.79</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Applied Materials (AMAT)</td>
+                                    <td>$299.94</td>
+                                    <td class="text-red">42</td>
+                                    <td class="text-gray font-medium">-11.5%</td>
+                                    <td>23.76</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">KLA Corporation (KLAC)</td>
+                                    <td>$138.40</td>
+                                    <td class="text-red">45</td>
+                                    <td class="text-gray font-medium">-2.2%</td>
+                                    <td>34.63</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">ASML Holding (ASML)</td>
+                                    <td>$1,350.00</td>
+                                    <td class="text-red">53</td>
+                                    <td class="text-gray font-medium">-0.5%</td>
+                                    <td>34.79</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 3 -->
+                    <div class="sector-card" data-search="AI 電力與散熱連帶提款區（對照廣度收漲的 S&P 500）">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>AI 電力與散熱連帶提款區（對照廣度收漲的 S&P 500）</h3>
+                                <span class="sector-subtag">S&P 500 九大類股收紅但 AI 基建遭拖累，GE Vernova 與 Vertiv 跌逾 3%</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag neutral">● 中立</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 10-11 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>資金由科技與 AI 硬體基建轉進能源與防禦板塊，電力與散熱代表股 GE Vernova（GEV）與 Vertiv（VRT）同步回落逾 3%。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">GE Vernova (GEV)</td>
+                                    <td>$799.20</td>
+                                    <td class="text-red">47</td>
+                                    <td class="text-red font-medium">+5.7%</td>
+                                    <td>20.95</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Vertiv (VRT)</td>
+                                    <td>$181.71</td>
+                                    <td class="text-red">40</td>
+                                    <td class="text-gray font-medium">-1.8%</td>
+                                    <td>33.99</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">SPDR S&P 500 ETF (SPY)</td>
+                                    <td>$728.70</td>
+                                    <td class="text-red">45</td>
+                                    <td class="text-red font-medium">+1.8%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 4: Q&A 投資心法詳解 -->
+            <section id="tab-qa" class="tab-content">
+                <div class="qa-list">
+                    
+                    <!-- QA 1 -->
+                    <div class="qa-card" data-search="標普把輝達信評從 AA 降到 AA-，代表輝達快出財務問題了嗎？">
+                        <div class="qa-header-row">
+                            <h3>標普把輝達信評從 AA 降到 AA-，代表輝達快出財務問題了嗎？</h3>
+                            <span class="qa-num">01</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：S&P 調降輝達信用評等而且展望負向，這跟華爾街降評目標價一樣嗎？對 AI 股有什麼連鎖風險？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>這不是股票分析師下調目標價，而是債信評估機構關注輝達的「內控、管理層監督與合規調查」；AA- 依然是非常高的投資等級，輝達本身根本不缺現金。</li>
+                                <li>真正的風險在「AI 閉環擔保鏈」：眾多二線夥伴與新雲端是靠輝達信評背書才借得到錢，當靠山出現負向展望，周邊廠商的發債成本與違約風險（CDS）將跟著上升，大客戶也可能因此加快分散供應商。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">AA- 仍屬頂級信評，無須擔心輝達本身違約；真正要避開的是「依賴輝達擔保生存」的高負債周邊小廠。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 2 -->
+                    <div class="qa-card" data-search="OpenAI 的 GPT-ADA 真的把輝達 CUDA 護城河打穿了嗎？">
+                        <div class="qa-header-row">
+                            <h3>OpenAI 的 GPT-ADA 真的把輝達 CUDA 護城河打穿了嗎？</h3>
+                            <span class="qa-num">02</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：SemiAnalysis 實測 AMD 效能暴增，是不是代表輝達 20 年的 CUDA 優勢完蛋了？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>切勿只看一半結論：同一份實測顯示，若同時套用 GPT-ADA，AMD MI355X 效率提升 1.7 倍，但 NVIDIA GB300 反而一口氣暴增 3.1 倍，輝達硬體優勢依舊遙遙領先。</li>
+                                <li>真正令人擔憂的是「定價權與換機速度」：既然 AI Agent 能大幅降低把程式碼搬去 AMD 或自研晶片的門檻，加上舊卡 GB300 靠軟體優化竟然勝過新卡 Vera Rubin，客戶就可能延後升級，長期壓縮輝達的高毛利溢價。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">CUDA 護城河短期不會歸零，但長期「鎖死客戶＋每年必換最貴新卡」的定價霸權正面臨軟體 AI 化的挑戰。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 3 -->
+                    <div class="qa-card" data-search="Cadence（CDNS）與 Synopsys（SNPS）單日暴跌逾 10%，可以趁機撿便宜嗎？">
+                        <div class="qa-header-row">
+                            <h3>Cadence（CDNS）與 Synopsys（SNPS）單日暴跌逾 10%，可以趁機撿便宜嗎？</h3>
+                            <span class="qa-num">03</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：既然 OpenAI 自己都說設計完還是要靠 EDA 驗證，那雙雄暴跌超過 10% 是不是錯殺買點？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>沒錯，晶片複雜度越高越需要專業 EDA 工具進行驗證，所以它們絕對是好公司、具備高能見度。</li>
+                                <li>但好公司不等於高報酬：這兩家公司長年受困於缺乏 15%–20% 以上的高成長爆發想像空間，加上市場把軟體股列為 AI 顛覆風險區，導致股價長期在年線下方整理。</li>
+                                <li>若期望獲取超額報酬，珍妮認為寧可觀察更具爆發力的賽道，或直接配置整體產業／大盤 ETF。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">買進前同時檢查「便宜嗎？」與「未來還有 15%–20% 成長催化劑嗎？」，兩者缺一都容易陷入價值陷阱。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 4 -->
+                    <div class="qa-card" data-search="傳出字節跳動、阿里、騰訊找 Intel 買超過 200 萬顆 AI 晶片，會搶光輝達生意嗎？">
+                        <div class="qa-header-row">
+                            <h3>傳出字節跳動、阿里、騰訊找 Intel 買超過 200 萬顆 AI 晶片，會搶光輝達生意嗎？</h3>
+                            <span class="qa-num">04</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：Intel 趁輝達被審查搶下中國巨頭潛在 160–220 億美元大單，對兩家公司分別代表什麼？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>這目前只是「採購承諾」而非正式合約訂單，且新款晶片預計要到 2027 年 Q2 才能量產，對輝達短期財報完全沒有衝擊。</li>
+                                <li>中長期的觀察點在於：中國客戶不會無止境枯等輝達審查結果，一旦競爭對手能先交出可替代產品並建立生態，未來輝達想全數搶回市占難度將提高。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">區分「新聞承諾」與「正式量產訂單」，並持續追蹤中國客戶在合規過渡期的替代進展。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="report-footer">
+            <p>投資組合終端 · 僅供參考不構成投資建議</p>
+        </footer>
+    </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="../app.js"></script>
+</body>
+</html>

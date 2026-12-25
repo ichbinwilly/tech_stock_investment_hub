@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP724 | 🌧️ 盧特尼克國會霸氣開嗆、1Password／幣安資安事件解密與 PQC 除魅化、機器人／生技 AI 檢驗及 2026 提早關帳</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 報告終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #374151; padding-top: 10px;">
+                    <a href="../index.html" style="color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                    <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='gooyai_ep725.html'">
+                    <div class="episode-meta">
+                        <span>EP725</span>
+                        <span>2026-12-23</span>
+                    </div>
+                    <div class="episode-title-text">🍰 #DeClaude 討伐風潮與 Anthropic 營收檢驗、台股 PQC 網通晶片（瑞昱／達發）傳導鏈與「Grok 總機小梅」垂直整合護城河</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP724')">
+                    <div class="episode-meta">
+                        <span>EP724</span>
+                        <span>2026-12-19</span>
+                    </div>
+                    <div class="episode-title-text">🌧️ 盧特尼克國會霸氣開嗆、1Password／幣安資安事件解密與 PQC 除魅化、機器人／生技 AI 檢驗及 2026 提早關帳</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep723.html'">
+                    <div class="episode-meta">
+                        <span>EP723</span>
+                        <span>2026-12-16</span>
+                    </div>
+                    <div class="episode-title-text">🦴 巴菲特遺囑震撼、台股無量破底與「賣鏟子轉用鏟子」切換、美企逆勢加碼記憶體投片與「兩根牙籤」衰退論</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep722.html'">
+                    <div class="episode-meta">
+                        <span>EP722</span>
+                        <span>2026-12-12</span>
+                    </div>
+                    <div class="episode-title-text">🦦 這就是乞點：Nscale 停建與買方洗牌、NVIDIA 東南亞只租不賣、CSP 砍零組件單與 Fed 重啟 RMP</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep721.html'">
+                    <div class="episode-meta">
+                        <span>EP721</span>
+                        <span>2026-12-09</span>
+                    </div>
+                    <div class="episode-title-text">🌵 爸，我看看就好：AI 奇點的爆倉警訊、ODM 金流壓力測試與資安 IPC 轉機</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep720.html'">
+                    <div class="episode-meta">
+                        <span>EP720</span>
+                        <span>2026-12-05</span>
+                    </div>
+                    <div class="episode-title-text">🌰 我認得這些渣男：軟體與資安股的「戴維斯雙殺」警訊、G8 電玩展與現金水位防守</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep719.html'">
+                    <div class="episode-meta">
+                        <span>EP719</span>
+                        <span>2026-12-02</span>
+                    </div>
+                    <div class="episode-title-text">🏃 Garmin Run 21K 完賽、悼念巴菲特與反彈「人道走廊」的減碼紀律</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep718.html'">
+                    <div class="episode-meta">
+                        <span>EP718</span>
+                        <span>2026-11-28</span>
+                    </div>
+                    <div class="episode-title-text">🦝 初半馬前夕的靜止心率與 AI 信用利差／CDS 灰犀牛</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep717.html'">
+                    <div class="episode-meta">
+                        <span>EP717</span>
+                        <span>2026-11-25</span>
+                    </div>
+                    <div class="episode-title-text">🦪 GTA 都不敢編的黃仁勳復職劇本與長短料濾網</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep714.html'">
+                    <div class="episode-meta">
+                        <span>EP714</span>
+                        <span>2026-11-14</span>
+                    </div>
+                    <div class="episode-title-text">🥏 紅酒壓力測試與老黃辭職後的 AI 供應鏈新變數</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep711.html'">
+                    <div class="episode-meta">
+                        <span>EP711</span>
+                        <span>2026-11-04</span>
+                    </div>
+                    <div class="episode-title-text">🕊️ 完賽 10K 與 Palantir 開啟的 SI × 邊緣 AI 新賽道</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep710.html'">
+                    <div class="episode-meta">
+                        <span>EP710</span>
+                        <span>2026-10-31</span>
+                    </div>
+                    <div class="episode-title-text">🍒 萬聖節的壓力指數與詭譎盤面</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep694.html'">
+                    <div class="episode-meta">
+                        <span>EP694</span>
+                        <span>2026-09-05</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-09-05)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep686.html'">
+                    <div class="episode-meta">
+                        <span>EP686</span>
+                        <span>2026-08-09</span>
+                    </div>
+                    <div class="episode-title-text">🕸 資金輪動新風向與 800V AI 電源需求爆發</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep682.html'">
+                    <div class="episode-meta">
+                        <span>EP682</span>
+                        <span>2026-07-25</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-25)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep675.html'">
+                    <div class="episode-meta">
+                        <span>EP675</span>
+                        <span>2026-07-01</span>
+                    </div>
+                    <div class="episode-title-text">自動分析報告 (2026-07-01)</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep672.html'">
+                    <div class="episode-meta">
+                        <span>EP672</span>
+                        <span>2026-06-21</span>
+                    </div>
+                    <div class="episode-title-text">資金輪動的新風向與 MOSFET/IDM 的長前置時間 Bottleneck</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep670.html'">
+                    <div class="episode-meta">
+                        <span>EP670</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">說明書的代價與 SpaceX 的夢</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep669.html'">
+                    <div class="episode-meta">
+                        <span>EP669</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">這片汪洋，還要考驗我們到什麼時候</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep668.html'">
+                    <div class="episode-meta">
+                        <span>EP668</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">Computex 的出圈與地端 AI PC 的實用主義</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep667.html'">
+                    <div class="episode-meta">
+                        <span>EP667</span>
+                        <span>2026-06-13</span>
+                    </div>
+                    <div class="episode-title-text">頂級品酒的語言學與 AI PC 的第二次挑戰</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep666.html'">
+                    <div class="episode-meta">
+                        <span>EP666</span>
+                        <span>2026-05-30</span>
+                    </div>
+                    <div class="episode-title-text">誰敢說他們老</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep665.html'">
+                    <div class="episode-meta">
+                        <span>EP665</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">整組做壞掉了</div>
+                </li>
+                <li class="episode-item" onclick="location.href='gooyai_ep664.html'">
+                    <div class="episode-meta">
+                        <span>EP664</span>
+                        <span>2026-05-23</span>
+                    </div>
+                    <div class="episode-title-text">🐟</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+        <!-- Header Section -->
+        <header class="report-header">
+            <div class="header-meta">
+                <span class="podcast-tag">🎙️ GOOYAI Podcast</span>
+                <span class="dot-divider">·</span>
+                <span class="date-tag">2026-12-19</span>
+            </div>
+            <h1 class="episode-title">EP724 | 🌧️ 盧特尼克國會霸氣開嗆、1Password／幣安資安事件解密與 PQC 除魅化、機器人／生技 AI 檢驗及 2026 提早關帳</h1>
+            <div class="header-bar"></div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+        <!-- Interactive Toolbar -->
+        <div class="toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="搜尋關鍵字...">
+            </div>
+            <button class="print-btn" onclick="window.print()">
+                <span class="print-icon">🖨️</span> 匯出 PDF 報告
+            </button>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="report-content">
+            
+            <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+            <section id="tab-intro" class="tab-content active">
+                <!-- Sponsor Card -->
+                <div class="card intro-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎁</span>
+                        <h2>眠豆腐 Sleepy Tofu — 春節前保證配送倒數＋主委專屬折扣碼 gooaye 享 95 折</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>本集由【眠豆腐】贊助！孟恭從搬進林口至今一路睡的都是「芝麻豆腐」，支撐力硬 Q 不衰退，跑完半馬更深刻體會「恢復靠睡覺、不是靠意志力」。眠豆腐、芝麻豆腐、眠豆沙、瘦豆沙全數專人免運費、免樓層費、免安裝費送到家。2027/1/2 前於官網結帳輸入專屬折扣碼【gooaye】享 95 折優惠，2027/1/17 前下單保證農曆春節前配送到家。</p>
+                    </div>
+                </div>
+
+                <!-- Reflections Card -->
+                <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                    <div class="card-header">
+                        <span class="card-icon">📝</span>
+                        <h2>888 課表腳踝拉傷警訊、人生「最美的不是下雨天」與《反脆弱》下的運氣與平靜哲學</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>本集孟恭分享跑「4 個 8K（888）」課表時腳踝出現卡住異常感，過去硬幹性格會撐完，這次雖在 4K 喊停仍已連休三天無法練跑，痛悟「疼痛是身體發出的訊號，年紀過了黃金交叉疲勞可能一次爆開成頑固舊傷」，叮嚀跑者別迷信硬撐、健康永遠第一（目標下一場半馬壓進 2 小時破二）。此外在 QA 面對迷惘聽眾時，他直言與其盲目追逐快樂與單身炫耀，最終會明白周杰倫唱的「最美的不是下雨天，是曾與你躲過雨的屋簷」——真正的喜悅是看見老婆與兒子開心、以及學會追求內心的平靜（偶爾聽 Radiohead 沉浸悲傷也沒什麼不好）。談及對投資影響最深的書，他首推塔雷伯《反脆弱》與《隨機騙局》，提醒所有成功者都要保持謙遜：「運氣佔了很大一部分，我們或許只是那隻不小心打出莎士比亞的猴子。」</p>
+                    </div>
+                </div>
+
+                <!-- Market Card -->
+                <div class="card market-card">
+                    <div class="card-header">
+                        <span class="card-icon">📈</span>
+                        <h2>2026 年提早中性關帳！台股繳出驚人報酬、點名「今年還不算真股災」，看好「用鏟子」主軸但不放棄低估老 AI</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>因下週準備出國度假，孟恭宣布已提早降低部位強度進入「非常 Neutral（中性）的狀態」完成 2026 年關帳。回顧今年行情，他給出高度評價：「從年初衛星、光通訊、功率與被動元件，一路到近期資安與衛星運算，幾乎全年都有乾脆發酵的題材可做」，即便 7 月與 11 月歷經兩次猛烈回檔，但全年大盤仍漲 20%–30%，**根本算不上真正的股災**（「真正的股災是沒人賺錢、只剩極少數空方與空手仔贏，未來一定會遇到」）。個人績效方面，他坦言美股 7 月後因重押博通（AVGO）等未噴出標的表現較平淡，但台股資金體量放大後仍繳出令自己「心中充滿感激」的誇張報酬。展望明年，主旋律雖明確轉向「**用鏟子（軟體與應用端）**」，但「賣鏟子」並非毫無機會（低估值且有預收款與實質滲透率的老 AI、老設備如被錯殺到 `stupid cheap`，依然值得保留部分倉位等待風迴路轉）。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: 今日新聞整理 -->
+            <section id="tab-news" class="tab-content">
+                <div class="news-list">
+                    
+                    <!-- News 1 -->
+                    <div class="news-card" data-search="盧特尼克 Howard Lutnick 華倫 911 毒品戰爭 黑市價格 孫子兵法 實體清單 40家 台廠 租廠房">
+                        <div class="news-header">
+                            <h3>商務部長盧特尼克國會霸王色開嗆華倫！借「毒品戰爭」比喻晶片走私難防百密一疏，點名 40 幾家實體清單踩雷風險</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 政治聽證 / 出口管制</span>
+                                <span class="source-time">來源 : 22-30 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>美國商務部長盧特尼克（Howard Lutnick）赴國會聽證，全程展現強硬「power move」——開場即強調家人與夥伴曾為 911 受害者搶佔國安制高點，當場打臉參議員華倫（Elizabeth Warren）引用假新聞，並以美國掃毒戰爭比喻晶片轉運管制：「即使動用軍力也無法阻絕毒品，最多只能控制年增率，而黑市價格持續上漲正好證明高階晶片確實愈發稀缺！」</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>孟恭指出，老黃偏工程師性格在國會容易被壓著打，盧特尼克則像猛獸般幫美國與商務部守住立場；然而孟恭也提出戰略層面的逆向反思——若依《孫子兵法》把所有退路封死，只會逼中國破釜沉舟加快國產研發（華為與中芯其實確實做出成果），不如適度餵養二三線舊晶片維持對方依賴。實務投資上須留意近期**新增 40 多家實體清單（據傳已有台廠上市公司捲入）**，即便事後澄清僅是「租廠房」或客戶私下轉賣無辜遭波及，但在美國逐條查核的空窗期內，現金流與股價勢必承壓。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 2 -->
+                    <div class="news-card" data-search="1Password 幣安 社交工程 假獵頭 Linux Zero Trust 零信任 Zscaler Cloudflare CrowdStrike Palo Alto Okta Wiz Fortinet">
+                        <div class="news-header">
+                            <h3>深度拆解 1Password 與幣安遭駭真相：非關密碼破解而是「流程與權限破口」，AI 催生一站式資安（CRWD／PANW／NET／ZS／OKTA）巨頭溢價</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 資安事件 / 一站式平台</span>
+                                <span class="source-time">來源 : 30-42 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>繼先前幣安（Binance）遇社交工程駭客事件後，密碼管理大廠 1Password 亦爆發類似攻擊：駭客假扮獵頭（Recruiter）搭配「面試寫 Code 作業」藏木馬侵入工程師未設防的 Linux 工作機，再沿既有連線橫向滲透公司筆電與系統，更因該工程師同時擁有改程式與打標籤上線的權限而鑄成大錯。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>孟恭犀利點破：這兩起事件**根本與底層加密密碼無關，也無關 PQC（換再強的大門防不了帶木馬進屋）**，真正核心是四大防線漏洞：①端點保全（筆電須嚴格收身監控）；②**Zero Trust 零信任**（每道門都要刷門禁卡阻斷橫向移動，利多 Cloudflare、Zscaler）；③**Token 與 AI 工具權限**（駭客整包複製憑證連 MFA 都擋不住，未來憑證須走向綁定單機＋一次性作廢，並如 Google 併購的 Wiz 做雲端異常監控）；④**內控權責分離**（寫程式的人絕不能自己核准上線）。正因 AI 駭客能掃描整棟建築一次打爆「拼裝車」弱點，企業恐慌下寧願多花錢買「1 到 10 全包」的一站式資安龍頭（CrowdStrike、Palo Alto、Cloudflare、Okta、Fortinet）當作「去廟裡拜拜買心安」，讓大廠賺進高溢價（Premium）。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 3 -->
+                    <div class="news-card" data-search="PQC 後量子密碼 IBM 2027 Wi-Fi 7 Wi-Fi 8 Switch 網通 軟體Patch 換機潮 Intel AMD">
+                        <div class="news-header">
+                            <h3>PQC（後量子密碼）全面除魅化：不用把企業大門想像成太空科技，本質是「Wi-Fi 7／8 與新世代伺服器換機潮」</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 後量子加密 / 網通與伺服器</span>
+                                <span class="source-time">來源 : 42-46 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>路透報導 IBM 等巨頭將 PQC（後量子密碼）導入時程從 2030 年後提前至 2027 年，帶動市場大舉追捧 PQC 題材。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>孟恭透過產業界交流幫 PQC「除魅」：PQC 並非需要額外外掛神秘太空科技模組，**在網通與 Switch 端，只要採用 Wi-Fi 7／8 或最新一代規格晶片，硬體本身就已內建相對應防護**；對多數企業而言，只要電腦或 Intel／AMD 伺服器夠新（如 2019–2020 年後），往往只需透過軟體／韌體 Patch 即可防禦。真正的換機商機，來自「設備太舊無法修補」的中低階／消費端網通設備與老舊伺服器，這也是沉寂許久的網通股與端點硬體近期開始蠢蠢欲動的底層邏輯。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 4 -->
+                    <div class="news-card" data-search="用鏟子 ANT NET APP PLTR 遊戲 資安 機器人 CPO 中國傾銷 生技新藥 AI創業 護城河">
+                        <div class="news-header">
+                            <h3>「用鏟子」四大新賽道體檢：看好軟體／資安／遊戲省成本，對「機器人」與「生技 AI」暫打問號防重演 CPO 提早漲完劇本</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 產業風格切換 / QA 精選</span>
+                                <span class="source-time">來源 : 51-58 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>聽眾整理出從「賣鏟子」切入「用鏟子」的四大分支：①美股軟體（ANT、NET、APP、PLTR）最快把 Token 變現；②台股遊戲降開發成本＋資安剛需；③物理性機器人硬體；④生技醫療 AI 新藥研發。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>孟恭高度認同前兩項（完全是自己同步追蹤的方向），但對**機器人與生技 AI 打上問號**：①週五台股在夜盤大漲情況下開高殺低轉黑，機器人族群卻逆勢全面表態——需警惕它會不會重演 **2024 年 CPO「提早兩年漲完、真放量時反橫盤或暴跌」**的劇本，且機器人領域中國「超級會捲」，若無關鍵零件封鎖恐如電動車般傾銷全球；②生技新藥研發與 AI 創業一樣，別輕信「AI 畫得出圖就等於做得出來」（打樣、可靠度測試、法遵保險 AI 都幫不了），如同當年說「AI 拍電影會讓導演失業、AI 回測會讓交易員沒飯吃」，最後證明各行各業護城河並沒有那麼脆弱。</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 3: 主題/標的觀點表 -->
+            <section id="tab-sectors" class="tab-content">
+                <div class="sector-container">
+                    
+                    <!-- Sector 1 -->
+                    <div class="sector-card" data-search="一站式資安與零信任（Zero Trust）核心受惠組">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>一站式資安與零信任（Zero Trust）核心受惠組</h3>
+                                <span class="sector-subtag">1Password／幣安事件凸顯端點＋憑證＋權限破口，企業寧付溢價買全包式龍頭（CRWD／PANW／NET／ZS／OKTA）</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 30-42 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>AI 駭客可掃描整套拼裝車弱點，推動幾百億級整併潮；Palo Alto、CrowdStrike、Cloudflare、Zscaler、Okta、Fortinet 兼具一站式整合與零信任優勢。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">CrowdStrike (CRWD)</td>
+                                    <td>$255.14</td>
+                                    <td class="text-red">57</td>
+                                    <td class="text-red font-medium">+16.2%</td>
+                                    <td>2230.24</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Palo Alto Networks (PANW)</td>
+                                    <td>$487.45</td>
+                                    <td class="text-red">71</td>
+                                    <td class="text-red font-medium">+57.6%</td>
+                                    <td>794.92</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Cloudflare (NET)</td>
+                                    <td>$374.83</td>
+                                    <td class="text-red">60</td>
+                                    <td class="text-red font-medium">+31.6%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Zscaler (ZS)</td>
+                                    <td>$284.45</td>
+                                    <td class="text-red">58</td>
+                                    <td class="text-red font-medium">+53.6%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Okta (OKTA)</td>
+                                    <td>$223.88</td>
+                                    <td class="text-red">53</td>
+                                    <td class="text-red font-medium">+28.3%</td>
+                                    <td>107.12</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Fortinet (FTNT)</td>
+                                    <td>$189.82</td>
+                                    <td class="text-red">72</td>
+                                    <td class="text-red font-medium">+52.5%</td>
+                                    <td>61.80</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 2 -->
+                    <div class="sector-card" data-search="「用鏟子」美股軟體變現先鋒組 (QA 點名驗證)">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>「用鏟子」美股軟體變現先鋒組 (QA 點名驗證)</h3>
+                                <span class="sector-subtag">Anthropic（ANT）、AppLovin（APP）、Palantir（PLTR）最快把 Token 轉為營收獲利</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-high">風險：高</span>
+                                <span class="source-tag">來源 : 51-53 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>聽眾提問點名且獲孟恭高度認同之美國「用鏟子」代表清單，搭配前組 Cloudflare（NET）共構 Token 成本下滑的受惠核心。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Anthropic (ANT)</td>
+                                    <td>$155.07</td>
+                                    <td class="text-red">83</td>
+                                    <td class="text-red font-medium">+86.8%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">AppLovin (APP)</td>
+                                    <td>$491.71</td>
+                                    <td class="text-red">71</td>
+                                    <td class="text-red font-medium">+23.3%</td>
+                                    <td>33.09</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Palantir (PLTR)</td>
+                                    <td>$204.26</td>
+                                    <td class="text-red">74</td>
+                                    <td class="text-red font-medium">+30.5%</td>
+                                    <td>143.16</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 3 -->
+                    <div class="sector-card" data-search="孟恭 2026 美股重押對照與「老 AI／PQC 換機」觀察組">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>孟恭 2026 美股重押對照與「老 AI／PQC 換機」觀察組</h3>
+                                <span class="sector-subtag">美股下半年因博通（AVGO）橫盤較平淡；PQC 帶動 Intel／AMD 伺服器與低估老 AI 觀察</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 中立看多</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 16-22 & 42-46 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>孟恭坦承美股部位自 7 月後受滿手博通（AVGO）影響未再創高但全年仍佳；PQC 實務上倚賴新世代伺服器（Intel、AMD）與 Wi-Fi 7/8 換代；NVIDIA 與台積電為「賣鏟子」基本面指標。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Broadcom (AVGO)</td>
+                                    <td>$391.05</td>
+                                    <td class="text-red">73</td>
+                                    <td class="text-red font-medium">+14.5%</td>
+                                    <td>41.99</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">NVIDIA (NVDA)</td>
+                                    <td>$141.22</td>
+                                    <td class="text-red">42</td>
+                                    <td class="text-gray font-medium">-9.2%</td>
+                                    <td>15.17</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">AMD (AMD)</td>
+                                    <td>$512.84</td>
+                                    <td class="text-red">63</td>
+                                    <td class="text-red font-medium">+1.9%</td>
+                                    <td>109.91</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Intel (INTC)</td>
+                                    <td>$58.80</td>
+                                    <td class="text-red">49</td>
+                                    <td class="text-red font-medium">+6.6%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">台積電 (2330)</td>
+                                    <td>NT$2,125.00</td>
+                                    <td class="text-red">36</td>
+                                    <td class="text-gray font-medium">-2.3%</td>
+                                    <td>21.63</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 4: Q&A 投資心法詳解 -->
+            <section id="tab-qa" class="tab-content">
+                <div class="qa-list">
+                    
+                    <!-- QA 1 -->
+                    <div class="qa-card" data-search="對投資影響最深的一本書是什麼？為什麼說做股票一定要讀塔雷伯？">
+                        <div class="qa-header-row">
+                            <h3>對投資影響最深的一本書是什麼？為什麼說做股票一定要讀塔雷伯？</h3>
+                            <span class="qa-num">01</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：除了推薦遊戲外，想請孟恭推薦一本對投資生涯影響最深的書？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭第一時間推薦納西姆·塔雷伯（Nassim Nicholas Taleb）的《反脆弱》與《隨機騙局》。</li>
+                                <li>書中最具警示性的概念是「給幾億隻猴子亂敲鍵盤，總有一隻會敲出莎士比亞」——多數投資人往往忽略「時代紅利與運氣」佔了極大比例（比如我們恰好活在科技股大起與通膨適合做股票的年代）。</li>
+                                <li>讀完能讓人保持謙遜、知己知彼，不再把運氣當成永恆實力，心態自然更穩健。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">承認運氣在投資報酬中的巨大比重，才能在順風期不盲目膨脹槓桿、在逆風期活下來。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 2 -->
+                    <div class="qa-card" data-search="月薪 4 萬努力 10 年覺得旅行也沒期待了，出國究竟在追求什麼？">
+                        <div class="qa-header-row">
+                            <h3>月薪 4 萬努力 10 年覺得旅行也沒期待了，出國究竟在追求什麼？</h3>
+                            <span class="qa-num">02</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：以前覺得看看世界很棒，最近出國卻總覺得「不過如此」，聽到孟恭說「該追求平靜而非快樂」，該怎麼調適？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>「快樂」有時只是短暫的多巴胺刺激，玩多了遲早邊際遞減；孟恭引用周杰倫〈晴天〉歌詞：「最美的不是下雨天，是曾與你躲過雨的屋簷」——重要的從來不是景點多漂亮，而是陪伴在身邊的人。</li>
+                                <li>當一個人從追求「自己爽」跨入「看見家人孩子開心就快樂」甚至「學會享受平靜」，代表心智正準備邁入人生下一個更高層次。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">停止在社群上與他人比較快樂程度；把目標從追求短暫刺激轉為「內心平靜與陪伴重要的人」。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 3 -->
+                    <div class="qa-card" data-search="跟交往一年去韓國交換的女友分手一個月，該怎麼處理這份情緒？">
+                        <div class="qa-header-row">
+                            <h3>跟交往一年去韓國交換的女友分手一個月，該怎麼處理這份情緒？</h3>
+                            <span class="qa-num">03</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：靠瘋狂工作轉移注意力已經一個月了，面對分手孟恭有什麼建議？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭坦承自己過去是標準爛好人、鄉願，分手總想「兩邊都不受傷」結果藕斷絲連反而耽誤雙方、讓彼此更痛。</li>
+                                <li>他的鐵律非常直白：**最好的分手就是一刀切、一刀斷**，不要再打聽近況、偷看 IG 或假借關心試探——那是過去式，只能往前看；真有緣分未來自然會重逢。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">情感與投資停損一樣：該斷不斷最傷人，乾脆俐落一刀切才是對彼此最大的溫柔。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 4 -->
+                    <div class="qa-card" data-search="可以像早期集數一樣完整示範「一家公司的基本面研究流程」嗎？">
+                        <div class="qa-header-row">
+                            <h3>可以像早期集數一樣完整示範「一家公司的基本面研究流程」嗎？</h3>
+                            <span class="qa-num">04</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：不考慮股價，如何從零到一拆解一家公司的年報、產品組合與經營者？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>孟恭坦言如今節目體量過大，一旦點名特定中小型公司隔天就可能拉兩根漲停，反被酸民指控「喊盤出貨」，因此刻意自我審查、只分享「大產業趨勢方向」。</li>
+                                <li>其實只要抓對大趨勢（「風口上的豬都會飛」），投資人不一定要執著挖出唯一一檔隱藏飆股，順著趨勢分散參與往往就足夠賺錢。</li>
+                                <li>他也點破一個常見盲點：你一邊知道「好公司≠一定會漲」，一邊又想追求「一套絕對標準的基本面SOP」，實務上買到夠便宜的普通公司也可能是絕佳投資。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">大趨勢方向對＞單壓某一家冷門神股；研究基本面時切忌把「公司好壞」與「股價漲跌」畫上絕對等號。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="report-footer">
+            <p>投資組合終端 · 僅供參考不構成投資建議</p>
+        </footer>
+    </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="../app.js"></script>
+</body>
+</html>

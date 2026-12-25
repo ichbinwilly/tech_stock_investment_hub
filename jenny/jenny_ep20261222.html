@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投資報告 - EP20261222 | 美國會高票通過 AI 晶片出口法案！設備股重挫與半導體分歧、Google 新模型成本僅對手 1/3、Vistra 聯手亞馬遜核電大單</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <span>📊</span> 報告終端
+                </div>
+                <div class="sidebar-logo" style="margin-top: 10px; border-top: 1px solid #374151; padding-top: 10px;">
+                    <a href="../index.html" style="color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 6px; transition: color 0.2s;">
+                        <span>🏠</span> 返回主儀表板
+                    </a>
+                </div>
+            </div>
+                                                <div class="sidebar-title">歷集報告清單</div>
+            <ul class="episode-list">
+                <li class="episode-item" onclick="location.href='jenny_ep20261224.html'">
+                    <div class="episode-meta">
+                        <span>EP20261224</span>
+                        <span>2026-12-24</span>
+                    </div>
+                    <div class="episode-title-text">中美貿易休戰延長 6 個月！SpaceX（SPCX）爆 2,500 億美元大單力挺輝達（NVDA）、稀土股跳水與 PCE 創三年新高</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261223.html'">
+                    <div class="episode-meta">
+                        <span>EP20261223</span>
+                        <span>2026-12-23</span>
+                    </div>
+                    <div class="episode-title-text">費半再崩！標普調降輝達信評至 AA-、OpenAI 發表 GPT-ADA 挑戰 CUDA 護城河，EDA 雙雄重挫逾 10%</div>
+                </li>
+                <li class="episode-item active" onclick="showToast('EP20261222')">
+                    <div class="episode-meta">
+                        <span>EP20261222</span>
+                        <span>2026-12-22</span>
+                    </div>
+                    <div class="episode-title-text">美國會高票通過 AI 晶片出口法案！設備股重挫與半導體分歧、Google 新模型成本僅對手 1/3、Vistra 聯手亞馬遜核電大單</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261221.html'">
+                    <div class="episode-meta">
+                        <span>EP20261221</span>
+                        <span>2026-12-21</span>
+                    </div>
+                    <div class="episode-title-text">科技股大反彈！Anthropic（ANT）突破 2 兆美元創新高還能追嗎？後量子資安升級與思科（CSCO）15 年最強成長</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261218.html'">
+                    <div class="episode-meta">
+                        <span>EP20261218</span>
+                        <span>2026-12-18</span>
+                    </div>
+                    <div class="episode-title-text">盧特尼克力挺黃仁勳引爆費半狂飆近 9%！NVIDIA 算力分潤新制細節曝光、美光（MU）暴衝營收卻盤後吐回漲幅與 Wolfspeed（WOLF）飆 40%</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261217.html'">
+                    <div class="episode-meta">
+                        <span>EP20261217</span>
+                        <span>2026-12-17</span>
+                    </div>
+                    <div class="episode-title-text">美光簽蘋果 85 億大單大漲、意法半導體（STM）奪 AWS 雷射光通訂單飆 10%、台股大奇蹟日 V 轉 2,000 點，反彈是假的嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261216.html'">
+                    <div class="episode-meta">
+                        <span>EP20261216</span>
+                        <span>2026-12-16</span>
+                    </div>
+                    <div class="episode-title-text">該看空了嗎？輝達變「AI 央行」給亞馬遜一年帳期、川普喊損美經濟，與 Cloudflare（NET）簽 86 億 CPU 大單飆 10%</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261215.html'">
+                    <div class="episode-meta">
+                        <span>EP20261215</span>
+                        <span>2026-12-15</span>
+                    </div>
+                    <div class="episode-title-text">Fed 重啟購債 RMP 為何美股還在跌？拆解 RMP≠QE 真相、甲骨文（ORCL）財報與自由現金流警訊</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261214.html'">
+                    <div class="episode-meta">
+                        <span>EP20261214</span>
+                        <span>2026-12-14</span>
+                    </div>
+                    <div class="episode-title-text">年底還有反彈嗎？解析 NVIDIA 區域雲端「只租不賣」四道把關、新雲端抵押融資斷鏈與台廠大者恆大</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261211.html'">
+                    <div class="episode-meta">
+                        <span>EP20261211</span>
+                        <span>2026-12-11</span>
+                    </div>
+                    <div class="episode-title-text">道瓊重挫 1,500 點！AI 缺錢引爆 Nscale 資料中心喊停、彭博下修 5 年資本支出與 Adobe 價值陷阱解析</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261210.html'">
+                    <div class="episode-meta">
+                        <span>EP20261210</span>
+                        <span>2026-12-10</span>
+                    </div>
+                    <div class="episode-title-text">聯準會鷹派升息一碼＋2027 再升兩碼！NVIDIA 壓線交 10-Q、博通 AI 營收暴增 245% 與美光飆 11%</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261209.html'">
+                    <div class="episode-meta">
+                        <span>EP20261209</span>
+                        <span>2026-12-09</span>
+                    </div>
+                    <div class="episode-title-text">大賣空 Michael Burry 放空 PANW 與 CRWD！摩根大通遭駭閃崩、微軟飆 4% 與資安股高估值檢驗</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261208.html'">
+                    <div class="episode-meta">
+                        <span>EP20261208</span>
+                        <span>2026-12-08</span>
+                    </div>
+                    <div class="episode-title-text">特斯拉與 SpaceX 合併破局重挫 10%！解析四大告吹關鍵、Meta 推 Muse 飆漲與美光遭降評</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261207.html'">
+                    <div class="episode-meta">
+                        <span>EP20261207</span>
+                        <span>2026-12-07</span>
+                    </div>
+                    <div class="episode-title-text">OpenAI 營收停滯募資縮水＋NVIDIA 首度延遲 10-Q！費半暴跌 6.4% 與台廠 AI 鏈合規衝擊</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261204.html'">
+                    <div class="episode-meta">
+                        <span>EP20261204</span>
+                        <span>2026-12-04</span>
+                    </div>
+                    <div class="episode-title-text">AI 敲響後量子加密警鐘！比特幣重挫破 5.1 萬、資安股飆漲逾 10% 與軟體股大分化</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261203.html'">
+                    <div class="episode-meta">
+                        <span>EP20261203</span>
+                        <span>2026-12-03</span>
+                    </div>
+                    <div class="episode-title-text">黃仁勳國會聽證出包＋司法部傳票、NAND 報價轉弱警訊與 Marvell (MRVL) 財報深度拆解</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261202.html'">
+                    <div class="episode-meta">
+                        <span>EP20261202</span>
+                        <span>2026-12-02</span>
+                    </div>
+                    <div class="episode-title-text">費半連三漲反彈扛得住？輝達太空伺服器 Kyber Galaxy、Bloom Energy 飆漲 40% 與悼念股神巴菲特</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261126.html'">
+                    <div class="episode-meta">
+                        <span>EP20261126</span>
+                        <span>2026-11-26</span>
+                    </div>
+                    <div class="episode-title-text">感恩節前美股開低走高落底訊號出現了嗎？標普將輝達列入負面信用觀察與 CoreWeave CDS 狂飆</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261125.html'">
+                    <div class="episode-meta">
+                        <span>EP20261125</span>
+                        <span>2026-11-25</span>
+                    </div>
+                    <div class="episode-title-text">輝達暴漲後回檔 6% 還能抄底嗎？川普 200% 晶片關稅威脅與 Tesla × SpaceX 3.5 兆美元世紀合併案</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261124.html'">
+                    <div class="episode-meta">
+                        <span>EP20261124</span>
+                        <span>2026-11-24</span>
+                    </div>
+                    <div class="episode-title-text">黃仁勳回任輝達單日暴漲 32% 市值增近一兆美元！台股融資大清洗與 CrowdStrike 收購 Zscaler</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261123.html'">
+                    <div class="episode-meta">
+                        <span>EP20261123</span>
+                        <span>2026-11-23</span>
+                    </div>
+                    <div class="episode-title-text">聯準會金融穩定報告戳破 AI 泡沫？財長貝森特大轉彎與黃金回檔真相</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20261119.html'">
+                    <div class="episode-meta">
+                        <span>EP20261119</span>
+                        <span>2026-11-19</span>
+                    </div>
+                    <div class="episode-title-text">不甩輝達挑戰 SpaceX 紀錄，Anthropic IPO 誰是最大贏家？與 Palo Alto 財報大捷</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260611.html'">
+                    <div class="episode-meta">
+                        <span>EP20260611</span>
+                        <span>2026-06-11</span>
+                    </div>
+                    <div class="episode-title-text">通膨沒事黃金暴跌空頭來了？甲骨文盤後暴跌10%的真相</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260610.html'">
+                    <div class="episode-meta">
+                        <span>EP20260610</span>
+                        <span>2026-06-10</span>
+                    </div>
+                    <div class="episode-title-text">美股還沒跌完嗎？光通訊與美超微暴跌原因，Anthropic推出新模型Fable 5的啟示</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260609.html'">
+                    <div class="episode-meta">
+                        <span>EP20260609</span>
+                        <span>2026-06-09</span>
+                    </div>
+                    <div class="episode-title-text">反彈了該跑嗎？WWDC2026蘋果AI Siri Agent大革新</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260608.html'">
+                    <div class="episode-meta">
+                        <span>EP20260608</span>
+                        <span>2026-06-08</span>
+                    </div>
+                    <div class="episode-title-text">費半崩跌10%與台指夜盤大跌3千點，AI泡沫又要破了嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260604.html'">
+                    <div class="episode-meta">
+                        <span>EP20260604</span>
+                        <span>2026-06-04</span>
+                    </div>
+                    <div class="episode-title-text">SpaceX正式遞表，輝達、博通又要跌了？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260603.html'">
+                    <div class="episode-meta">
+                        <span>EP20260603</span>
+                        <span>2026-06-03</span>
+                    </div>
+                    <div class="episode-title-text">輝達欽點Marvell暴漲，帶飛光通股</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260602.html'">
+                    <div class="episode-meta">
+                        <span>EP20260602</span>
+                        <span>2026-06-02</span>
+                    </div>
+                    <div class="episode-title-text">一天漲6％，輝達還能繼續漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260601.html'">
+                    <div class="episode-meta">
+                        <span>EP20260601</span>
+                        <span>2026-06-01</span>
+                    </div>
+                    <div class="episode-title-text">COMPUTEX出狠招，輝達還能漲嗎？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260528.html'">
+                    <div class="episode-meta">
+                        <span>EP20260528</span>
+                        <span>2026-05-28</span>
+                    </div>
+                    <div class="episode-title-text">台積電再創高，費半為何跌？</div>
+                </li>
+                <li class="episode-item" onclick="location.href='jenny_ep20260527.html'">
+                    <div class="episode-meta">
+                        <span>EP20260527</span>
+                        <span>2026-05-27</span>
+                    </div>
+                    <div class="episode-title-text">美光暴漲20%，市值還能再翻倍？</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Report Container -->
+        <div class="app-container">
+        <!-- Header Section -->
+        <header class="report-header">
+            <div class="header-meta">
+                <span class="podcast-tag">🎙️ JENNY Podcast</span>
+                <span class="dot-divider">·</span>
+                <span class="date-tag">2026-12-22</span>
+            </div>
+            <h1 class="episode-title">EP20261222 | 美國會高票通過 AI 晶片出口法案！設備股重挫與半導體分歧、Google 新模型成本僅對手 1/3、Vistra 聯手亞馬遜核電大單</h1>
+            <div class="header-bar"></div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="tab-intro"><span class="tab-en">EXECUTIVE BRIEF</span><span class="tab-zh">本集導讀・大盤觀點</span></button>
+            <button class="tab-btn" data-tab="tab-news"><span class="tab-en">NEWS &amp; CATALYSTS</span><span class="tab-zh">市場新聞・催化劑</span></button>
+            <button class="tab-btn" data-tab="tab-sectors"><span class="tab-en">SECTOR &amp; EQUITY VIEWS</span><span class="tab-zh">主題與標的觀點</span></button>
+            <button class="tab-btn" data-tab="tab-qa"><span class="tab-en">INVESTMENT Q&amp;A</span><span class="tab-zh">投資問答・心法解析</span></button>
+        </nav>
+
+        <!-- Interactive Toolbar -->
+        <div class="toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="搜尋關鍵字...">
+            </div>
+            <button class="print-btn" onclick="window.print()">
+                <span class="print-icon">🖨️</span> 匯出 PDF 報告
+            </button>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="report-content">
+            
+            <!-- Tab 1: 本集導讀 & 大盤觀點 -->
+            <section id="tab-intro" class="tab-content active">
+                <!-- Sponsor Card -->
+                <div class="card intro-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎁</span>
+                        <h2>財女珍妮 PPA 訂閱專欄 — 入選 2026 年度回顧「訂閱 Top 30」（碼 2026RECAPS 月訂首月 85 折）</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>珍妮 PPA 美股產業深度分析專欄累積數百篇文章、2026 年度瀏覽破 10 萬次，每週固定更新盤勢解析、個股估值與進出場策略。即日起至 2027/1/5 止，新訂戶月訂閱輸入專屬優惠碼 2026RECAPS 享首月 85 折，協助投資人趁年末整理好 2027 年核心投資組合。</p>
+                    </div>
+                </div>
+
+                <!-- Reflections Card -->
+                <div class="card market-card" style="border-left: 4px solid #eab308; background-color: #fffbeb;">
+                    <div class="card-header">
+                        <span class="card-icon">📝</span>
+                        <h2>按風險體質幫持股分級：「買在預期、賣在實現」防納指效應，2027 年回歸現金流與變現能力</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>面對聖誕週清淡盤勢與新監管法案落地，珍妮提出三點關鍵反思：①「將手中持股做好風險分級」——高不確定性與重政策風險時期，高負債、單一業務的二線 NeoCloud 抗風險能力遠不如「又大又穩又賺錢、現金流充沛」的大型 CSP 龍頭；②「設備股看歷史估值區間逆勢思考」——當政策利空把具長期訂單與寡占地位的設備股壓至歷史均價以下，反而浮現價值觀察機會；③「勿迷信加入指數一定漲，2027 年看的是『真實變現』」——歷史統計顯示納入那斯達克 100 後 30 天平均下跌 4.9%（三分之二收跌），且無論是電力核能股或 AI 模型商，終究要回歸攤提折舊後能否轉化為穩定自由現金流。</p>
+                    </div>
+                </div>
+
+                <!-- Market Card -->
+                <div class="card market-card">
+                    <div class="card-header">
+                        <span class="card-icon">📈</span>
+                        <h2>美股連漲但半導體轉弱分歧！10Y 殖利率重返 5% 上方不改聖誕週偏多，Google 新模型激勵巨頭撐盤</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>美股週一（12/21）進入聖誕老人行情前的清淡交投，呈現「大盤權值續漲、費半獨弱」的明確分歧：S&P 500 上漲 0.7%、道瓊上漲 0.5%、那斯達克 100 上漲 0.3%、羅素 2000 上漲 0.3%，**費城半導體指數則下跌 0.7%**。總經面雖見美國 10 年期公債殖利率重返 5% 以上、市場估明年 1 月升息機率約 85%（3 月約 60%），但因通膨 CPI／PPI 續降且市場早已預期完畢，股市反應淡定。支撐盤面的主角來自科技巨頭：Google 大漲 2.7%（發布新 Gemini 模型）、Amazon 漲約 2%、Microsoft +1.5%、Apple +1.3%、博通 +2.2%；NVIDIA 尾盤勉強翻紅（+0.2%，黃仁勳發年末公開信致歉並重申強化內控），半導體設備股則受國會通過出口管制法案衝擊重挫 3%–4%；Anthropic 則在納入那指 100 首日開低 11% 後拉長下影線收跌約 4%。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: 今日新聞整理 -->
+            <section id="tab-news" class="tab-content">
+                <div class="news-list">
+                    
+                    <!-- News 1 -->
+                    <div class="news-card" data-search="AI Overwatch MATCH Act Chip Security Act 科林研發 LRCX 科磊 KLAC 應用材料 AMAT ASML 331:0 長臂管轄 中國佔比">
+                        <div class="news-header">
+                            <h3>美國會一致／331:0 壓倒性通過一攬子 AI 晶片出口管制法案！拆解 AI Overwatch、MATCH 與 Chip Security 三法衝擊</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ 出口管制法案 / 半導體政策</span>
+                                <span class="source-time">來源 : 05-19 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>美國參議院週日一致通過、眾議院週一以 331 票對 0 票通過一攬子 AI 晶片出口管制法案（待川普總統簽署），整合三大法案徹底補齊漏洞：①**AI Overwatch Act**：高階 AI 晶片（Blackwell 及以上）嚴禁輸中，舊規受管晶片（如 H200）逐案審核須提前 15 天通知國會且出貨不得超美國客戶一半，60 天內再將中企遠端租雲端高階算力納入管制；②**MATCH Act**：150 天內對輸中關鍵半導體設備採許可制並「推定駁回」，**連安裝、校正、維修與軟體更新全數須申請許可**，並要求荷蘭、日本盟友跟進否則延伸長臂管轄（點名 ASML DUV/EUV）；③**Chip Security Act**：一年內建立防非法轉運驗證機制（定期盤點、伺服器定位等），嚴格追蹤海外流向。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>珍妮將受衝擊程度分成四層：①**最重傷為美荷日設備廠**：科林研發（LRCX，中國佔比約 35%）、科磊（KLAC，約 35%）、應材（AMAT，約 25%）單日重挫 3%–4%；ASML 跌 1.8%，摩根大通估 MATCH 落實恐減損營收約 10%。過去設備廠靠舊機維護與軟體升級拉高毛利，新規直擊要害，惟若後續殺破歷史 20–25 倍本益比區間反具長線價值機會；②**NVIDIA／AMD 衝擊較小**：早已把中國排除於財測外，主要增加合規審查與營收遞延時間成本；③**大型 CSP 影響極輕**；④**海外單一市場二線 NeoCloud 風險升高**，負債高又缺乏現金流緩衝者宜避開。此外條款亦保護美國閉源模型免受未授權蒸餾／擷取。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 2 -->
+                    <div class="news-card" data-search="Google GOOGL Gemini Claude Opus 推論成本 三分之一 AI模型競爭">
+                        <div class="news-header">
+                            <h3>Google 新 Gemini 模型效能比肩 Claude Opus、成本竟只要三分之一！激勵 GOOGL 勁揚 2.7%</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ AI 模型大戰 / 成本優勢</span>
+                                <span class="source-time">來源 : 03-05 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>Google 發表新一代 Gemini 模型，於基準智慧評測中得分追平 Anthropic 的 Claude Opus，但每項任務的執行成本僅需對手的 **三分之一（1/3）**，激勵 GOOGL 單日領漲大型科技股（+2.7%）。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>珍妮指出，當各家前沿模型智慧分數趨近時，競爭核心正式轉向「推論單位成本」與生態變現效率；Google 兼具自研 TPU 成本結構與龐大用戶入口，在價格戰中具備明顯護城河。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 3 -->
+                    <div class="news-card" data-search="Anthropic ANT 那斯達克100 下影線 OpenAI 晶片抵押融資 買在預期賣在實現 -4.9%">
+                        <div class="news-header">
+                            <h3>Anthropic（ANT）納指首日爆震盪收跌 4%！統計揭「納入那指 100 後 30 天」三分之二下跌、平均 -4.9%</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ IPO 籌碼 / 指數效應</span>
+                                <span class="source-time">來源 : 19-24 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>Anthropic 正式納入那斯達克 100 首日一度暴跌 11%，尾盤拉出長下影線收跌 4%、終結連六漲。同步傳出對手 OpenAI 在尋求「以晶片為抵押」融資時遭金融機構提高門檻並縮短貸款期限，凸顯模型商無限融資時代出現阻力。歷史統計顯示，2024 年 12 月至 2026 年 10 月間 21 檔納入那指 100 的股票，納入後 30 天**平均報酬為 -4.9%、中位數 -4.1%，高達三分之二呈現負報酬**。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>珍妮指出下影線顯示仍有承接買盤、尚未確認趨勢反轉，但短線漲幅過大加上開發者反彈與「買在預期、賣在實現」的指數效應發酵，提醒持倉者嚴守停利；並對照 OpenAI 抵押融資趨緊，建議投資人密切觀察模型燒錢商的資金續航力。</p>
+                        </div>
+                    </div>
+
+                    <!-- News 4 -->
+                    <div class="news-card" data-search="Vistra VST Amazon AMZN X-energy XE SMR 核能 Beaver Valley 1900MW Constellation CEG Oklo 公用事業">
+                        <div class="news-header">
+                            <h3>Vistra（VST）攜手亞馬遜與 X-energy 建 12 座 SMR 核反應爐大漲 6%！電力是剛需但長線贏家仍是大型 CSP</h3>
+                            <div class="news-meta">
+                                <span class="badge category-badge">★ AI 電力 / 核能 SMR</span>
+                                <span class="source-time">來源 : 24-28 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="news-body">
+                            <p><strong><span class="label">事件：</span></strong>沈寂許久的電力核能族群再獲強心針：Vistra（VST）宣布與 Amazon（AMZN）及核能業者 X-energy（XE）簽署三方協議（亞馬遜出資＋簽 20 年近 1,900MW 購電協議、VST 提供場址、X-energy 提供技術），共同在 Beaver Valley 核電廠興建 12 座 Xe-100 小型模組化反應爐（SMR）。激勵 VST 單日漲約 6%、X-energy 漲約 9%、Constellation Energy（CEG）漲近 3%。</p>
+                            <p><strong><span class="label text-purple">觀點：</span></strong>珍妮冷靜提醒，核能股（CEG、VST、OKLO）先前早已反映至 2028–2029 年產能，且老舊電網與 SMR 商業化仍需多年；Vistra 雖反彈 6% 卻仍卡在年線重壓之下。她認為電力股本質仍屬公用事業報酬率，真正能透過低成本穩定電力「變現成自由現金流」的最大長線贏家，依舊是 Amazon、Microsoft 與 Google 等大型 CSP。</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 3: 主題/標的觀點表 -->
+            <section id="tab-sectors" class="tab-content">
+                <div class="sector-container">
+                    
+                    <!-- Sector 1 -->
+                    <div class="sector-card" data-search="AI 出口管制法案衝擊區：美荷半導體設備廠">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>AI 出口管制法案衝擊區：美荷半導體設備廠</h3>
+                                <span class="sector-subtag">MATCH Act 納管維修與軟體更新；LRCX、KLAC、AMAT 跌 3%–4%，ASML 估營收減 10%</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag warning">● 警告</span>
+                                <span class="risk-tag risk-high">風險：高</span>
+                                <span class="source-tag">來源 : 07-16 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>美國設備三雄中國營收佔比高達 25%–35%，維修與更新改採許可制並推定駁回直擊高毛利業務；長線須追蹤跌破歷史 20–25 倍本益比後的價值佈局機會。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Lam Research (LRCX)</td>
+                                    <td>$191.13</td>
+                                    <td class="text-red">43</td>
+                                    <td class="text-gray font-medium">-9.7%</td>
+                                    <td>28.44</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">KLA Corporation (KLAC)</td>
+                                    <td>$147.04</td>
+                                    <td class="text-red">46</td>
+                                    <td class="text-red font-medium">+1.5%</td>
+                                    <td>36.79</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Applied Materials (AMAT)</td>
+                                    <td>$317.75</td>
+                                    <td class="text-red">42</td>
+                                    <td class="text-gray font-medium">-9.8%</td>
+                                    <td>25.17</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">ASML Holding (ASML)</td>
+                                    <td>$1,408.56</td>
+                                    <td class="text-red">57</td>
+                                    <td class="text-red font-medium">+1.0%</td>
+                                    <td>36.30</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">NVIDIA (NVDA)</td>
+                                    <td>$141.44</td>
+                                    <td class="text-red">39</td>
+                                    <td class="text-gray font-medium">-6.3%</td>
+                                    <td>15.20</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">AMD (AMD)</td>
+                                    <td>$504.94</td>
+                                    <td class="text-red">57</td>
+                                    <td class="text-gray font-medium">-4.8%</td>
+                                    <td>108.22</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 2 -->
+                    <div class="sector-card" data-search="科技巨頭撐盤與 AI 成本／變現領先組">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>科技巨頭撐盤與 AI 成本／變現領先組</h3>
+                                <span class="sector-subtag">Google 新模型成本僅對手 1/3 大漲 2.7%；AMZN、MSFT、AAPL、AVGO 齊揚；ANT 納指首日收跌 4%</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag positive">● 看多</span>
+                                <span class="risk-tag risk-low">風險：低</span>
+                                <span class="source-tag">來源 : 03-05 & 19-24 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>法案對大型 CSP 影響極輕，且具備最強自由現金流與低成本算力變現能力；Anthropic 納入那指後短線波動加劇，歷史統計後 30 天平均 -4.9%。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Alphabet (GOOGL)</td>
+                                    <td>$290.16</td>
+                                    <td class="text-red">43</td>
+                                    <td class="text-red font-medium">+2.7%</td>
+                                    <td>15.15</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Amazon (AMZN)</td>
+                                    <td>$269.62</td>
+                                    <td class="text-red">57</td>
+                                    <td class="text-red font-medium">+0.7%</td>
+                                    <td>21.79</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Microsoft (MSFT)</td>
+                                    <td>$458.76</td>
+                                    <td class="text-red">44</td>
+                                    <td class="text-gray font-medium">-9.7%</td>
+                                    <td>23.96</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Apple (AAPL)</td>
+                                    <td>$342.01</td>
+                                    <td class="text-red">42</td>
+                                    <td class="text-gray font-medium">-3.0%</td>
+                                    <td>38.11</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Broadcom (AVGO)</td>
+                                    <td>$399.79</td>
+                                    <td class="text-red">72</td>
+                                    <td class="text-red font-medium">+12.9%</td>
+                                    <td>42.93</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Anthropic (ANT)</td>
+                                    <td>$148.50</td>
+                                    <td class="text-red">75</td>
+                                    <td class="text-red font-medium">+78.9%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Sector 3 -->
+                    <div class="sector-card" data-search="亞馬遜 20 年購電大單點火：核能與電力公用事業組">
+                        <div class="sector-header">
+                            <div class="sector-title-group">
+                                <h3>亞馬遜 20 年購電大單點火：核能與電力公用事業組</h3>
+                                <span class="sector-subtag">VST 漲 6%、XE 漲 9%、CEG 漲近 3%；惟年線反壓沉重、本質屬公用事業報酬</span>
+                            </div>
+                            <div class="sector-meta">
+                                <span class="status-tag neutral">● 中立</span>
+                                <span class="risk-tag risk-medium">風險：中</span>
+                                <span class="source-tag">來源 : 24-28 分鐘</span>
+                            </div>
+                        </div>
+                        <div class="sector-desc">
+                            <p>Vistra、Amazon 與 X-energy 共同推動 12 座 SMR 反應爐並簽署 20 年近 1,900MW 購電協議；惟 SMR 商轉仍遠、股價受制年線壓力，長線投資人仍宜聚焦大型 CSP 變現能力。</p>
+                        </div>
+                        <table class="stock-table">
+                            <thead>
+                                <tr>
+                                    <th onclick="sortTable(this, 0)">代號 ↕</th>
+                                    <th onclick="sortTable(this, 1)">現價 ↕</th>
+                                    <th onclick="sortTable(this, 2)">14日 RSI ↕</th>
+                                    <th onclick="sortTable(this, 3)">近一月漲跌幅 (1M%) ↕</th>
+                                    <th onclick="sortTable(this, 4)">本益比 (P/E) ↕</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                <tr>
+                                    <td class="stock-name">Vistra (VST)</td>
+                                    <td>$148.90</td>
+                                    <td class="text-red">67</td>
+                                    <td class="text-red font-medium">+18.6%</td>
+                                    <td>20.12</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">X-energy (XE)</td>
+                                    <td>$10.39</td>
+                                    <td class="text-red">58</td>
+                                    <td class="text-red font-medium">+3.0%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Constellation Energy (CEG)</td>
+                                    <td>$280.73</td>
+                                    <td class="text-red">63</td>
+                                    <td class="text-red font-medium">+6.8%</td>
+                                    <td>22.51</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="stock-name">Oklo (OKLO)</td>
+                                    <td>$21.88</td>
+                                    <td class="text-red">45</td>
+                                    <td class="text-red font-medium">+0.4%</td>
+                                    <td>N/A</td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Tab 4: Q&A 投資心法詳解 -->
+            <section id="tab-qa" class="tab-content">
+                <div class="qa-list">
+                    
+                    <!-- QA 1 -->
+                    <div class="qa-card" data-search="美國會高票通過三項 AI 出口管制法案，設備股重挫後應該砍倉還是逢低抄底？">
+                        <div class="qa-header-row">
+                            <h3>美國會高票通過三項 AI 出口管制法案，設備股重挫後應該砍倉還是逢低抄底？</h3>
+                            <span class="qa-num">01</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：參眾兩院壓倒性通過 AI Overwatch、MATCH 與 Chip Security 法案，科林研發、應材、科磊與 ASML 全面下跌，該怎麼操作？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>這波衝擊最大的是中國營收佔比 25%–35% 的設備廠（LRCX、KLAC、AMAT）與 ASML（估營收減損約 10%）：MATCH Act 連安裝、校正、維修與軟體更新都納入許可並推定駁回，直接衝擊高毛利維護服務。</li>
+                                <li>不過設備股具備高訂單能見度與寡占性，歷史估值區間清晰（通常約 20–25 倍 P/E，景氣熱絡才衝上 30–40 倍）。</li>
+                                <li>短線不建議急著接刀，但若後續法案利空將優質設備龍頭壓到低於歷史平均估值區間，反而屬於「最壞情境明朗」後的長線價值佈局機會。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">設備股看「歷史估值區間」操作：避開 35 倍景氣高檔，等政策利空壓回 20 倍以下才具安全邊際。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 2 -->
+                    <div class="qa-card" data-search="為什麼同樣被法案點名，NVIDIA、AMD 與大型 CSP 的抗跌度遠勝設備股？">
+                        <div class="qa-header-row">
+                            <h3>為什麼同樣被法案點名，NVIDIA、AMD 與大型 CSP 的抗跌度遠勝設備股？</h3>
+                            <span class="qa-num">02</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：這份法案不是針對高階 AI 晶片出口嗎？為什麼輝達收紅、科技巨頭更是全面大漲？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>AI Overwatch Act 主要只是將現行分級管制法制化，而 NVIDIA 與 AMD 早已在先前財測中排除中國市場貢獻，實質新增衝擊遠低於設備廠的維護禁令。</li>
+                                <li>微軟、Google、Amazon 等大型 CSP 業務本就不依賴中國，反而免受海外二線雲端嚴格審查干擾；加上 Google 發布成本僅對手三分之一的新 Gemini 模型，凸顯巨頭在變現與成本上的壓倒性優勢。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">不確定性升高時期，把持股重心放在「又大又穩又賺錢、中國曝險極低」的大型 CSP 龍頭最安心。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 3 -->
+                    <div class="qa-card" data-search="Anthropic（ANT）納入那斯達克 100 第一天暴跌 11% 再拉長下影線，代表行情結束了嗎？">
+                        <div class="qa-header-row">
+                            <h3>Anthropic（ANT）納入那斯達克 100 第一天暴跌 11% 再拉長下影線，代表行情結束了嗎？</h3>
+                            <span class="qa-num">03</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：才剛說 ANT 連六漲創新高，結果納入指數首日盤中重挫 11%，這是崩盤訊號嗎？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>尾盤拉出長下影線收跌約 4%，顯示市場仍有資金承接，技術面尚未正式確認趨勢反轉。</li>
+                                <li>然而歷史統計提醒我們：2024/12–2026/10 期間 21 檔納入那指 100 的新股，納入後 30 天平均下跌 4.9%（三分之二為負報酬），「買在預期、賣在實現」相當常見。</li>
+                                <li>再加上 OpenAI 傳晶片抵押融資趨嚴，以及開發者對 ANT 預訓練限制的反彈，短線波動勢必放大，務必懂得保護既有利潤。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">加入主要指數往往是短線買盤階段性高點而非必漲保證，疊加解禁潮與融資檢視宜嚴控追高。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- QA 4 -->
+                    <div class="qa-card" data-search="Vistra（VST）聯手亞馬遜蓋 12 座 SMR 核反應爐，核能電力股能大舉進場嗎？">
+                        <div class="qa-header-row">
+                            <h3>Vistra（VST）聯手亞馬遜蓋 12 座 SMR 核反應爐，核能電力股能大舉進場嗎？</h3>
+                            <span class="qa-num">04</span>
+                        </div>
+                        <div class="qa-question-box">
+                            <p><strong>Q：電力一直是 AI 最大瓶頸，這次亞馬遜砸錢簽 20 年購電協議，是不是電力核能股新一波主升段？</strong></p>
+                        </div>
+                        <div class="qa-answer-box">
+                            <ol class="qa-steps">
+                                                                <li>電力需求成長確實無庸置疑，但多數核能與電力股先前股價已提前反映到 2028–2029 年產能，且 SMR 商轉仍需多年時間驗證。</li>
+                                <li>即便 VST 單日漲 6%，股價依舊卡在年線壓力區下方，尚未正式扭轉整理格局；且發電股本質偏向公用事業回報率，很難重演先前無止境的倍數飆漲。</li>
+
+                            </ol>
+                            <div class="tip-box">
+                                <span class="tip-icon">💡</span>
+                                <p class="tip-text">低成本穩定電力最終轉化為高毛利現金流的受益者，仍是出資簽長約的大型 CSP 巨頭。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="report-footer">
+            <p>投資組合終端 · 僅供參考不構成投資建議</p>
+        </footer>
+    </div> <!-- End of app-container -->
+    </div> <!-- End of app-layout -->
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="../app.js"></script>
+</body>
+</html>
