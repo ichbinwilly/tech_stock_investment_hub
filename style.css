@@ -444,6 +444,30 @@ body {
     line-height: 1.88;
 }
 
+.report-content strong {
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.report-content em {
+    font-style: italic;
+}
+
+.report-content code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--r-sm);
+    padding: 1px 6px;
+    color: var(--ink);
+}
+
+.market-card:not([style*="fffbeb"]) code {
+    background: rgba(255, 255, 255, 0.55);
+    border-color: rgba(28, 30, 33, 0.16);
+}
+
 .card-body p:last-child, .news-body p:last-child {
     margin-bottom: 0;
 }
